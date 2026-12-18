@@ -1,0 +1,1197 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gráfica & Malharia D.R. SILVA | Comunicação Visual e Uniformes</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgLTI2NzIgMTMxMDAgMTMxMDAiPjxyZWN0IGZpbGw9IiNGRkYyMTIiIHRyYW5zZm9ybT0ibWF0cml4KDIuMTEwOTkgLTAgMS4yOTA5IC0yLjExMDk5IDAuMDAxODEzMTMgMzg3Ni4xNikiIHdpZHRoPSIxODc4LjIzIiBoZWlnaHQ9IjE4MzYuMTgiLz48cG9seWdvbiBmaWxsPSIjRUMyNjhGIiBwb2ludHM9IjQ2ODMuMzUsMzg3Ni4xNiA0NzUxLjUsMzg3Ni4xNiA2NzI4LjE3LDY1OC40OCA2MzM1LjI0LDAgMjM3MC4zMiwwICIvPjxwb2x5Z29uIGZpbGw9IiMwMDAwNjYiIHBvaW50cz0iNzEzMi42OSwwIDExMDk3LjYxLDAgNjMzNS4yNCw3NzUyLjMxIDQzOTUuOTMsNDQ1NC45OCAiLz48cG9seWdvbiBmaWxsPSIjMDBBRkVGIiBwb2ludHM9IjcxMzIuNjksMCAxMTA5Ny42MSwwIDEzMDk3LjI4LDMxOTYuODEgOTEzMi4zNiwzMTk2LjgxICIvPjxwb2x5Z29uIGZpbGw9IiMwMEE4NTkiIHBvaW50cz0iOTAuNTcsMzg3Ni4xNiA0MDU1LjQ5LDM4NzYuMTYgNjMzNS4yNSw3NzUyLjMxIDIzNzAuMzIsNzc1Mi4zMSAiLz48L3N2Zz4=">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Montserrat e Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                        display: ['Montserrat', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            navy: '#0A145A',
+                            royal: '#0F1B6B',
+                            indigo: '#1A237E',
+                            blue: '#1E40AF',
+                            cyan: '#0284C7',
+                            sky: '#06B6D4',
+                            purple: '#1D4ED8',
+                            violet: '#2563EB',
+                            whatsapp: '#22C55E',
+                            whatsappDark: '#16A34A',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Estilos customizados para a composição geométrica do Hero e detalhes CMYK */
+        .hero-bg {
+            background: linear-gradient(135deg, #070E3E 0%, #0F1B6B 45%, #1E3A8A 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        .cmyk-bar {
+            background: linear-gradient(90deg, #06B6D4 0%, #EC4899 35%, #FACC15 70%, #22C55E 100%);
+        }
+        .btn-glow-white {
+            box-shadow: 0 0 0 2px rgba(236, 72, 153, 0.7), 0 0 18px rgba(6, 182, 212, 0.5);
+        }
+        .hex-card {
+            clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
+        }
+        .pattern-grid {
+            background-image: radial-gradient(rgba(255, 255, 255, 0.12) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+        .tab-active {
+            background: linear-gradient(135deg, #0F1B6B 0%, #1E40AF 100%);
+            color: #ffffff;
+            box-shadow: 0 8px 20px -4px rgba(15, 27, 107, 0.35);
+        }
+        /* Animação suave para os cards */
+        .card-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .card-hover:hover {
+            transform: translateY(-6px);
+        }
+
+
+        /* Barra de rolagem minimalista, em forma de régua */
+        ::-webkit-scrollbar{width:14px;height:14px}
+        ::-webkit-scrollbar-corner{background:transparent}
+        ::-webkit-scrollbar-track{background:
+            repeating-linear-gradient(to bottom,transparent 0 29px,rgba(29,78,216,.5) 29px 30px) right/11px 100% no-repeat,
+            repeating-linear-gradient(to bottom,transparent 0 5px,rgba(29,78,216,.28) 5px 6px) right/6px 100% no-repeat,#f8fafc}
+        ::-webkit-scrollbar-track:horizontal{background:
+            repeating-linear-gradient(to right,transparent 0 29px,rgba(29,78,216,.5) 29px 30px) bottom/100% 11px no-repeat,
+            repeating-linear-gradient(to right,transparent 0 5px,rgba(29,78,216,.28) 5px 6px) bottom/100% 6px no-repeat,#f8fafc}
+        ::-webkit-scrollbar-thumb{background:linear-gradient(#06B6D4,#1D4ED8);border:4px solid transparent;border-radius:99px;background-clip:padding-box;min-height:48px}
+        ::-webkit-scrollbar-thumb:horizontal{background:linear-gradient(90deg,#06B6D4,#1D4ED8);background-clip:padding-box}
+        ::-webkit-scrollbar-thumb:hover{background-color:#14148C}
+        @supports (-moz-appearance:none){*{scrollbar-width:thin;scrollbar-color:#1D4ED8 #f1f5f9}}
+        /* Esconder scrollbar horizontal nas abas em mobile */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    
+        #navbar{top:0}
+        #navbar nav a[href="#inicio"]::after{width:100%;background:#111}
+        .side-nav{display:none}
+        .hero-v2{--w:min(100vw,568px);display:flow-root;position:relative;z-index:2;margin-top:80px;margin-bottom:calc(var(--w)*.2859);background:linear-gradient(90deg,#14148C 0%,#1538B5 50%,#1538B5 100%);color:#fff}
+        .wrap{max-width:1046px;margin:auto;padding:0 16px}
+        /* No celular, o espaço reservado para a parte de baixo da imagem (branca) fica branco, em vez do cinza do fundo da página. */
+        @media(max-width:1023px){.hero-v2{box-shadow:0 calc(var(--w)*.2859) 0 #fff}}
+        .hero-text{padding:64px 0 48px}
+        .hero-v2 h1{font:900 clamp(1.9rem,4.1vw,3.25rem)/1.12 Montserrat,sans-serif;text-shadow:0 4px 8px rgba(0,0,40,.55)}
+        .hero-v2 h1 span{display:block;font-size:1.3em}
+        .hero-v2 p{max-width:500px;margin-top:16px;font-size:1.1rem;line-height:1.5}
+        .b1,.b2{padding:10px 22px;border-radius:8px;font-weight:600}
+        .b1{color:#0A145A;border:3px solid transparent;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(90deg,#06B6D4,#FACC15,#EC4899) border-box}
+        .b2{border:1.5px solid #fff}
+        .hero-art{display:block;width:var(--w);margin:0 auto calc(var(--w)*-0.2859);
+          /* A imagem do topo traz o fundo azul e a parte branca de baixo. O clip-path tira a faixa branca de 7 px do alto; as máscaras suavizam as bordas esquerda e superior para combinar com o fundo. */
+          clip-path:inset(.95% 0 0 0);
+          -webkit-mask-image:linear-gradient(to right,transparent 0,#000 12%),linear-gradient(to bottom,transparent 0,#000 12%);-webkit-mask-composite:source-in;
+          mask-image:linear-gradient(to right,transparent 0,#000 12%),linear-gradient(to bottom,transparent 0,#000 12%);mask-composite:intersect}
+        .card-head{background:linear-gradient(100deg,#0A84D6,#14148C)}
+        .card-head>div{background:#fff;color:#1226A8;border-radius:999px}
+        #servicos{position:relative;background:#fff}
+        #servicos>div{position:relative;max-width:1046px;padding-left:16px;padding-right:16px}
+        @media(min-width:1024px){
+          body{padding-left:51px}
+          .side-nav{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:34px;position:fixed;left:0;top:80px;bottom:0;width:51px;z-index:30;color:#fff;background:linear-gradient(#0A6FD0,#19B5E8)}
+            .hero-v2{--w:min(46vw,560px);min-height:450px;margin-bottom:0}
+          .hero-text{width:56%}
+            .hero-art{position:absolute;right:0;bottom:calc(var(--w)*-0.2859);margin:0}
+          #servicos>div>div:first-child>p{display:none}
+        }
+    #category-tabs>:first-child{margin-left:auto}#category-tabs>:last-child{margin-right:auto}
+    .wa{display:inline-block;flex-shrink:0;background-color:currentColor;-webkit-mask:url("data:image/svg+xml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+V2hhdHNBcHA8L3RpdGxlPjxwYXRoIGQ9Ik0xNy40NzIgMTQuMzgyYy0uMjk3LS4xNDktMS43NTgtLjg2Ny0yLjAzLS45NjctLjI3My0uMDk5LS40NzEtLjE0OC0uNjcuMTUtLjE5Ny4yOTctLjc2Ny45NjYtLjk0IDEuMTY0LS4xNzMuMTk5LS4zNDcuMjIzLS42NDQuMDc1LS4yOTctLjE1LTEuMjU1LS40NjMtMi4zOS0xLjQ3NS0uODgzLS43ODgtMS40OC0xLjc2MS0xLjY1My0yLjA1OS0uMTczLS4yOTctLjAxOC0uNDU4LjEzLS42MDYuMTM0LS4xMzMuMjk4LS4zNDcuNDQ2LS41Mi4xNDktLjE3NC4xOTgtLjI5OC4yOTgtLjQ5Ny4wOTktLjE5OC4wNS0uMzcxLS4wMjUtLjUyLS4wNzUtLjE0OS0uNjY5LTEuNjEyLS45MTYtMi4yMDctLjI0Mi0uNTc5LS40ODctLjUtLjY2OS0uNTEtLjE3My0uMDA4LS4zNzEtLjAxLS41Ny0uMDEtLjE5OCAwLS41Mi4wNzQtLjc5Mi4zNzItLjI3Mi4yOTctMS4wNCAxLjAxNi0xLjA0IDIuNDc5IDAgMS40NjIgMS4wNjUgMi44NzUgMS4yMTMgMy4wNzQuMTQ5LjE5OCAyLjA5NiAzLjIgNS4wNzcgNC40ODcuNzA5LjMwNiAxLjI2Mi40ODkgMS42OTQuNjI1LjcxMi4yMjcgMS4zNi4xOTUgMS44NzEuMTE4LjU3MS0uMDg1IDEuNzU4LS43MTkgMi4wMDYtMS40MTMuMjQ4LS42OTQuMjQ4LTEuMjg5LjE3My0xLjQxMy0uMDc0LS4xMjQtLjI3Mi0uMTk4LS41Ny0uMzQ3bS01LjQyMSA3LjQwM2gtLjAwNGE5Ljg3IDkuODcgMCAwMS01LjAzMS0xLjM3OGwtLjM2MS0uMjE0LTMuNzQxLjk4Mi45OTgtMy42NDgtLjIzNS0uMzc0YTkuODYgOS44NiAwIDAxLTEuNTEtNS4yNmMuMDAxLTUuNDUgNC40MzYtOS44ODQgOS44ODgtOS44ODQgMi42NCAwIDUuMTIyIDEuMDMgNi45ODggMi44OThhOS44MjUgOS44MjUgMCAwMTIuODkzIDYuOTk0Yy0uMDAzIDUuNDUtNC40MzcgOS44ODQtOS44ODUgOS44ODRtOC40MTMtMTguMjk3QTExLjgxNSAxMS44MTUgMCAwMDEyLjA1IDBDNS40OTUgMCAuMTYgNS4zMzUuMTU3IDExLjg5MmMwIDIuMDk2LjU0NyA0LjE0MiAxLjU4OCA1Ljk0NUwuMDU3IDI0bDYuMzA1LTEuNjU0YTExLjg4MiAxMS44ODIgMCAwMDUuNjgzIDEuNDQ4aC4wMDVjNi41NTQgMCAxMS44OS01LjMzNSAxMS44OTMtMTEuODkzYTExLjgyMSAxMS44MjEgMCAwMC0zLjQ4LTguNDEzWiIvPjwvc3ZnPg==") center/contain no-repeat;mask:url("data:image/svg+xml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+V2hhdHNBcHA8L3RpdGxlPjxwYXRoIGQ9Ik0xNy40NzIgMTQuMzgyYy0uMjk3LS4xNDktMS43NTgtLjg2Ny0yLjAzLS45NjctLjI3My0uMDk5LS40NzEtLjE0OC0uNjcuMTUtLjE5Ny4yOTctLjc2Ny45NjYtLjk0IDEuMTY0LS4xNzMuMTk5LS4zNDcuMjIzLS42NDQuMDc1LS4yOTctLjE1LTEuMjU1LS40NjMtMi4zOS0xLjQ3NS0uODgzLS43ODgtMS40OC0xLjc2MS0xLjY1My0yLjA1OS0uMTczLS4yOTctLjAxOC0uNDU4LjEzLS42MDYuMTM0LS4xMzMuMjk4LS4zNDcuNDQ2LS41Mi4xNDktLjE3NC4xOTgtLjI5OC4yOTgtLjQ5Ny4wOTktLjE5OC4wNS0uMzcxLS4wMjUtLjUyLS4wNzUtLjE0OS0uNjY5LTEuNjEyLS45MTYtMi4yMDctLjI0Mi0uNTc5LS40ODctLjUtLjY2OS0uNTEtLjE3My0uMDA4LS4zNzEtLjAxLS41Ny0uMDEtLjE5OCAwLS41Mi4wNzQtLjc5Mi4zNzItLjI3Mi4yOTctMS4wNCAxLjAxNi0xLjA0IDIuNDc5IDAgMS40NjIgMS4wNjUgMi44NzUgMS4yMTMgMy4wNzQuMTQ5LjE5OCAyLjA5NiAzLjIgNS4wNzcgNC40ODcuNzA5LjMwNiAxLjI2Mi40ODkgMS42OTQuNjI1LjcxMi4yMjcgMS4zNi4xOTUgMS44NzEuMTE4LjU3MS0uMDg1IDEuNzU4LS43MTkgMi4wMDYtMS40MTMuMjQ4LS42OTQuMjQ4LTEuMjg5LjE3My0xLjQxMy0uMDc0LS4xMjQtLjI3Mi0uMTk4LS41Ny0uMzQ3bS01LjQyMSA3LjQwM2gtLjAwNGE5Ljg3IDkuODcgMCAwMS01LjAzMS0xLjM3OGwtLjM2MS0uMjE0LTMuNzQxLjk4Mi45OTgtMy42NDgtLjIzNS0uMzc0YTkuODYgOS44NiAwIDAxLTEuNTEtNS4yNmMuMDAxLTUuNDUgNC40MzYtOS44ODQgOS44ODgtOS44ODQgMi42NCAwIDUuMTIyIDEuMDMgNi45ODggMi44OThhOS44MjUgOS44MjUgMCAwMTIuODkzIDYuOTk0Yy0uMDAzIDUuNDUtNC40MzcgOS44ODQtOS44ODUgOS44ODRtOC40MTMtMTguMjk3QTExLjgxNSAxMS44MTUgMCAwMDEyLjA1IDBDNS40OTUgMCAuMTYgNS4zMzUuMTU3IDExLjg5MmMwIDIuMDk2LjU0NyA0LjE0MiAxLjU4OCA1Ljk0NUwuMDU3IDI0bDYuMzA1LTEuNjU0YTExLjg4MiAxMS44ODIgMCAwMDUuNjgzIDEuNDQ4aC4wMDVjNi41NTQgMCAxMS44OS01LjMzNSAxMS44OTMtMTEuODkzYTExLjgyMSAxMS44MjEgMCAwMC0zLjQ4LTguNDEzWiIvPjwvc3ZnPg==") center/contain no-repeat}
+    </style>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased overflow-x-hidden">
+
+    <!-- 1. HEADER FIXO -->
+    <header id="navbar" class="fixed top-1.5 left-0 right-0 z-40 bg-white/95 backdrop-blur-md shadow-sm transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <a href="#inicio" class="shrink-0"><img src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPCFET0NUWVBFIHN2ZyBQVUJMSUMgIi0vL1czQy8vRFREIFNWRyAxLjEvL0VOIiAiaHR0cDovL3d3dy53My5vcmcvR3JhcGhpY3MvU1ZHLzEuMS9EVEQvc3ZnMTEuZHRkIj4KPCEtLSBDcmVhdG9yOiBDb3JlbERSQVcgMjAyNiAtLT4KPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbDpzcGFjZT0icHJlc2VydmUiIHdpZHRoPSIxMDA5LjkxbW0iIGhlaWdodD0iMjYxLjU0Nm1tIiB2ZXJzaW9uPSIxLjEiIHN0eWxlPSJzaGFwZS1yZW5kZXJpbmc6Z2VvbWV0cmljUHJlY2lzaW9uOyB0ZXh0LXJlbmRlcmluZzpnZW9tZXRyaWNQcmVjaXNpb247IGltYWdlLXJlbmRlcmluZzpvcHRpbWl6ZVF1YWxpdHk7IGZpbGwtcnVsZTpldmVub2RkOyBjbGlwLXJ1bGU6ZXZlbm9kZCIKdmlld0JveD0iMCAwIDM3NTM1LjM2IDk3MjAuODYiCiB4bWxuczp4bGluaz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluayIKIHhtbG5zOnhvZG09Imh0dHA6Ly93d3cuY29yZWwuY29tL2NvcmVsZHJhdy9vZG0vMjAwMyI+CiA8ZGVmcz4KICA8c3R5bGUgdHlwZT0idGV4dC9jc3MiPgogICA8IVtDREFUQVsKICAgIC5maWw5IHtmaWxsOm5vbmU7ZmlsbC1ydWxlOm5vbnplcm99CiAgICAuZmlsOCB7ZmlsbDojMzczNDM1fQogICAgLmZpbDIge2ZpbGw6I0ZGRjIxMn0KICAgIC5maWwzIHtmaWxsOiNFQzI2OEZ9CiAgICAuZmlsMCB7ZmlsbDojMDAwMDY2fQogICAgLmZpbDQge2ZpbGw6IzAwMDA2Nn0KICAgIC5maWw3IHtmaWxsOiMwMDAwNjY7ZmlsbC1ydWxlOm5vbnplcm99CiAgICAuZmlsNiB7ZmlsbDojMDBBODU5O2ZpbGwtb3BhY2l0eTowLjk2MDc4NH0KICAgIC5maWw1IHtmaWxsOiMwMEFGRUZ9CiAgICAuZmlsMSB7ZmlsbDp1cmwoI2lkNSl9CiAgIF1dPgogIDwvc3R5bGU+CiAgICA8bWFzayBpZD0iaWQwIj4KICA8bGluZWFyR3JhZGllbnQgaWQ9ImlkMSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiIHgxPSIyMzQ2Mi43MyIgeTE9Ijg4OTYuMjkiIHgyPSI5MjYzLjYyIiB5Mj0iODg5Ni4yOSI+CiAgIDxzdG9wIG9mZnNldD0iMCIgc3R5bGU9InN0b3Atb3BhY2l0eToxOyBzdG9wLWNvbG9yOndoaXRlIi8+CiAgIDxzdG9wIG9mZnNldD0iMSIgc3R5bGU9InN0b3Atb3BhY2l0eTowOyBzdG9wLWNvbG9yOndoaXRlIi8+CiAgPC9saW5lYXJHcmFkaWVudD4KICAgICA8cmVjdCBzdHlsZT0iZmlsbDp1cmwoI2lkMSkiIHg9Ijg4NzkuNDIiIHk9Ijg1NjYuMjciIHdpZHRoPSIyODY1OS42NiIgaGVpZ2h0PSIxMTU4LjMiLz4KICAgIDwvbWFzaz4KICAgIDxjbGlwUGF0aCBpZD0iaWQyIiBzdHlsZT0iY2xpcC1ydWxlOm5vbnplcm8iPgogICAgIDxwYXRoIGQ9Ik0yMzgzNC40NyA2NDEyYy0xMDU0LjMyLDAgLTE1MDguMzUsLTQ3OC41NSAtMTM2MS45MywtMTQzNi43MyAxNDMuNzgsLTk0MC44OSA3NDIuOTIsLTE0MTEuODggMTc5Ny4yNCwtMTQxMS44OGwyMDU3Ljg3IDAgLTE5My40NyAxMjY2LjA0IC0yMDU3Ljg3IDBjLTIxMC42NSwwIC0zMjMuOTQsNDguNjEgLTMzOC43OSwxNDUuODMgLTE3LjUxLDExNC41MSA3OS43OCwxNzAuNjggMjkwLjQzLDE3MC42OGw5NDkuNTMgMGMxMDU1LjQsMCAxNTEwLjYsNDcwLjk5IDEzNjYuODIsMTQxMS44OCAtMTQ2LjQzLDk1OC4xOCAtNzQ2LjcyLDE0MzYuNzMgLTE4MDIuMTIsMTQzNi43M2wtMjA1Ni43OCAwIDE5My40NiAtMTI2Ni4wNCAyMDU2Ljc4IDBjMjExLjczLDAgMzI1LjI2LC01Ny4yNSAzNDIuNiwtMTcwLjY4IDE0Ljg1LC05Ny4yMiAtODIuNSwtMTQ1LjgzIC0yOTQuMjMsLTE0NS44M2wtOTQ5LjUzIDB6bS0xNDc5Mi41MyAxNTgyLjU2bDY3Ny4xMyAtNDQzMS4xNyAyMjE0LjUxIDBjMTI2Ni4wNCwwIDE3ODYuMTcsNzM4Ljg5IDE1NjAuNTEsMjIxNS41OSAtMjI1LjY2LDE0NzYuNjkgLTk3MS42LDIyMTUuNTggLTIyMzcuNjQsMjIxNS41OGwtMjIxNC41MSAwem0xNzQ4LjY0IC0zMTY1LjEybC0yOTAuMiAxODk5LjA4IDk0OS41MyAwYzQyMi4zOCwwIDY4MS40LC0zMTYuNTEgNzc4LjEzLC05NDkuNTQgOTYuNzMsLTYzMy4wMyAtNjUuNTQsLTk0OS41NCAtNDg3LjkyLC05NDkuNTRsLTk0OS41NCAwem01OTMwLjcgMGwtOTYuNzMgNjMzLjAyIDk0OS41NCAwYzIxMS43MywwIDMzMi41MiwtMTA0Ljc4IDM2NC44NywtMzE2LjUxIDMyLjE5LC0yMTAuNjUgLTU2LjQxLC0zMTYuNTEgLTI2OC4xNCwtMzE2LjUxbC05NDkuNTQgMHptMjI2LjE1IDE4OTkuMDhsLTUxNi4zNiAwIC0xOTMuNDYgMTI2Ni4wNCAtMTI2NC45NyAwIDY3Ny4xMyAtNDQzMS4xNyAyMjE0LjUxIDBjMTA1NS40LDAgMTUwMS44NSw1MjguMjQgMTM0MC43MywxNTgyLjU2IC0xMDguNDYsNzA5LjcyIC00MTcuOTIsMTE3OS42MyAtOTI3LjY0LDE0MTEuODhsODA4Ljg1IDE0MzYuNzMgLTE0MjMuNzYgMCAtNzE1LjAzIC0xMjY2LjA0em0xMTQzNyAtMzE2NS4xMmwtNjc3LjE0IDQ0MzEuMTcgLTEyNjQuOTcgMCA2NzcuMTQgLTQ0MzEuMTcgMTI2NC45NyAwem0xMDk4Ljg4IDMxNjUuMTJsMTI2Ni4wNSAwIC0xOTMuNDYgMTI2Ni4wNCAtMjUzMS4wMiAwIDY3Ny4xNCAtNDQzMS4xNyAxMjY0Ljk3IDAgLTQ4My42OCAzMTY1LjEyem0xODM1LjI0IDEyNjYuMDRsLTkwNC4zNCAtNDQzMS4xNyAxMjY0Ljk3IDAgNTYyLjU5IDI1MzIuMSAxMzM2LjQ4IC0yNTMyLjEgMTI2Ni4wNSAwIC0yMjU5LjcgNDQzMS4xNyAtMTI2Ni4wNCAwem0zMDQ2LjA0IC0zMTYuNTFsLTE1My4xNSAzMTYuNTEgLTEyNjQuOTcgMCAyMjU4LjYyIC00NDMxLjE3IDEyNjYuMDQgMCA5MDUuNDMgNDQzMS4xNyAtMTI2Ni4wNSAwIC01Ni40MiAtMzE2LjUxIC0xNjg5LjUxIDB6bTE0NTkuNTIgLTEyNjYuMDRsLTIyNy44MyAtMTI2Ni4wNSAtNjEzLjY3IDEyNjYuMDUgODQxLjUgMHoiLz4KICAgIDwvY2xpcFBhdGg+CiAgICAgIDxtYXNrIGlkPSJpZDMiPgogIDxsaW5lYXJHcmFkaWVudCBpZD0iaWQ0IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgeDE9IjI4NjM1LjU0IiB5MT0iOTU2My40NSIgeDI9IjI4NjM1LjU4IiB5Mj0iNDMyNC44Ij4KICAgPHN0b3Agb2Zmc2V0PSIwIiBzdHlsZT0ic3RvcC1vcGFjaXR5OjE7IHN0b3AtY29sb3I6d2hpdGUiLz4KICAgPHN0b3Agb2Zmc2V0PSIwLjUwOTgwNCIgc3R5bGU9InN0b3Atb3BhY2l0eTowLjUwMTk2MTsgc3RvcC1jb2xvcjp3aGl0ZSIvPgogICA8c3RvcCBvZmZzZXQ9IjEiIHN0eWxlPSJzdG9wLW9wYWNpdHk6MDsgc3RvcC1jb2xvcjp3aGl0ZSIvPgogIDwvbGluZWFyR3JhZGllbnQ+CiAgICAgICA8cmVjdCBzdHlsZT0iZmlsbDp1cmwoI2lkNCkiIHg9IjgyNDYuMjIiIHk9IjI3MDQuMiIgd2lkdGg9IjMwMjI2Ljc1IiBoZWlnaHQ9IjM0MzUuMiIvPgogICAgICA8L21hc2s+CiAgPGxpbmVhckdyYWRpZW50IGlkPSJpZDUiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIiB4MT0iODg4My4xNCIgeTE9IjkxNDUuNDIiIHgyPSIzNzUzNS4zNiIgeTI9IjkxNDUuNDIiPgogICA8c3RvcCBvZmZzZXQ9IjAiIHN0eWxlPSJzdG9wLW9wYWNpdHk6MTsgc3RvcC1jb2xvcjojRUQzMjM3Ii8+CiAgIDxzdG9wIG9mZnNldD0iMC40MTE3NjUiIHN0eWxlPSJzdG9wLW9wYWNpdHk6MTsgc3RvcC1jb2xvcjojRUQzMjM3Ii8+CiAgIDxzdG9wIG9mZnNldD0iMC41ODAzOTIiIHN0eWxlPSJzdG9wLW9wYWNpdHk6MTsgc3RvcC1jb2xvcjojRkZGMjEyIi8+CiAgIDxzdG9wIG9mZnNldD0iMC43MjE1NjkiIHN0eWxlPSJzdG9wLW9wYWNpdHk6MTsgc3RvcC1jb2xvcjojNkJCRTUwIi8+CiAgIDxzdG9wIG9mZnNldD0iMC44NTg4MjQiIHN0eWxlPSJzdG9wLW9wYWNpdHk6MTsgc3RvcC1jb2xvcjojMDBBNEU1Ii8+CiAgIDxzdG9wIG9mZnNldD0iMSIgc3R5bGU9InN0b3Atb3BhY2l0eToxOyBzdG9wLWNvbG9yOiMzMDM0NjkiLz4KICA8L2xpbmVhckdyYWRpZW50PgogPC9kZWZzPgogPGcgaWQ9IkNhbWFkYV94MDAyMF8xIj4KICA8bWV0YWRhdGEgaWQ9IkNvcmVsQ29ycElEXzBDb3JlbC1MYXllciIvPgogIDxnIGlkPSJfMTU0Nzk5ODkyNzM5MiI+CiAgIDxwYXRoIGNsYXNzPSJmaWwwIiBkPSJNMTI5MzUuNTMgNzcxMS40NWM5OC4wMiwtMzEyLjcxIDQzMC45OCwtNTY2LjIyIDc0My43LC01NjYuMjIgMzEyLjcxLDAgNDg2Ljc2LDI1My41MSAzODguNzUsNTY2LjIyIC05OC4wMiwzMTIuNzEgLTQzMC45OCw1NjYuMjIgLTc0My43LDU2Ni4yMiAtMzEyLjcxLDAgLTQ4Ni43NiwtMjUzLjUxIC0zODguNzUsLTU2Ni4yMnptNjUxNi45NCAwYzk4LjAyLC0zMTIuNzEgNDMwLjk4LC01NjYuMjIgNzQzLjcsLTU2Ni4yMiAzMTIuNzEsMCA0ODYuNzYsMjUzLjUxIDM4OC43NSw1NjYuMjIgLTk4LjAyLDMxMi43MSAtNDMwLjk4LDU2Ni4yMiAtNzQzLjcsNTY2LjIyIC0zMTIuNzEsMCAtNDg2Ljc2LC0yNTMuNTEgLTM4OC43NSwtNTY2LjIyeiIvPgogICA8cG9seWdvbiBjbGFzcz0iZmlsMSIgc3R5bGU9Im1hc2s6dXJsKCNpZDApIiBwb2ludHM9Ijg4ODMuMTMsODU2OS45OSAzNzUzNS4zNiw4NTY5Ljk5IDM3NTM1LjM2LDk3MjAuODYgODg4My4xMyw5NzIwLjg2ICIvPgogICA8cmVjdCBjbGFzcz0iZmlsMiIgdHJhbnNmb3JtPSJtYXRyaXgoMi4xMTA5OSAtMCAxLjI5MDkgLTIuMTEwOTkgMC4wMDE4MTMxMyAzODc2LjE2KSIgd2lkdGg9IjE4NzguMjMiIGhlaWdodD0iMTgzNi4xOCIvPgogICA8cG9seWdvbiBjbGFzcz0iZmlsMyIgcG9pbnRzPSI0NjgzLjM1LDM4NzYuMTYgNDc1MS41LDM4NzYuMTYgNjcyOC4xNyw2NTguNDggNjMzNS4yNCwwIDIzNzAuMzIsMCAiLz4KICAgPHBvbHlnb24gY2xhc3M9ImZpbDQiIHBvaW50cz0iNzEzMi42OSwwIDExMDk3LjYxLDAgNjMzNS4yNCw3NzUyLjMxIDQzOTUuOTMsNDQ1NC45OCAiLz4KICAgPHBvbHlnb24gY2xhc3M9ImZpbDUiIHBvaW50cz0iNzEzMi42OSwwIDExMDk3LjYxLDAgMTMwOTcuMjgsMzE5Ni44MSA5MTMyLjM2LDMxOTYuODEgIi8+CiAgIDxwb2x5Z29uIGNsYXNzPSJmaWw2IiBwb2ludHM9IjkwLjU3LDM4NzYuMTYgNDA1NS40OSwzODc2LjE2IDYzMzUuMjUsNzc1Mi4zMSAyMzcwLjMyLDc3NTIuMzEgIi8+CiAgIDxwYXRoIGNsYXNzPSJmaWw3IiBkPSJNMjM4MzQuNDcgNjQxMmMtMTA1NC4zMiwwIC0xNTA4LjM1LC00NzguNTUgLTEzNjEuOTMsLTE0MzYuNzMgMTQzLjc4LC05NDAuODkgNzQyLjkyLC0xNDExLjg4IDE3OTcuMjQsLTE0MTEuODhsMjA1Ny44NyAwIC0xOTMuNDcgMTI2Ni4wNCAtMjA1Ny44NyAwYy0yMTAuNjUsMCAtMzIzLjk0LDQ4LjYxIC0zMzguNzksMTQ1LjgzIC0xNy41MSwxMTQuNTEgNzkuNzgsMTcwLjY4IDI5MC40MywxNzAuNjhsOTQ5LjUzIDBjMTA1NS40LDAgMTUxMC42LDQ3MC45OSAxMzY2LjgyLDE0MTEuODggLTE0Ni40Myw5NTguMTggLTc0Ni43MiwxNDM2LjczIC0xODAyLjEyLDE0MzYuNzNsLTIwNTYuNzggMCAxOTMuNDYgLTEyNjYuMDQgMjA1Ni43OCAwYzIxMS43MywwIDMyNS4yNiwtNTcuMjUgMzQyLjYsLTE3MC42OCAxNC44NSwtOTcuMjIgLTgyLjUsLTE0NS44MyAtMjk0LjIzLC0xNDUuODNsLTk0OS41MyAwem0tMTQ3OTIuNTMgMTU4Mi41Nmw2NzcuMTMgLTQ0MzEuMTcgMjIxNC41MSAwYzEyNjYuMDQsMCAxNzg2LjE3LDczOC44OSAxNTYwLjUxLDIyMTUuNTkgLTIyNS42NiwxNDc2LjY5IC05NzEuNiwyMjE1LjU4IC0yMjM3LjY0LDIyMTUuNThsLTIyMTQuNTEgMHptMTc0OC42NCAtMzE2NS4xMmwtMjkwLjIgMTg5OS4wOCA5NDkuNTMgMGM0MjIuMzgsMCA2ODEuNCwtMzE2LjUxIDc3OC4xMywtOTQ5LjU0IDk2LjczLC02MzMuMDMgLTY1LjU0LC05NDkuNTQgLTQ4Ny45MiwtOTQ5LjU0bC05NDkuNTQgMHptNTkzMC43IDBsLTk2LjczIDYzMy4wMiA5NDkuNTQgMGMyMTEuNzMsMCAzMzIuNTIsLTEwNC43OCAzNjQuODcsLTMxNi41MSAzMi4xOSwtMjEwLjY1IC01Ni40MSwtMzE2LjUxIC0yNjguMTQsLTMxNi41MWwtOTQ5LjU0IDB6bTIyNi4xNSAxODk5LjA4bC01MTYuMzYgMCAtMTkzLjQ2IDEyNjYuMDQgLTEyNjQuOTcgMCA2NzcuMTMgLTQ0MzEuMTcgMjIxNC41MSAwYzEwNTUuNCwwIDE1MDEuODUsNTI4LjI0IDEzNDAuNzMsMTU4Mi41NiAtMTA4LjQ2LDcwOS43MiAtNDE3LjkyLDExNzkuNjMgLTkyNy42NCwxNDExLjg4bDgwOC44NSAxNDM2LjczIC0xNDIzLjc2IDAgLTcxNS4wMyAtMTI2Ni4wNHptMTE0MzcgLTMxNjUuMTJsLTY3Ny4xNCA0NDMxLjE3IC0xMjY0Ljk3IDAgNjc3LjE0IC00NDMxLjE3IDEyNjQuOTcgMHptMTA5OC44OCAzMTY1LjEybDEyNjYuMDUgMCAtMTkzLjQ2IDEyNjYuMDQgLTI1MzEuMDIgMCA2NzcuMTQgLTQ0MzEuMTcgMTI2NC45NyAwIC00ODMuNjggMzE2NS4xMnptMTgzNS4yNCAxMjY2LjA0bC05MDQuMzQgLTQ0MzEuMTcgMTI2NC45NyAwIDU2Mi41OSAyNTMyLjEgMTMzNi40OCAtMjUzMi4xIDEyNjYuMDUgMCAtMjI1OS43IDQ0MzEuMTcgLTEyNjYuMDQgMHptMzA0Ni4wNCAtMzE2LjUxbC0xNTMuMTUgMzE2LjUxIC0xMjY0Ljk3IDAgMjI1OC42MiAtNDQzMS4xNyAxMjY2LjA0IDAgOTA1LjQzIDQ0MzEuMTcgLTEyNjYuMDUgMCAtNTYuNDIgLTMxNi41MSAtMTY4OS41MSAwem0xNDU5LjUyIC0xMjY2LjA0bC0yMjcuODMgLTEyNjYuMDUgLTYxMy42NyAxMjY2LjA1IDg0MS41IDB6Ii8+CiAgIDxnIHN0eWxlPSJjbGlwLXBhdGg6dXJsKCNpZDIpIj4KICAgIDxnPgogICAgIDxwYXRoIGlkPSJfMSIgY2xhc3M9ImZpbDgiIHN0eWxlPSJtYXNrOnVybCgjaWQzKSIgZD0iTTM4NDY5LjI1IDI3MDcuOTJsLTMwMjE5LjMyIDBjMCw5NzYuMDEgMCwxOTUyLjAxIDAsMjkyOC4wMiAxMDA3My4xMSwxNzY1LjQ3IDIwMjQxLjY0LC0xODYwLjkyIDMwMjE5LjMyLDBsMCAtMjkyOC4wMnoiLz4KICAgIDwvZz4KICAgPC9nPgogICA8cGF0aCBjbGFzcz0iZmlsOSIgZD0iTTIzODM0LjQ3IDY0MTJjLTEwNTQuMzIsMCAtMTUwOC4zNSwtNDc4LjU1IC0xMzYxLjkzLC0xNDM2LjczIDE0My43OCwtOTQwLjg5IDc0Mi45MiwtMTQxMS44OCAxNzk3LjI0LC0xNDExLjg4bDIwNTcuODcgMCAtMTkzLjQ3IDEyNjYuMDQgLTIwNTcuODcgMGMtMjEwLjY1LDAgLTMyMy45NCw0OC42MSAtMzM4Ljc5LDE0NS44MyAtMTcuNTEsMTE0LjUxIDc5Ljc4LDE3MC42OCAyOTAuNDMsMTcwLjY4bDk0OS41MyAwYzEwNTUuNCwwIDE1MTAuNiw0NzAuOTkgMTM2Ni44MiwxNDExLjg4IC0xNDYuNDMsOTU4LjE4IC03NDYuNzIsMTQzNi43MyAtMTgwMi4xMiwxNDM2LjczbC0yMDU2Ljc4IDAgMTkzLjQ2IC0xMjY2LjA0IDIwNTYuNzggMGMyMTEuNzMsMCAzMjUuMjYsLTU3LjI1IDM0Mi42LC0xNzAuNjggMTQuODUsLTk3LjIyIC04Mi41LC0xNDUuODMgLTI5NC4yMywtMTQ1LjgzbC05NDkuNTMgMHptLTE0NzkyLjUzIDE1ODIuNTZsNjc3LjEzIC00NDMxLjE3IDIyMTQuNTEgMGMxMjY2LjA0LDAgMTc4Ni4xNyw3MzguODkgMTU2MC41MSwyMjE1LjU5IC0yMjUuNjYsMTQ3Ni42OSAtOTcxLjYsMjIxNS41OCAtMjIzNy42NCwyMjE1LjU4bC0yMjE0LjUxIDB6bTE3NDguNjQgLTMxNjUuMTJsLTI5MC4yIDE4OTkuMDggOTQ5LjUzIDBjNDIyLjM4LDAgNjgxLjQsLTMxNi41MSA3NzguMTMsLTk0OS41NCA5Ni43MywtNjMzLjAzIC02NS41NCwtOTQ5LjU0IC00ODcuOTIsLTk0OS41NGwtOTQ5LjU0IDB6bTU5MzAuNyAwbC05Ni43MyA2MzMuMDIgOTQ5LjU0IDBjMjExLjczLDAgMzMyLjUyLC0xMDQuNzggMzY0Ljg3LC0zMTYuNTEgMzIuMTksLTIxMC42NSAtNTYuNDEsLTMxNi41MSAtMjY4LjE0LC0zMTYuNTFsLTk0OS41NCAwem0yMjYuMTUgMTg5OS4wOGwtNTE2LjM2IDAgLTE5My40NiAxMjY2LjA0IC0xMjY0Ljk3IDAgNjc3LjEzIC00NDMxLjE3IDIyMTQuNTEgMGMxMDU1LjQsMCAxNTAxLjg1LDUyOC4yNCAxMzQwLjczLDE1ODIuNTYgLTEwOC40Niw3MDkuNzIgLTQxNy45MiwxMTc5LjYzIC05MjcuNjQsMTQxMS44OGw4MDguODUgMTQzNi43MyAtMTQyMy43NiAwIC03MTUuMDMgLTEyNjYuMDR6bTExNDM3IC0zMTY1LjEybC02NzcuMTQgNDQzMS4xNyAtMTI2NC45NyAwIDY3Ny4xNCAtNDQzMS4xNyAxMjY0Ljk3IDB6bTEwOTguODggMzE2NS4xMmwxMjY2LjA1IDAgLTE5My40NiAxMjY2LjA0IC0yNTMxLjAyIDAgNjc3LjE0IC00NDMxLjE3IDEyNjQuOTcgMCAtNDgzLjY4IDMxNjUuMTJ6bTE4MzUuMjQgMTI2Ni4wNGwtOTA0LjM0IC00NDMxLjE3IDEyNjQuOTcgMCA1NjIuNTkgMjUzMi4xIDEzMzYuNDggLTI1MzIuMSAxMjY2LjA1IDAgLTIyNTkuNyA0NDMxLjE3IC0xMjY2LjA0IDB6bTMwNDYuMDQgLTMxNi41MWwtMTUzLjE1IDMxNi41MSAtMTI2NC45NyAwIDIyNTguNjIgLTQ0MzEuMTcgMTI2Ni4wNCAwIDkwNS40MyA0NDMxLjE3IC0xMjY2LjA1IDAgLTU2LjQyIC0zMTYuNTEgLTE2ODkuNTEgMHptMTQ1OS41MiAtMTI2Ni4wNGwtMjI3LjgzIC0xMjY2LjA1IC02MTMuNjcgMTI2Ni4wNSA4NDEuNSAweiIvPgogICA8cGF0aCBjbGFzcz0iZmlsNyIgZD0iTTE1MzQ0LjE5IDE1NzAuMjJsLTYwNS42NSAwIDAgMzU4LjAzIDIwNC4xMSAwIDAgNTQ1LjQxYy0xNi43Myw2LjY5IC00Ni44NCwxMC4wNCAtODcsMTAuMDQgLTIwNy40NiwwIC00MTguMjYsLTE5Ny40MyAtNDE4LjI2LC03MzkuNDkgMCwtNTg1LjU3IDIzNy41NywtNzg5LjY4IDUzOC43MiwtNzg5LjY4IDEwNy4wOCwwIDE5MC43MywxNi43MyAyNTcuNjUsNTAuMTlsNzMuNjIgLTM3OC4xMWMtNzAuMjcsLTMzLjQ3IC0xOTQuMDgsLTY2LjkzIC0zNjQuNzMsLTY2LjkzIC00ODUuMTgsMCAtOTUwLjMsMzQxLjMgLTk2MC4zMywxMTYxLjEgLTYuNjksMzg4LjE1IDk3LjA0LDcyMi43NiAyOTEuMTIsOTEwLjE1IDE0Ny4yMywxNTAuNTcgMzQ0LjY0LDIyNC4xOSA2MDUuNjQsMjI0LjE5IDE2My45NywwIDM2OC4wNywtNDAuMTYgNDY1LjExLC04MC4zMWwwIC0xMjA0LjZ6bTM5OC4yIDEyNjQuODNsNDM4LjM0IDAgMCAtODMzLjE4YzAsLTY2LjkzIDYuNjksLTEyNy4xNSAyMC4wOCwtMTYzLjk3IDQ2Ljg0LC0xNjcuMyAxNzAuNjUsLTIzMC44OCAyNjQuMzQsLTIzMC44OCAzNi44MSwwIDY2LjkzLDAgOTMuNjksMy4zNWwwIC00MzEuNjVjLTIzLjQyLC02LjY5IC00Ni44NSwtMTAuMDQgLTkzLjY5LC0xMC4wNCAtMTE3LjExLDAgLTI1MC45NSw5My43IC0zMjEuMjIsMjY3LjY5bC0xMy4zOSAwIC0yMy40MyAtMjM3LjU3IC0zNzguMTEgMGM2LjY5LDE1My45MiAxMy4zOCwzMzEuMjYgMTMuMzgsNDkxLjg4bDAgMTE0NC4zN3ptMjE5OC40MSAtOTgwLjQxYzAsLTMzNC42MSAtODAuMywtNjgyLjYxIC01NzguODgsLTY4Mi42MSAtMjMwLjg4LDAgLTQxOC4yNiw3My42MSAtNTExLjk1LDEyMy44MWw4MC4zIDI5Ny44YzEwMC4zOSwtNjAuMjMgMjA0LjEyLC05Ny4wNCAzMzQuNjEsLTk3LjA0IDE1Ny4yNywwIDIzMC44OCw5My43IDIzMC44OCwyMjQuMTlsMCAzNi44MWMtMzcxLjQyLDMuMzUgLTc0OS41MywxNzcuMzQgLTc0OS41Myw2MDguOTkgMCwyODcuNzYgMTg0LjA0LDQ5NS4yMiA0MzEuNjUsNDk1LjIyIDE0My44OCwwIDI3NC4zOCwtNjMuNTcgMzYxLjM4LC0xODcuMzhsMTAuMDQgMCAyMy40MiAxNjAuNjIgMzkxLjUgMGMtMTYuNzMsLTExMC40MiAtMjMuNDIsLTI0NC4yNyAtMjMuNDIsLTM3NC43N2wwIC02MDUuNjR6bS00MzEuNjUgNDY4LjQ1YzAsMzAuMTEgLTMuMzQsNTMuNTQgLTEwLjA0LDc2Ljk2IC0zMC4xMSw5Ny4wNCAtMTA3LjA3LDE0MC41NCAtMTgwLjY5LDE0MC41NCAtNjYuOTMsMCAtMTU3LjI3LC02MC4yMyAtMTU3LjI3LC0yMjAuODUgMCwtMjI3LjUzIDIwNC4xMiwtMjc3LjczIDM0OCwtMjgxLjA3bDAgMjg0LjQyem0tNTYuODggLTE3OTMuNTJsLTIzMC44OCA0NjguNDUgMjc0LjM4IDAgMzM3Ljk2IC00NjguNDUgLTM4MS40NiAwem0xNDIyLjEyIDIzMDUuNDdsMCAtMTMyNS4wNiAzNzQuNzYgMCAwIDEzMjUuMDYgNDM4LjM0IDAgMCAtMTYzNi4yNSAtODEzLjEgMCAwIC01Ni44OGMwLC0xNTMuOTIgNjYuOTIsLTI5MS4xMiAzMDQuNDksLTI5MS4xMiAxMzMuODUsMCAyMzAuODgsMjYuNzcgMzA3Ljg0LDUzLjU0bDYwLjIzIC0zNDQuNjZjLTg3LC00MC4xNSAtMjI3LjUzLC02Ni45MiAtMzg0LjgsLTY2LjkyIC01OTIuMjYsMCAtNzI2LjExLDQwOC4yMiAtNzI2LjExLDYxOS4wM2wwIDg3IC0yMjAuODUgMCAwIDMxMS4xOSAyMjAuODUgMCAwIDEzMjUuMDYgNDM4LjM0IDB6bTIxMDEuMzggLTM3MS40MmMtNDYuODUsMjMuNDIgLTEwMC4zOSwzMy40NyAtMTYzLjk3LDMzLjQ3IC0yMDQuMTEsMCAtMzI3LjkyLC0xODAuNjkgLTMyNy45MiwtNDc1LjE1IDAsLTI4NC40MiAxMjMuODEsLTQ4NS4xOSAzMzQuNjEsLTQ4NS4xOSA3My42MiwwIDEyNy4xNSwxNi43NCAxNjMuOTYsMzAuMTFsNTYuODggLTM0NC42NGMtNDMuNSwtMjAuMDggLTEzNy4xOSwtNDMuNSAtMjQwLjkyLC00My41IC00NTEuNzIsMCAtNzQ5LjUzLDM1MS4zNCAtNzQ5LjUzLDg1Ni42MSAwLDUzMi4wMyAyNzEuMDQsODE5LjggNjg1Ljk1LDgxOS44IDEyMy44MSwwIDIzNC4yMywtMjYuNzcgMjc3LjczLC00Ni44NWwtMzYuOCAtMzQ0LjY1em0xNDc1LjY1IC02MDguOTljMCwtMzM0LjYxIC04MC4zLC02ODIuNjEgLTU3OC44OCwtNjgyLjYxIC0yMzAuODgsMCAtNDE4LjI2LDczLjYxIC01MTEuOTUsMTIzLjgxbDgwLjMgMjk3LjhjMTAwLjM5LC02MC4yMyAyMDQuMTIsLTk3LjA0IDMzNC42MSwtOTcuMDQgMTU3LjI3LDAgMjMwLjg4LDkzLjcgMjMwLjg4LDIyNC4xOWwwIDM2LjgxYy0zNzEuNDIsMy4zNSAtNzQ5LjUzLDE3Ny4zNCAtNzQ5LjUzLDYwOC45OSAwLDI4Ny43NiAxODQuMDQsNDk1LjIyIDQzMS42NSw0OTUuMjIgMTQzLjg4LDAgMjc0LjM4LC02My41NyAzNjEuMzgsLTE4Ny4zOGwxMC4wNCAwIDIzLjQyIDE2MC42MiAzOTEuNDkgMGMtMTYuNzMsLTExMC40MiAtMjMuNDIsLTI0NC4yNyAtMjMuNDIsLTM3NC43N2wwIC02MDUuNjR6bS00MzEuNjUgNDY4LjQ1YzAsMzAuMTEgLTMuMzUsNTMuNTQgLTEwLjA0LDc2Ljk2IC0zMC4xMSw5Ny4wNCAtMTA3LjA3LDE0MC41NCAtMTgwLjY5LDE0MC41NCAtNjYuOTMsMCAtMTU3LjI3LC02MC4yMyAtMTU3LjI3LC0yMjAuODUgMCwtMjI3LjUzIDIwNC4xMiwtMjc3LjczIDM0OCwtMjgxLjA3bDAgMjg0LjQyem0yOTg4LjA5IDUxMS45NmMtMTMwLjUsLTE2My45NiAtMjQwLjkyLC0zMTEuMTkgLTMxNC41NCwtNDA0Ljg4IDE1MC41NywtMTgwLjY5IDI1NC4zLC00ODguNTMgMjgxLjA3LC03OTYuMzdsLTM3MS40MiAwYy02LjY5LDE3MC42NSAtMjMuNDIsMzgxLjQ2IC0xMDAuMzgsNTI4LjY5IC04NywtMTEwLjQyIC0yMzQuMjMsLTMzMS4yNyAtMzMxLjI3LC00NzguNWwwIC0xMy4zOGMzMjQuNTgsLTIyNC4xOSAzODguMTUsLTQwOC4yMiAzODguMTUsLTYxMi4zNCAwLC0zMDQuNSAtMjA3LjQ2LC01MDUuMjcgLTQ5NS4yMywtNTA1LjI3IC0zNTEuMzQsMCAtNTY1LjQ5LDI1NC4zMSAtNTY1LjQ5LDU2Mi4xNSAwLDE1Ny4yNiA0Ni44NSwzMjcuOTIgMTY3LjMsNDg4LjUzbDAgMTAuMDRjLTIyNC4xOSwxNDAuNTQgLTM1NC42OSwzNDQuNjYgLTM1NC42OSw2MTUuNjggMCwzNTEuMzUgMjMwLjg4LDYzMi40MiA2MjIuMzcsNjMyLjQyIDE5MC43MywwIDM2OC4wNywtNjYuOTIgNDg4LjUzLC0xNzQgNDMuNSw2My41NyA3My42MiwxMDAuMzggMTA3LjA3LDE0Ny4yM2w0NzguNSAwem0tOTkzLjc5IC0yOTcuODFjLTE4NC4wNCwwIC0zMDEuMTUsLTE2Ny4zMSAtMzAxLjE1LC0zNjEuMzggMCwtMTQwLjU0IDYzLjU3LC0yNDQuMjYgMTI3LjE1LC0zMTEuMTkgMTI3LjE1LDE4Ny4zOCAyOTEuMTEsNDE4LjI2IDQwOC4yMiw1NjUuNDkgLTU2Ljg4LDY2LjkzIC0xMzAuNDksMTA3LjA3IC0yMzQuMjMsMTA3LjA3em0zMC4xMSAtMTY5My4xM2MxMjAuNDYsMCAxNDcuMjMsMTMwLjUgMTQ3LjIzLDIzNC4yMyAwLDEzMC40OSAtNTMuNTQsMjQ0LjI2IC0xOTQuMDcsMzU0LjY4IC03Ni45NiwtMTEwLjQyIC0xMTAuNDMsLTIwNy40NSAtMTEwLjQzLC0zMzQuNjEgMCwtMTQwLjU0IDU2Ljg5LC0yNTQuMyAxNTcuMjcsLTI1NC4zem0zMjMyLjM2IDE5OTAuOTRsMzkxLjQ5IDAgLTEzNy4xOSAtMjI1NS4yOCAtNDYxLjc2IDAgLTE4MC42OSA4MTYuNDVjLTU2Ljg4LDI4NC40MiAtMTA3LjA3LDUzOC43MiAtMTQwLjU0LDc4OS42OGwtMTAuMDQgMGMtNDAuMTYsLTI1NC4zIC05Ny4wNCwtNTA1LjI2IC0xNTcuMjcsLTc4OS42OGwtMTgwLjY5IC04MTYuNDUgLTQ2NS4xMSAwIC0xNjAuNjEgMjI1NS4yOCAzNzQuNzYgMCA0MC4xNiAtNzgyLjk5YzEwLjA0LC0yMjQuMTkgMjYuNzcsLTUwOC42MSAzMy40NiwtNzUyLjg4bDYuNjkgMGMzNi44MSwyNDQuMjcgOTcuMDQsNTI1LjM0IDE0MC41NCw3MDYuMDNsMTg3LjM4IDc5My4wMyAzMDcuODQgMCAxOTcuNDIgLTgwNi40MmM0My41LC0xNzQgMTAzLjczLC00NTEuNzIgMTQzLjg4LC02OTIuNjVsNi42OSAwYy0zLjM1LDI0MC45MyAxMC4wNCw1MzIuMDMgMjMuNDIsNzQ2LjE4bDQwLjE2IDc4OS42OHptMTkwMC42MSAtOTgwLjQxYzAsLTMzNC42MSAtODAuMywtNjgyLjYxIC01NzguODgsLTY4Mi42MSAtMjMwLjg4LDAgLTQxOC4yNiw3My42MSAtNTExLjk1LDEyMy44MWw4MC4zIDI5Ny44YzEwMC4zOSwtNjAuMjMgMjA0LjEyLC05Ny4wNCAzMzQuNjEsLTk3LjA0IDE1Ny4yNywwIDIzMC44OCw5My43IDIzMC44OCwyMjQuMTlsMCAzNi44MWMtMzcxLjQyLDMuMzUgLTc0OS41MywxNzcuMzQgLTc0OS41Myw2MDguOTkgMCwyODcuNzYgMTg0LjA0LDQ5NS4yMiA0MzEuNjUsNDk1LjIyIDE0My44OCwwIDI3NC4zOCwtNjMuNTcgMzYxLjM4LC0xODcuMzhsMTAuMDQgMCAyMy40MiAxNjAuNjIgMzkxLjUgMGMtMTYuNzMsLTExMC40MiAtMjMuNDIsLTI0NC4yNyAtMjMuNDIsLTM3NC43N2wwIC02MDUuNjR6bS00MzEuNjUgNDY4LjQ1YzAsMzAuMTEgLTMuMzQsNTMuNTQgLTEwLjA0LDc2Ljk2IC0zMC4xMSw5Ny4wNCAtMTA3LjA3LDE0MC41NCAtMTgwLjY5LDE0MC41NCAtNjYuOTMsMCAtMTU3LjI3LC02MC4yMyAtMTU3LjI3LC0yMjAuODUgMCwtMjI3LjUzIDIwNC4xMiwtMjc3LjczIDM0OCwtMjgxLjA3bDAgMjg0LjQyem04NDkuOTMgNTExLjk2bDQzOC4zNCAwIDAgLTIzMTUuNTEgLTQzOC4zNCAwIDAgMjMxNS41MXptODYzLjMyIDBsNDM4LjM0IDAgMCAtMTAxNy4yMmMwLC0zNi44IDEwLjA0LC05Ny4wNCAxNi43MywtMTIzLjggMzMuNDYsLTExMC40MiA5Ny4wNCwtMTUzLjkyIDE3MC42NiwtMTUzLjkyIDEzMC40OSwwIDE2MC42MSwxNDAuNTQgMTYwLjYxLDMwMS4xNWwwIDk5My43OSA0MzguMzMgMCAwIC05OTMuNzljMCwtNDE0LjkyIC0xMTcuMTEsLTY2OS4yMiAtNDE4LjI2LC02NjkuMjIgLTgwLjMsMCAtMTU3LjI2LDIzLjQyIC0yMjAuODQsNjAuMjMgLTUzLjU0LDM2LjggLTEwMC4zOSw4MC4zIC0xNDAuNTQsMTM3LjE4bC02LjY5IDAgMCAtODQ5LjkxIC00MzguMzQgMCAwIDIzMTUuNTF6bTI3NDcuMTcgLTk4MC40MWMwLC0zMzQuNjEgLTgwLjMsLTY4Mi42MSAtNTc4Ljg4LC02ODIuNjEgLTIzMC44OCwwIC00MTguMjYsNzMuNjEgLTUxMS45NSwxMjMuODFsODAuMyAyOTcuOGMxMDAuMzksLTYwLjIzIDIwNC4xMiwtOTcuMDQgMzM0LjYxLC05Ny4wNCAxNTcuMjcsMCAyMzAuODgsOTMuNyAyMzAuODgsMjI0LjE5bDAgMzYuODFjLTM3MS40MiwzLjM1IC03NDkuNTMsMTc3LjM0IC03NDkuNTMsNjA4Ljk5IDAsMjg3Ljc2IDE4NC4wMyw0OTUuMjIgNDMxLjY1LDQ5NS4yMiAxNDMuODgsMCAyNzQuMzgsLTYzLjU3IDM2MS4zOCwtMTg3LjM4bDEwLjA0IDAgMjMuNDIgMTYwLjYyIDM5MS41IDBjLTE2LjczLC0xMTAuNDIgLTIzLjQyLC0yNDQuMjcgLTIzLjQyLC0zNzQuNzdsMCAtNjA1LjY0em0tNDMxLjY1IDQ2OC40NWMwLDMwLjExIC0zLjM0LDUzLjU0IC0xMC4wNCw3Ni45NiAtMzAuMTEsOTcuMDQgLTEwNy4wNywxNDAuNTQgLTE4MC42OSwxNDAuNTQgLTY2LjkzLDAgLTE1Ny4yNywtNjAuMjMgLTE1Ny4yNywtMjIwLjg1IDAsLTIyNy41MyAyMDQuMTIsLTI3Ny43MyAzNDgsLTI4MS4wN2wwIDI4NC40MnptODQ5LjkzIDUxMS45Nmw0MzguMzQgMCAwIC04MzMuMThjMCwtNjYuOTMgNi42OSwtMTI3LjE1IDIwLjA4LC0xNjMuOTcgNDYuODQsLTE2Ny4zIDE3MC42NSwtMjMwLjg4IDI2NC4zMywtMjMwLjg4IDM2LjgxLDAgNjYuOTMsMCA5My43LDMuMzVsMCAtNDMxLjY1Yy0yMy40MiwtNi42OSAtNDYuODUsLTEwLjA0IC05My43LC0xMC4wNCAtMTE3LjExLDAgLTI1MC45NSw5My43IC0zMjEuMjIsMjY3LjY5bC0xMy4zOCAwIC0yMy40MyAtMjM3LjU3IC0zNzguMTEgMGM2LjY5LDE1My45MiAxMy4zOSwzMzEuMjYgMTMuMzksNDkxLjg4bDAgMTE0NC4zN3ptMTUzMi41NCAwbDAgLTE2MzYuMjUgLTQzOC4zNCAwIDAgMTYzNi4yNSA0MzguMzQgMHptLTIyNC4xOSAtMjMwOC44MmMtMTIwLjQ3LDAgLTIyNy41NCw5My42OSAtMjI0LjE5LDI0MC45MiAtMy4zNSwxNDAuNTQgOTcuMDMsMjM3LjU3IDIxNy41LDIzNy41NyAxMzMuODQsMCAyMzQuMjIsLTk3LjA0IDIzMC44OCwtMjM3LjU3IDAsLTE0Ny4yMyAtOTcuMDQsLTI0MC45MiAtMjI0LjE5LC0yNDAuOTJ6bTE3NDYuNjkgMTMyOC40MWMwLC0zMzQuNjEgLTgwLjMsLTY4Mi42MSAtNTc4Ljg4LC02ODIuNjEgLTIzMC44OCwwIC00MTguMjYsNzMuNjEgLTUxMS45NiwxMjMuODFsODAuMyAyOTcuOGMxMDAuMzksLTYwLjIzIDIwNC4xMiwtOTcuMDQgMzM0LjYxLC05Ny4wNCAxNTcuMjcsMCAyMzAuODgsOTMuNyAyMzAuODgsMjI0LjE5bDAgMzYuODFjLTM3MS40MiwzLjM1IC03NDkuNTMsMTc3LjM0IC03NDkuNTMsNjA4Ljk5IDAsMjg3Ljc2IDE4NC4wMyw0OTUuMjIgNDMxLjY1LDQ5NS4yMiAxNDMuODgsMCAyNzQuMzgsLTYzLjU3IDM2MS4zOCwtMTg3LjM4bDEwLjA0IDAgMjMuNDIgMTYwLjYyIDM5MS40OSAwYy0xNi43MywtMTEwLjQyIC0yMy40MiwtMjQ0LjI3IC0yMy40MiwtMzc0Ljc3bDAgLTYwNS42NHptLTQzMS42NSA0NjguNDVjMCwzMC4xMSAtMy4zNSw1My41NCAtMTAuMDQsNzYuOTYgLTMwLjExLDk3LjA0IC0xMDcuMDcsMTQwLjU0IC0xODAuNjksMTQwLjU0IC02Ni45MywwIC0xNTcuMjcsLTYwLjIzIC0xNTcuMjcsLTIyMC44NSAwLC0yMjcuNTMgMjA0LjEyLC0yNzcuNzMgMzQ4LC0yODEuMDdsMCAyODQuNDJ6Ii8+CiAgPC9nPgogPC9nPgo8L3N2Zz4K" alt="Gráfica &amp; Malharia D.R. Silva" class="h-12 sm:h-14 w-auto"></a>
+
+                <!-- Menu Desktop -->
+                <nav class="hidden lg:flex items-center gap-7 font-medium text-sm text-slate-700">
+                    <a href="#inicio" class="hover:text-brand-royal transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-brand-royal hover:after:w-full after:transition-all">Início</a>
+                    <a href="#quem-somos" class="hover:text-brand-royal transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-brand-royal hover:after:w-full after:transition-all">Quem Somos?</a>
+                    <a href="#catalogo" class="hover:text-brand-royal transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-brand-royal hover:after:w-full after:transition-all">Produtos & Serviços</a>
+                    <a href="#contato" class="hover:text-brand-royal transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-brand-royal hover:after:w-full after:transition-all">Contato</a>
+                </nav>
+
+                <!-- Botão WhatsApp Desktop + Menu Mobile -->
+                <div class="flex items-center gap-3">
+                    <button onclick="openQuoteModal('Orçamento Geral')" class="hidden sm:inline-flex items-center gap-2 bg-brand-whatsapp hover:bg-brand-whatsappDark text-white font-semibold text-sm px-6 py-2.5 rounded-lg shadow-lg shadow-green-500/30 transition-all hover:scale-105 active:scale-95">
+                        <i class="wa w-4 h-4" aria-hidden="true"></i>
+                        <span>Solicitar Orçamento</span>
+                    </button>
+
+                    <button id="mobile-menu-btn" aria-label="Abrir Menu" class="lg:hidden p-2.5 rounded-xl bg-slate-100 text-brand-navy hover:bg-slate-200 transition-colors">
+                        <i data-lucide="menu" id="menu-icon" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menu Mobile Dropdown -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 shadow-xl">
+            <div class="px-4 pt-3 pb-6 space-y-2">
+                <a href="#inicio" class="mobile-link block px-4 py-3 rounded-xl font-medium text-slate-700 hover:bg-slate-50 hover:text-brand-royal">Início</a>
+                <a href="#servicos" class="mobile-link block px-4 py-3 rounded-xl font-medium text-slate-700 hover:bg-slate-50 hover:text-brand-royal">O que fazemos</a>
+                <a href="#catalogo" class="mobile-link block px-4 py-3 rounded-xl font-medium text-slate-700 hover:bg-slate-50 hover:text-brand-royal">Produtos & Serviços</a>
+                <a href="#quem-somos" class="mobile-link block px-4 py-3 rounded-xl font-medium text-slate-700 hover:bg-slate-50 hover:text-brand-royal">Quem Somos?</a>
+                <a href="#contato" class="mobile-link block px-4 py-3 rounded-xl font-medium text-slate-700 hover:bg-slate-50 hover:text-brand-royal">Contato</a>
+                <button onclick="openQuoteModal('Orçamento Geral')" class="w-full mt-2 inline-flex items-center justify-center gap-2 bg-brand-whatsapp hover:bg-brand-whatsappDark text-white font-semibold px-5 py-3 rounded-xl shadow-md">
+                    <i class="wa w-5 h-5" aria-hidden="true"></i>
+                    Solicitar Orçamento
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. HERO SECTION -->
+    <aside class="side-nav"><a href="#inicio" aria-label="Início" title="Início"><i data-lucide="home" class="w-6 h-6"></i></a><a href="#servicos" aria-label="Serviços" title="Serviços"><i data-lucide="layout-grid" class="w-6 h-6"></i></a><a href="#catalogo" aria-label="Produtos" title="Produtos"><i data-lucide="monitor" class="w-6 h-6"></i></a><a href="#quem-somos" aria-label="Quem Somos?" title="Quem Somos?"><i data-lucide="users" class="w-6 h-6"></i></a></aside>
+    <section id="inicio" class="hero-v2">
+        <div class="wrap">
+            <div class="hero-text">
+                <h1>A IDENTIDADE VISUAL<span>COMEÇA AQUI!</span></h1>
+                <p>Soluções completas em comunicação visual, uniformes personalizados e brindes de alta qualidade para sua empresa, time ou evento.</p>
+                <div class="flex flex-wrap gap-4 mt-6">
+                    <button onclick="openQuoteModal('Orçamento Geral')" class="b1">Fazer Orçamento</button>
+                    <a href="#catalogo" class="b2">Ver Catálogo</a>
+                </div>
+            </div>
+        </div>
+        <img class="hero-art" src="imagens/inicio/hero-produtos.png" alt="Uniformes, camisas, boné e troféu personalizados" style="transform: translateX(-50px);">
+    </section>
+
+    <!-- 3. SEÇÃO "O QUE FAZEMOS / NOSSOS SERVIÇOS" -->
+    <section id="servicos" class="py-16 sm:py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center md:text-left mb-12 flex flex-col md:flex-row md:items-end justify-between gap-4">
+                <div>
+                    <span class="text-sm font-bold uppercase tracking-widest text-brand-cyan">O que fazemos</span>
+                    <h2 class="font-display font-black text-3xl sm:text-4xl text-brand-navy mt-1">Nossos Serviços</h2>
+                </div>
+                <p class="text-slate-600 max-w-md text-sm sm:text-base">
+                    Unimos tecnologia de impressão, costura de alta qualidade e criatividade para destacar a sua marca.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1: Malharia & Uniformes -->
+                <div class="card-hover bg-white rounded-2xl overflow-hidden shadow-lg shadow-slate-200/70 border border-slate-100 flex flex-col">
+                    <div class="card-head p-6 flex items-center gap-4 text-white">
+                        <div class="w-12 h-12 rounded-2xl bg-white/20 backdrop-blur-sm flex items-center justify-center shrink-0">
+                            <i data-lucide="shirt" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-display font-bold text-xl">Malharia & Uniformes</h3>
+                    </div>
+<img src="imagens/servicos/malharia-e-uniformes.png" alt="Malharia & Uniformes" class="w-full block" style="transform: translateX(0px);">
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                                Confecção própria de uniformes esportivos, escolares, camisas polo, camisas sociais e abadás com tecidos confortáveis e estampa duradoura.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-6">
+                                <span class="text-xs font-medium bg-indigo-50 text-brand-royal px-3 py-1 rounded-full">Esportivos</span>
+                                <span class="text-xs font-medium bg-indigo-50 text-brand-royal px-3 py-1 rounded-full">Escolares</span>
+                                <span class="text-xs font-medium bg-indigo-50 text-brand-royal px-3 py-1 rounded-full">Polo & Social</span>
+                            </div>
+                        </div>
+                        <a href="#catalogo" onclick="filterCategory('uniformes')" class="inline-flex items-center gap-2 text-sm font-bold text-brand-purple hover:text-brand-royal transition-colors">
+                            Explorar categoria <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 2: Comunicação Visual -->
+                <div class="card-hover bg-white rounded-2xl overflow-hidden shadow-lg shadow-slate-200/70 border border-slate-100 flex flex-col">
+                    <div class="card-head p-6 flex items-center gap-4 text-white">
+                        <div class="w-12 h-12 rounded-2xl bg-white/20 backdrop-blur-sm flex items-center justify-center shrink-0">
+                            <i data-lucide="megaphone" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-display font-bold text-xl">Comunicação Visual</h3>
+                    </div>
+<img src="imagens/servicos/comunicacao-visual.png" alt="Comunicação Visual" class="w-full block" style="transform: translateX(0px);">
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                                Projetos de alto impacto visual para sua loja ou empresa: fachadas, placas em ACM, letra caixa, lonas, banners, adesivos e materiais publicitários.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-6">
+                                <span class="text-xs font-medium bg-sky-50 text-brand-cyan px-3 py-1 rounded-full">Fachadas ACM</span>
+                                <span class="text-xs font-medium bg-sky-50 text-brand-cyan px-3 py-1 rounded-full">Letra Caixa</span>
+                                <span class="text-xs font-medium bg-sky-50 text-brand-cyan px-3 py-1 rounded-full">Lonas & Banners</span>
+                            </div>
+                        </div>
+                        <a href="#catalogo" onclick="filterCategory('comunicacao')" class="inline-flex items-center gap-2 text-sm font-bold text-brand-cyan hover:text-brand-blue transition-colors">
+                            Explorar categoria <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 3: Brindes Personalizados -->
+                <div class="card-hover bg-white rounded-2xl overflow-hidden shadow-lg shadow-slate-200/70 border border-slate-100 flex flex-col">
+                    <div class="card-head p-6 flex items-center gap-4 text-white">
+                        <div class="w-12 h-12 rounded-2xl bg-white/20 backdrop-blur-sm flex items-center justify-center shrink-0">
+                            <i data-lucide="gift" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-display font-bold text-xl">Brindes Personalizados</h3>
+                    </div>
+<img src="imagens/servicos/brindes-personalizados.png" alt="Brindes Personalizados" class="w-full block" style="transform: translateX(0px);">
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                                Personalização de alto padrão para eventos, premiações e empresas: bordados computadorizados, acrílicos, troféus, medalhas, carimbos e crachás.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-6">
+                                <span class="text-xs font-medium bg-blue-50 text-brand-blue px-3 py-1 rounded-full">Troféus</span>
+                                <span class="text-xs font-medium bg-blue-50 text-brand-blue px-3 py-1 rounded-full">Medalhas</span>
+                                <span class="text-xs font-medium bg-blue-50 text-brand-blue px-3 py-1 rounded-full">Bordados</span>
+                            </div>
+                        </div>
+                        <a href="#catalogo" onclick="filterCategory('brindes')" class="inline-flex items-center gap-2 text-sm font-bold text-brand-blue hover:text-brand-navy transition-colors">
+                            Explorar categoria <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. SEÇÃO "CATÁLOGO DE PRODUTOS & SERVIÇOS" -->
+    <section id="catalogo" class="py-20 bg-white border-t border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="text-sm font-bold uppercase tracking-widest text-brand-purple">Catálogo Completo</span>
+                <h2 class="font-display font-black text-3xl sm:text-4xl text-brand-navy mt-1">Produtos & Serviços</h2>
+                <p class="text-slate-600 mt-3 text-sm sm:text-base">
+                    Filtre por categoria ou pesquise pelo nome do produto. Clique em <strong>Pedir Orçamento</strong> para solicitar o seu rápido pelo WhatsApp.
+                </p>
+            </div>
+
+            <!-- Barra de Busca + Abas de Filtro -->
+            <div class="mb-10 space-y-5">
+                <!-- Busca em tempo real -->
+                <div class="max-w-lg mx-auto relative">
+                    <i data-lucide="search" class="w-5 h-5 text-slate-400 absolute left-4 top-1/2 -translate-y-1/2"></i>
+                    <input 
+                        type="text" 
+                        id="search-input" 
+                        placeholder="Buscar produto (ex: camisas polo, banners, troféus, ACM...)"
+                        class="w-full pl-12 pr-4 py-3.5 rounded-2xl bg-slate-50 border border-slate-200 focus:border-brand-royal focus:ring-2 focus:ring-brand-royal/20 outline-none text-sm transition-all"
+                    >
+                </div>
+
+                <!-- Abas Responsivas -->
+                <div id="category-tabs" class="flex items-center justify-start gap-2 overflow-x-auto no-scrollbar pb-2">
+                    <button data-category="todos" class="tab-btn tab-active whitespace-nowrap px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold border border-transparent transition-all">
+                        Todos (35)
+                    </button>
+                    <button data-category="uniformes" class="tab-btn whitespace-nowrap px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all">
+                        Uniformes e Vestuário
+                    </button>
+                    <button data-category="brindes" class="tab-btn whitespace-nowrap px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all">
+                        Personalização e Brindes
+                    </button>
+                    <button data-category="grafica" class="tab-btn whitespace-nowrap px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all">
+                        Gráfica e Impressões
+                    </button>
+                    <button data-category="comunicacao" class="tab-btn whitespace-nowrap px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all">
+                        Comunicação Visual
+                    </button>
+                    <button data-category="publicitarios" class="tab-btn whitespace-nowrap px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all">
+                        Materiais Publicitários
+                    </button>
+                    <button data-category="outros" class="tab-btn whitespace-nowrap px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all">
+                        Outros Serviços
+                    </button>
+                </div>
+            </div>
+
+            <!-- Grid onde os produtos são renderizados via JS -->
+            <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
+                <!-- Preenchido dinamicamente pelo JavaScript -->
+            </div>
+
+            <!-- Estado vazio caso busca não encontre -->
+            <div id="empty-state" class="hidden text-center py-12">
+                <div class="w-16 h-16 rounded-2xl bg-slate-100 flex items-center justify-center mx-auto mb-4">
+                    <i data-lucide="search-x" class="w-8 h-8 text-slate-400"></i>
+                </div>
+                <h3 class="font-display font-bold text-lg text-slate-700">Nenhum produto encontrado</h3>
+                <p class="text-sm text-slate-500 mt-1">Tente buscar por outro termo ou limpe o filtro.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. SEÇÃO "QUEM SOMOS" -->
+    <section id="quem-somos" class="py-20 bg-slate-50 border-t border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-6">
+                    <span class="text-lg font-bold text-brand-cyan">Quem somos?</span>
+                    <h2 class="font-display font-black text-3xl sm:text-4xl text-brand-navy mt-1">
+                        Gráfica & Malharia <span class="text-brand-royal">D.R. SILVA</span>
+                    </h2>
+                    <p class="mt-5 text-slate-600 leading-relaxed text-sm sm:text-base">
+                        Somos referência em soluções completas de <strong>comunicação visual, gráfica rápida, malharia personalizada e brindes</strong>. Nosso compromisso é transformar a identidade da sua empresa, escola, time ou evento em peças com acabamento impecável, cores vivas e alta durabilidade.
+                    </p>
+                    <p class="mt-4 text-slate-600 leading-relaxed text-sm sm:text-base">
+                        Trabalhamos com equipamentos modernos e uma equipe dedicada que prioriza a <strong>pontualidade na entrega</strong> e um <strong>atendimento personalizado</strong> do início ao fim do seu pedido.
+                    </p>
+
+                    <div class="mt-8 grid grid-cols-2 gap-4">
+                        <div class="bg-white p-4 rounded-2xl border border-slate-100 shadow-sm flex items-start gap-3">
+                            <div class="p-2.5 rounded-xl bg-blue-50 text-brand-royal">
+                                <i data-lucide="sparkles" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-display font-bold text-sm text-brand-navy">Alta Qualidade</h4>
+                                <p class="text-xs text-slate-500 mt-0.5">Materiais de primeira linha</p>
+                            </div>
+                        </div>
+                        <div class="bg-white p-4 rounded-2xl border border-slate-100 shadow-sm flex items-start gap-3">
+                            <div class="p-2.5 rounded-xl bg-green-50 text-brand-whatsappDark">
+                                <i data-lucide="clock" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-display font-bold text-sm text-brand-navy">Entrega Rápida</h4>
+                                <p class="text-xs text-slate-500 mt-0.5">Compromisso com prazos</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contadores / Destaques -->
+                <div class="lg:col-span-6">
+                    <div class="grid grid-cols-2 gap-5">
+                        <div class="bg-gradient-to-br from-brand-navy to-brand-royal p-7 rounded-3xl text-white shadow-xl">
+                            <div class="font-display font-black text-4xl sm:text-5xl text-cyan-300">+10</div>
+                            <div class="font-semibold text-sm sm:text-base mt-2">Anos de Mercado</div>
+                            <p class="text-xs text-blue-200 mt-1">Experiência e credibilidade em cada projeto.</p>
+                        </div>
+                        <div class="bg-white p-7 rounded-3xl border border-slate-100 shadow-lg">
+                            <div class="font-display font-black text-4xl sm:text-5xl text-brand-purple">+5.000</div>
+                            <div class="font-semibold text-sm sm:text-base text-brand-navy mt-2">Clientes Atendidos</div>
+                            <p class="text-xs text-slate-500 mt-1">Empresas, times, escolas e eventos.</p>
+                        </div>
+                        <div class="bg-white p-7 rounded-3xl border border-slate-100 shadow-lg">
+                            <div class="font-display font-black text-4xl sm:text-5xl text-brand-cyan">100%</div>
+                            <div class="font-semibold text-sm sm:text-base text-brand-navy mt-2">Personalizado</div>
+                            <p class="text-xs text-slate-500 mt-1">Do jeito que a sua marca precisa.</p>
+                        </div>
+                        <div class="bg-gradient-to-br from-brand-whatsapp to-brand-whatsappDark p-7 rounded-3xl text-white shadow-xl">
+                            <div class="font-display font-black text-4xl sm:text-5xl">29</div>
+                            <div class="font-semibold text-sm sm:text-base mt-2">Tipos de Produtos</div>
+                            <p class="text-xs text-green-100 mt-1">Solução completa em um só lugar.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. SEÇÃO "CONTATO & ORÇAMENTO" -->
+    <section id="contato" class="py-20 bg-slate-50 border-t border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+                <!-- Informações de contato -->
+                <div class="lg:col-span-5 flex flex-col justify-between">
+                    <div>
+                        <span class="text-sm font-bold uppercase tracking-widest text-brand-whatsappDark">Fale Conosco</span>
+                        <h2 class="font-display font-black text-3xl sm:text-4xl text-brand-navy mt-1">Solicite seu Orçamento</h2>
+                        <p class="text-slate-600 mt-4 text-sm sm:text-base leading-relaxed">
+                            Preencha o formulário ao lado ou fale diretamente com nossa equipe pelo WhatsApp. Responderemos o mais rápido possível!
+                        </p>
+
+                        <div class="mt-8 space-y-4">
+                            <div class="flex items-start gap-4 bg-white p-4 rounded-2xl border border-slate-100 shadow-sm">
+                                <div class="w-11 h-11 rounded-xl bg-green-100 text-brand-whatsappDark flex items-center justify-center shrink-0">
+                                    <i class="wa w-5 h-5" aria-hidden="true"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-sm text-brand-navy">WhatsApp / Telefone</h4>
+                                    <a href="https://wa.me/5591991559855" target="_blank" rel="noopener" class="text-sm text-slate-600 hover:underline">(91) 99155-9855</a>
+                                </div>
+                            </div>
+                            <a href="https://www.instagram.com/graficadrsilva/" target="_blank" rel="noopener" class="flex items-start gap-4 bg-white p-4 rounded-2xl border border-slate-100 shadow-sm hover:border-pink-300">
+                                <div class="w-11 h-11 rounded-xl bg-pink-100 text-pink-600 flex items-center justify-center shrink-0">
+                                    <svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-sm text-brand-navy">Instagram</h4>
+                                    <p class="text-sm text-slate-600">@graficadrsilva</p>
+                                </div>
+                            </a>
+                            <div class="flex items-start gap-4 bg-white p-4 rounded-2xl border border-slate-100 shadow-sm">
+                                <div class="w-11 h-11 rounded-xl bg-blue-100 text-brand-royal flex items-center justify-center shrink-0">
+                                    <i data-lucide="clock" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-sm text-brand-navy">Horário de Atendimento</h4>
+                                    <p class="text-sm text-slate-600">Segunda a Sexta: 08h às 18h | Sábado: 08h às 12h</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4 bg-white p-4 rounded-2xl border border-slate-100 shadow-sm">
+                                <div class="w-11 h-11 rounded-xl bg-purple-100 text-brand-purple flex items-center justify-center shrink-0">
+                                    <i data-lucide="map-pin" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-sm text-brand-navy">Endereço</h4>
+                                    <a href="https://maps.app.goo.gl/SjcEwzKMT92tskVv8" target="_blank" rel="noopener" class="text-sm text-slate-600 underline hover:text-brand-royal">Rua Antônio Saraiva Rabelo, 370, Centro, Mãe do Rio - PA, 68675-027</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulário de Orçamento -->
+                <div class="lg:col-span-7">
+                    <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-xl shadow-slate-200/70 border border-slate-100">
+                        <form id="contact-form" class="space-y-5">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-2">Seu Nome *</label>
+                                    <input type="text" id="contact-name" required placeholder="Ex: João Silva" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:border-brand-royal focus:ring-2 focus:ring-brand-royal/20 outline-none text-sm">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-2">WhatsApp / Telefone *</label>
+                                    <input type="tel" id="contact-phone" required placeholder="(91) 99999-9999" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:border-brand-royal focus:ring-2 focus:ring-brand-royal/20 outline-none text-sm">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-2">Produto / Serviço *</label>
+                                    <input type="text" id="contact-product" required placeholder="Ex: Uniformes esportivos" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:border-brand-royal focus:ring-2 focus:ring-brand-royal/20 outline-none text-sm">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-2">Quantidade Aproximada</label>
+                                    <input type="text" id="contact-qty" placeholder="Ex: 30 unidades" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:border-brand-royal focus:ring-2 focus:ring-brand-royal/20 outline-none text-sm">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-2">Detalhes do Pedido</label>
+                                <textarea id="contact-message" rows="3" placeholder="Conte um pouco sobre tamanhos, cores, arte ou prazo desejado..." class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:border-brand-royal focus:ring-2 focus:ring-brand-royal/20 outline-none text-sm resize-none"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full bg-brand-whatsapp hover:bg-brand-whatsappDark text-white font-display font-bold py-4 rounded-xl shadow-lg shadow-green-500/25 transition-all hover:scale-[1.01] active:scale-[0.99] flex items-center justify-center gap-2">
+                                <i class="wa w-5 h-5" aria-hidden="true"></i>
+                                Enviar Orçamento pelo WhatsApp
+                            </button>
+                        </form>
+                        <div id="form-feedback" class="hidden mt-4 p-4 rounded-xl bg-green-50 border border-green-200 text-green-800 text-sm font-medium text-center">
+                            Orçamento preparado com sucesso! Abrindo o WhatsApp...
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. FOOTER -->
+    <footer class="bg-brand-navy text-white pt-14 pb-8 border-t-4 border-brand-cyan">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-white/10">
+                <!-- Coluna 1: Marca -->
+                <div>
+                    <div class="inline-block bg-white rounded-xl p-3 mb-4"><img src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPCFET0NUWVBFIHN2ZyBQVUJMSUMgIi0vL1czQy8vRFREIFNWRyAxLjEvL0VOIiAiaHR0cDovL3d3dy53My5vcmcvR3JhcGhpY3MvU1ZHLzEuMS9EVEQvc3ZnMTEuZHRkIj4KPCEtLSBDcmVhdG9yOiBDb3JlbERSQVcgMjAyNiAtLT4KPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbDpzcGFjZT0icHJlc2VydmUiIHdpZHRoPSIxMDA5LjkxbW0iIGhlaWdodD0iMjYxLjU0Nm1tIiB2ZXJzaW9uPSIxLjEiIHN0eWxlPSJzaGFwZS1yZW5kZXJpbmc6Z2VvbWV0cmljUHJlY2lzaW9uOyB0ZXh0LXJlbmRlcmluZzpnZW9tZXRyaWNQcmVjaXNpb247IGltYWdlLXJlbmRlcmluZzpvcHRpbWl6ZVF1YWxpdHk7IGZpbGwtcnVsZTpldmVub2RkOyBjbGlwLXJ1bGU6ZXZlbm9kZCIKdmlld0JveD0iMCAwIDM3NTM1LjM2IDk3MjAuODYiCiB4bWxuczp4bGluaz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluayIKIHhtbG5zOnhvZG09Imh0dHA6Ly93d3cuY29yZWwuY29tL2NvcmVsZHJhdy9vZG0vMjAwMyI+CiA8ZGVmcz4KICA8c3R5bGUgdHlwZT0idGV4dC9jc3MiPgogICA8IVtDREFUQVsKICAgIC5maWw5IHtmaWxsOm5vbmU7ZmlsbC1ydWxlOm5vbnplcm99CiAgICAuZmlsOCB7ZmlsbDojMzczNDM1fQogICAgLmZpbDIge2ZpbGw6I0ZGRjIxMn0KICAgIC5maWwzIHtmaWxsOiNFQzI2OEZ9CiAgICAuZmlsMCB7ZmlsbDojMDAwMDY2fQogICAgLmZpbDQge2ZpbGw6IzAwMDA2Nn0KICAgIC5maWw3IHtmaWxsOiMwMDAwNjY7ZmlsbC1ydWxlOm5vbnplcm99CiAgICAuZmlsNiB7ZmlsbDojMDBBODU5O2ZpbGwtb3BhY2l0eTowLjk2MDc4NH0KICAgIC5maWw1IHtmaWxsOiMwMEFGRUZ9CiAgICAuZmlsMSB7ZmlsbDp1cmwoI2lkNSl9CiAgIF1dPgogIDwvc3R5bGU+CiAgICA8bWFzayBpZD0iaWQwIj4KICA8bGluZWFyR3JhZGllbnQgaWQ9ImlkMSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiIHgxPSIyMzQ2Mi43MyIgeTE9Ijg4OTYuMjkiIHgyPSI5MjYzLjYyIiB5Mj0iODg5Ni4yOSI+CiAgIDxzdG9wIG9mZnNldD0iMCIgc3R5bGU9InN0b3Atb3BhY2l0eToxOyBzdG9wLWNvbG9yOndoaXRlIi8+CiAgIDxzdG9wIG9mZnNldD0iMSIgc3R5bGU9InN0b3Atb3BhY2l0eTowOyBzdG9wLWNvbG9yOndoaXRlIi8+CiAgPC9saW5lYXJHcmFkaWVudD4KICAgICA8cmVjdCBzdHlsZT0iZmlsbDp1cmwoI2lkMSkiIHg9Ijg4NzkuNDIiIHk9Ijg1NjYuMjciIHdpZHRoPSIyODY1OS42NiIgaGVpZ2h0PSIxMTU4LjMiLz4KICAgIDwvbWFzaz4KICAgIDxjbGlwUGF0aCBpZD0iaWQyIiBzdHlsZT0iY2xpcC1ydWxlOm5vbnplcm8iPgogICAgIDxwYXRoIGQ9Ik0yMzgzNC40NyA2NDEyYy0xMDU0LjMyLDAgLTE1MDguMzUsLTQ3OC41NSAtMTM2MS45MywtMTQzNi43MyAxNDMuNzgsLTk0MC44OSA3NDIuOTIsLTE0MTEuODggMTc5Ny4yNCwtMTQxMS44OGwyMDU3Ljg3IDAgLTE5My40NyAxMjY2LjA0IC0yMDU3Ljg3IDBjLTIxMC42NSwwIC0zMjMuOTQsNDguNjEgLTMzOC43OSwxNDUuODMgLTE3LjUxLDExNC41MSA3OS43OCwxNzAuNjggMjkwLjQzLDE3MC42OGw5NDkuNTMgMGMxMDU1LjQsMCAxNTEwLjYsNDcwLjk5IDEzNjYuODIsMTQxMS44OCAtMTQ2LjQzLDk1OC4xOCAtNzQ2LjcyLDE0MzYuNzMgLTE4MDIuMTIsMTQzNi43M2wtMjA1Ni43OCAwIDE5My40NiAtMTI2Ni4wNCAyMDU2Ljc4IDBjMjExLjczLDAgMzI1LjI2LC01Ny4yNSAzNDIuNiwtMTcwLjY4IDE0Ljg1LC05Ny4yMiAtODIuNSwtMTQ1LjgzIC0yOTQuMjMsLTE0NS44M2wtOTQ5LjUzIDB6bS0xNDc5Mi41MyAxNTgyLjU2bDY3Ny4xMyAtNDQzMS4xNyAyMjE0LjUxIDBjMTI2Ni4wNCwwIDE3ODYuMTcsNzM4Ljg5IDE1NjAuNTEsMjIxNS41OSAtMjI1LjY2LDE0NzYuNjkgLTk3MS42LDIyMTUuNTggLTIyMzcuNjQsMjIxNS41OGwtMjIxNC41MSAwem0xNzQ4LjY0IC0zMTY1LjEybC0yOTAuMiAxODk5LjA4IDk0OS41MyAwYzQyMi4zOCwwIDY4MS40LC0zMTYuNTEgNzc4LjEzLC05NDkuNTQgOTYuNzMsLTYzMy4wMyAtNjUuNTQsLTk0OS41NCAtNDg3LjkyLC05NDkuNTRsLTk0OS41NCAwem01OTMwLjcgMGwtOTYuNzMgNjMzLjAyIDk0OS41NCAwYzIxMS43MywwIDMzMi41MiwtMTA0Ljc4IDM2NC44NywtMzE2LjUxIDMyLjE5LC0yMTAuNjUgLTU2LjQxLC0zMTYuNTEgLTI2OC4xNCwtMzE2LjUxbC05NDkuNTQgMHptMjI2LjE1IDE4OTkuMDhsLTUxNi4zNiAwIC0xOTMuNDYgMTI2Ni4wNCAtMTI2NC45NyAwIDY3Ny4xMyAtNDQzMS4xNyAyMjE0LjUxIDBjMTA1NS40LDAgMTUwMS44NSw1MjguMjQgMTM0MC43MywxNTgyLjU2IC0xMDguNDYsNzA5LjcyIC00MTcuOTIsMTE3OS42MyAtOTI3LjY0LDE0MTEuODhsODA4Ljg1IDE0MzYuNzMgLTE0MjMuNzYgMCAtNzE1LjAzIC0xMjY2LjA0em0xMTQzNyAtMzE2NS4xMmwtNjc3LjE0IDQ0MzEuMTcgLTEyNjQuOTcgMCA2NzcuMTQgLTQ0MzEuMTcgMTI2NC45NyAwem0xMDk4Ljg4IDMxNjUuMTJsMTI2Ni4wNSAwIC0xOTMuNDYgMTI2Ni4wNCAtMjUzMS4wMiAwIDY3Ny4xNCAtNDQzMS4xNyAxMjY0Ljk3IDAgLTQ4My42OCAzMTY1LjEyem0xODM1LjI0IDEyNjYuMDRsLTkwNC4zNCAtNDQzMS4xNyAxMjY0Ljk3IDAgNTYyLjU5IDI1MzIuMSAxMzM2LjQ4IC0yNTMyLjEgMTI2Ni4wNSAwIC0yMjU5LjcgNDQzMS4xNyAtMTI2Ni4wNCAwem0zMDQ2LjA0IC0zMTYuNTFsLTE1My4xNSAzMTYuNTEgLTEyNjQuOTcgMCAyMjU4LjYyIC00NDMxLjE3IDEyNjYuMDQgMCA5MDUuNDMgNDQzMS4xNyAtMTI2Ni4wNSAwIC01Ni40MiAtMzE2LjUxIC0xNjg5LjUxIDB6bTE0NTkuNTIgLTEyNjYuMDRsLTIyNy44MyAtMTI2Ni4wNSAtNjEzLjY3IDEyNjYuMDUgODQxLjUgMHoiLz4KICAgIDwvY2xpcFBhdGg+CiAgICAgIDxtYXNrIGlkPSJpZDMiPgogIDxsaW5lYXJHcmFkaWVudCBpZD0iaWQ0IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgeDE9IjI4NjM1LjU0IiB5MT0iOTU2My40NSIgeDI9IjI4NjM1LjU4IiB5Mj0iNDMyNC44Ij4KICAgPHN0b3Agb2Zmc2V0PSIwIiBzdHlsZT0ic3RvcC1vcGFjaXR5OjE7IHN0b3AtY29sb3I6d2hpdGUiLz4KICAgPHN0b3Agb2Zmc2V0PSIwLjUwOTgwNCIgc3R5bGU9InN0b3Atb3BhY2l0eTowLjUwMTk2MTsgc3RvcC1jb2xvcjp3aGl0ZSIvPgogICA8c3RvcCBvZmZzZXQ9IjEiIHN0eWxlPSJzdG9wLW9wYWNpdHk6MDsgc3RvcC1jb2xvcjp3aGl0ZSIvPgogIDwvbGluZWFyR3JhZGllbnQ+CiAgICAgICA8cmVjdCBzdHlsZT0iZmlsbDp1cmwoI2lkNCkiIHg9IjgyNDYuMjIiIHk9IjI3MDQuMiIgd2lkdGg9IjMwMjI2Ljc1IiBoZWlnaHQ9IjM0MzUuMiIvPgogICAgICA8L21hc2s+CiAgPGxpbmVhckdyYWRpZW50IGlkPSJpZDUiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIiB4MT0iODg4My4xNCIgeTE9IjkxNDUuNDIiIHgyPSIzNzUzNS4zNiIgeTI9IjkxNDUuNDIiPgogICA8c3RvcCBvZmZzZXQ9IjAiIHN0eWxlPSJzdG9wLW9wYWNpdHk6MTsgc3RvcC1jb2xvcjojRUQzMjM3Ii8+CiAgIDxzdG9wIG9mZnNldD0iMC40MTE3NjUiIHN0eWxlPSJzdG9wLW9wYWNpdHk6MTsgc3RvcC1jb2xvcjojRUQzMjM3Ii8+CiAgIDxzdG9wIG9mZnNldD0iMC41ODAzOTIiIHN0eWxlPSJzdG9wLW9wYWNpdHk6MTsgc3RvcC1jb2xvcjojRkZGMjEyIi8+CiAgIDxzdG9wIG9mZnNldD0iMC43MjE1NjkiIHN0eWxlPSJzdG9wLW9wYWNpdHk6MTsgc3RvcC1jb2xvcjojNkJCRTUwIi8+CiAgIDxzdG9wIG9mZnNldD0iMC44NTg4MjQiIHN0eWxlPSJzdG9wLW9wYWNpdHk6MTsgc3RvcC1jb2xvcjojMDBBNEU1Ii8+CiAgIDxzdG9wIG9mZnNldD0iMSIgc3R5bGU9InN0b3Atb3BhY2l0eToxOyBzdG9wLWNvbG9yOiMzMDM0NjkiLz4KICA8L2xpbmVhckdyYWRpZW50PgogPC9kZWZzPgogPGcgaWQ9IkNhbWFkYV94MDAyMF8xIj4KICA8bWV0YWRhdGEgaWQ9IkNvcmVsQ29ycElEXzBDb3JlbC1MYXllciIvPgogIDxnIGlkPSJfMTU0Nzk5ODkyNzM5MiI+CiAgIDxwYXRoIGNsYXNzPSJmaWwwIiBkPSJNMTI5MzUuNTMgNzcxMS40NWM5OC4wMiwtMzEyLjcxIDQzMC45OCwtNTY2LjIyIDc0My43LC01NjYuMjIgMzEyLjcxLDAgNDg2Ljc2LDI1My41MSAzODguNzUsNTY2LjIyIC05OC4wMiwzMTIuNzEgLTQzMC45OCw1NjYuMjIgLTc0My43LDU2Ni4yMiAtMzEyLjcxLDAgLTQ4Ni43NiwtMjUzLjUxIC0zODguNzUsLTU2Ni4yMnptNjUxNi45NCAwYzk4LjAyLC0zMTIuNzEgNDMwLjk4LC01NjYuMjIgNzQzLjcsLTU2Ni4yMiAzMTIuNzEsMCA0ODYuNzYsMjUzLjUxIDM4OC43NSw1NjYuMjIgLTk4LjAyLDMxMi43MSAtNDMwLjk4LDU2Ni4yMiAtNzQzLjcsNTY2LjIyIC0zMTIuNzEsMCAtNDg2Ljc2LC0yNTMuNTEgLTM4OC43NSwtNTY2LjIyeiIvPgogICA8cG9seWdvbiBjbGFzcz0iZmlsMSIgc3R5bGU9Im1hc2s6dXJsKCNpZDApIiBwb2ludHM9Ijg4ODMuMTMsODU2OS45OSAzNzUzNS4zNiw4NTY5Ljk5IDM3NTM1LjM2LDk3MjAuODYgODg4My4xMyw5NzIwLjg2ICIvPgogICA8cmVjdCBjbGFzcz0iZmlsMiIgdHJhbnNmb3JtPSJtYXRyaXgoMi4xMTA5OSAtMCAxLjI5MDkgLTIuMTEwOTkgMC4wMDE4MTMxMyAzODc2LjE2KSIgd2lkdGg9IjE4NzguMjMiIGhlaWdodD0iMTgzNi4xOCIvPgogICA8cG9seWdvbiBjbGFzcz0iZmlsMyIgcG9pbnRzPSI0NjgzLjM1LDM4NzYuMTYgNDc1MS41LDM4NzYuMTYgNjcyOC4xNyw2NTguNDggNjMzNS4yNCwwIDIzNzAuMzIsMCAiLz4KICAgPHBvbHlnb24gY2xhc3M9ImZpbDQiIHBvaW50cz0iNzEzMi42OSwwIDExMDk3LjYxLDAgNjMzNS4yNCw3NzUyLjMxIDQzOTUuOTMsNDQ1NC45OCAiLz4KICAgPHBvbHlnb24gY2xhc3M9ImZpbDUiIHBvaW50cz0iNzEzMi42OSwwIDExMDk3LjYxLDAgMTMwOTcuMjgsMzE5Ni44MSA5MTMyLjM2LDMxOTYuODEgIi8+CiAgIDxwb2x5Z29uIGNsYXNzPSJmaWw2IiBwb2ludHM9IjkwLjU3LDM4NzYuMTYgNDA1NS40OSwzODc2LjE2IDYzMzUuMjUsNzc1Mi4zMSAyMzcwLjMyLDc3NTIuMzEgIi8+CiAgIDxwYXRoIGNsYXNzPSJmaWw3IiBkPSJNMjM4MzQuNDcgNjQxMmMtMTA1NC4zMiwwIC0xNTA4LjM1LC00NzguNTUgLTEzNjEuOTMsLTE0MzYuNzMgMTQzLjc4LC05NDAuODkgNzQyLjkyLC0xNDExLjg4IDE3OTcuMjQsLTE0MTEuODhsMjA1Ny44NyAwIC0xOTMuNDcgMTI2Ni4wNCAtMjA1Ny44NyAwYy0yMTAuNjUsMCAtMzIzLjk0LDQ4LjYxIC0zMzguNzksMTQ1LjgzIC0xNy41MSwxMTQuNTEgNzkuNzgsMTcwLjY4IDI5MC40MywxNzAuNjhsOTQ5LjUzIDBjMTA1NS40LDAgMTUxMC42LDQ3MC45OSAxMzY2LjgyLDE0MTEuODggLTE0Ni40Myw5NTguMTggLTc0Ni43MiwxNDM2LjczIC0xODAyLjEyLDE0MzYuNzNsLTIwNTYuNzggMCAxOTMuNDYgLTEyNjYuMDQgMjA1Ni43OCAwYzIxMS43MywwIDMyNS4yNiwtNTcuMjUgMzQyLjYsLTE3MC42OCAxNC44NSwtOTcuMjIgLTgyLjUsLTE0NS44MyAtMjk0LjIzLC0xNDUuODNsLTk0OS41MyAwem0tMTQ3OTIuNTMgMTU4Mi41Nmw2NzcuMTMgLTQ0MzEuMTcgMjIxNC41MSAwYzEyNjYuMDQsMCAxNzg2LjE3LDczOC44OSAxNTYwLjUxLDIyMTUuNTkgLTIyNS42NiwxNDc2LjY5IC05NzEuNiwyMjE1LjU4IC0yMjM3LjY0LDIyMTUuNThsLTIyMTQuNTEgMHptMTc0OC42NCAtMzE2NS4xMmwtMjkwLjIgMTg5OS4wOCA5NDkuNTMgMGM0MjIuMzgsMCA2ODEuNCwtMzE2LjUxIDc3OC4xMywtOTQ5LjU0IDk2LjczLC02MzMuMDMgLTY1LjU0LC05NDkuNTQgLTQ4Ny45MiwtOTQ5LjU0bC05NDkuNTQgMHptNTkzMC43IDBsLTk2LjczIDYzMy4wMiA5NDkuNTQgMGMyMTEuNzMsMCAzMzIuNTIsLTEwNC43OCAzNjQuODcsLTMxNi41MSAzMi4xOSwtMjEwLjY1IC01Ni40MSwtMzE2LjUxIC0yNjguMTQsLTMxNi41MWwtOTQ5LjU0IDB6bTIyNi4xNSAxODk5LjA4bC01MTYuMzYgMCAtMTkzLjQ2IDEyNjYuMDQgLTEyNjQuOTcgMCA2NzcuMTMgLTQ0MzEuMTcgMjIxNC41MSAwYzEwNTUuNCwwIDE1MDEuODUsNTI4LjI0IDEzNDAuNzMsMTU4Mi41NiAtMTA4LjQ2LDcwOS43MiAtNDE3LjkyLDExNzkuNjMgLTkyNy42NCwxNDExLjg4bDgwOC44NSAxNDM2LjczIC0xNDIzLjc2IDAgLTcxNS4wMyAtMTI2Ni4wNHptMTE0MzcgLTMxNjUuMTJsLTY3Ny4xNCA0NDMxLjE3IC0xMjY0Ljk3IDAgNjc3LjE0IC00NDMxLjE3IDEyNjQuOTcgMHptMTA5OC44OCAzMTY1LjEybDEyNjYuMDUgMCAtMTkzLjQ2IDEyNjYuMDQgLTI1MzEuMDIgMCA2NzcuMTQgLTQ0MzEuMTcgMTI2NC45NyAwIC00ODMuNjggMzE2NS4xMnptMTgzNS4yNCAxMjY2LjA0bC05MDQuMzQgLTQ0MzEuMTcgMTI2NC45NyAwIDU2Mi41OSAyNTMyLjEgMTMzNi40OCAtMjUzMi4xIDEyNjYuMDUgMCAtMjI1OS43IDQ0MzEuMTcgLTEyNjYuMDQgMHptMzA0Ni4wNCAtMzE2LjUxbC0xNTMuMTUgMzE2LjUxIC0xMjY0Ljk3IDAgMjI1OC42MiAtNDQzMS4xNyAxMjY2LjA0IDAgOTA1LjQzIDQ0MzEuMTcgLTEyNjYuMDUgMCAtNTYuNDIgLTMxNi41MSAtMTY4OS41MSAwem0xNDU5LjUyIC0xMjY2LjA0bC0yMjcuODMgLTEyNjYuMDUgLTYxMy42NyAxMjY2LjA1IDg0MS41IDB6Ii8+CiAgIDxnIHN0eWxlPSJjbGlwLXBhdGg6dXJsKCNpZDIpIj4KICAgIDxnPgogICAgIDxwYXRoIGlkPSJfMSIgY2xhc3M9ImZpbDgiIHN0eWxlPSJtYXNrOnVybCgjaWQzKSIgZD0iTTM4NDY5LjI1IDI3MDcuOTJsLTMwMjE5LjMyIDBjMCw5NzYuMDEgMCwxOTUyLjAxIDAsMjkyOC4wMiAxMDA3My4xMSwxNzY1LjQ3IDIwMjQxLjY0LC0xODYwLjkyIDMwMjE5LjMyLDBsMCAtMjkyOC4wMnoiLz4KICAgIDwvZz4KICAgPC9nPgogICA8cGF0aCBjbGFzcz0iZmlsOSIgZD0iTTIzODM0LjQ3IDY0MTJjLTEwNTQuMzIsMCAtMTUwOC4zNSwtNDc4LjU1IC0xMzYxLjkzLC0xNDM2LjczIDE0My43OCwtOTQwLjg5IDc0Mi45MiwtMTQxMS44OCAxNzk3LjI0LC0xNDExLjg4bDIwNTcuODcgMCAtMTkzLjQ3IDEyNjYuMDQgLTIwNTcuODcgMGMtMjEwLjY1LDAgLTMyMy45NCw0OC42MSAtMzM4Ljc5LDE0NS44MyAtMTcuNTEsMTE0LjUxIDc5Ljc4LDE3MC42OCAyOTAuNDMsMTcwLjY4bDk0OS41MyAwYzEwNTUuNCwwIDE1MTAuNiw0NzAuOTkgMTM2Ni44MiwxNDExLjg4IC0xNDYuNDMsOTU4LjE4IC03NDYuNzIsMTQzNi43MyAtMTgwMi4xMiwxNDM2LjczbC0yMDU2Ljc4IDAgMTkzLjQ2IC0xMjY2LjA0IDIwNTYuNzggMGMyMTEuNzMsMCAzMjUuMjYsLTU3LjI1IDM0Mi42LC0xNzAuNjggMTQuODUsLTk3LjIyIC04Mi41LC0xNDUuODMgLTI5NC4yMywtMTQ1LjgzbC05NDkuNTMgMHptLTE0NzkyLjUzIDE1ODIuNTZsNjc3LjEzIC00NDMxLjE3IDIyMTQuNTEgMGMxMjY2LjA0LDAgMTc4Ni4xNyw3MzguODkgMTU2MC41MSwyMjE1LjU5IC0yMjUuNjYsMTQ3Ni42OSAtOTcxLjYsMjIxNS41OCAtMjIzNy42NCwyMjE1LjU4bC0yMjE0LjUxIDB6bTE3NDguNjQgLTMxNjUuMTJsLTI5MC4yIDE4OTkuMDggOTQ5LjUzIDBjNDIyLjM4LDAgNjgxLjQsLTMxNi41MSA3NzguMTMsLTk0OS41NCA5Ni43MywtNjMzLjAzIC02NS41NCwtOTQ5LjU0IC00ODcuOTIsLTk0OS41NGwtOTQ5LjU0IDB6bTU5MzAuNyAwbC05Ni43MyA2MzMuMDIgOTQ5LjU0IDBjMjExLjczLDAgMzMyLjUyLC0xMDQuNzggMzY0Ljg3LC0zMTYuNTEgMzIuMTksLTIxMC42NSAtNTYuNDEsLTMxNi41MSAtMjY4LjE0LC0zMTYuNTFsLTk0OS41NCAwem0yMjYuMTUgMTg5OS4wOGwtNTE2LjM2IDAgLTE5My40NiAxMjY2LjA0IC0xMjY0Ljk3IDAgNjc3LjEzIC00NDMxLjE3IDIyMTQuNTEgMGMxMDU1LjQsMCAxNTAxLjg1LDUyOC4yNCAxMzQwLjczLDE1ODIuNTYgLTEwOC40Niw3MDkuNzIgLTQxNy45MiwxMTc5LjYzIC05MjcuNjQsMTQxMS44OGw4MDguODUgMTQzNi43MyAtMTQyMy43NiAwIC03MTUuMDMgLTEyNjYuMDR6bTExNDM3IC0zMTY1LjEybC02NzcuMTQgNDQzMS4xNyAtMTI2NC45NyAwIDY3Ny4xNCAtNDQzMS4xNyAxMjY0Ljk3IDB6bTEwOTguODggMzE2NS4xMmwxMjY2LjA1IDAgLTE5My40NiAxMjY2LjA0IC0yNTMxLjAyIDAgNjc3LjE0IC00NDMxLjE3IDEyNjQuOTcgMCAtNDgzLjY4IDMxNjUuMTJ6bTE4MzUuMjQgMTI2Ni4wNGwtOTA0LjM0IC00NDMxLjE3IDEyNjQuOTcgMCA1NjIuNTkgMjUzMi4xIDEzMzYuNDggLTI1MzIuMSAxMjY2LjA1IDAgLTIyNTkuNyA0NDMxLjE3IC0xMjY2LjA0IDB6bTMwNDYuMDQgLTMxNi41MWwtMTUzLjE1IDMxNi41MSAtMTI2NC45NyAwIDIyNTguNjIgLTQ0MzEuMTcgMTI2Ni4wNCAwIDkwNS40MyA0NDMxLjE3IC0xMjY2LjA1IDAgLTU2LjQyIC0zMTYuNTEgLTE2ODkuNTEgMHptMTQ1OS41MiAtMTI2Ni4wNGwtMjI3LjgzIC0xMjY2LjA1IC02MTMuNjcgMTI2Ni4wNSA4NDEuNSAweiIvPgogICA8cGF0aCBjbGFzcz0iZmlsNyIgZD0iTTE1MzQ0LjE5IDE1NzAuMjJsLTYwNS42NSAwIDAgMzU4LjAzIDIwNC4xMSAwIDAgNTQ1LjQxYy0xNi43Myw2LjY5IC00Ni44NCwxMC4wNCAtODcsMTAuMDQgLTIwNy40NiwwIC00MTguMjYsLTE5Ny40MyAtNDE4LjI2LC03MzkuNDkgMCwtNTg1LjU3IDIzNy41NywtNzg5LjY4IDUzOC43MiwtNzg5LjY4IDEwNy4wOCwwIDE5MC43MywxNi43MyAyNTcuNjUsNTAuMTlsNzMuNjIgLTM3OC4xMWMtNzAuMjcsLTMzLjQ3IC0xOTQuMDgsLTY2LjkzIC0zNjQuNzMsLTY2LjkzIC00ODUuMTgsMCAtOTUwLjMsMzQxLjMgLTk2MC4zMywxMTYxLjEgLTYuNjksMzg4LjE1IDk3LjA0LDcyMi43NiAyOTEuMTIsOTEwLjE1IDE0Ny4yMywxNTAuNTcgMzQ0LjY0LDIyNC4xOSA2MDUuNjQsMjI0LjE5IDE2My45NywwIDM2OC4wNywtNDAuMTYgNDY1LjExLC04MC4zMWwwIC0xMjA0LjZ6bTM5OC4yIDEyNjQuODNsNDM4LjM0IDAgMCAtODMzLjE4YzAsLTY2LjkzIDYuNjksLTEyNy4xNSAyMC4wOCwtMTYzLjk3IDQ2Ljg0LC0xNjcuMyAxNzAuNjUsLTIzMC44OCAyNjQuMzQsLTIzMC44OCAzNi44MSwwIDY2LjkzLDAgOTMuNjksMy4zNWwwIC00MzEuNjVjLTIzLjQyLC02LjY5IC00Ni44NSwtMTAuMDQgLTkzLjY5LC0xMC4wNCAtMTE3LjExLDAgLTI1MC45NSw5My43IC0zMjEuMjIsMjY3LjY5bC0xMy4zOSAwIC0yMy40MyAtMjM3LjU3IC0zNzguMTEgMGM2LjY5LDE1My45MiAxMy4zOCwzMzEuMjYgMTMuMzgsNDkxLjg4bDAgMTE0NC4zN3ptMjE5OC40MSAtOTgwLjQxYzAsLTMzNC42MSAtODAuMywtNjgyLjYxIC01NzguODgsLTY4Mi42MSAtMjMwLjg4LDAgLTQxOC4yNiw3My42MSAtNTExLjk1LDEyMy44MWw4MC4zIDI5Ny44YzEwMC4zOSwtNjAuMjMgMjA0LjEyLC05Ny4wNCAzMzQuNjEsLTk3LjA0IDE1Ny4yNywwIDIzMC44OCw5My43IDIzMC44OCwyMjQuMTlsMCAzNi44MWMtMzcxLjQyLDMuMzUgLTc0OS41MywxNzcuMzQgLTc0OS41Myw2MDguOTkgMCwyODcuNzYgMTg0LjA0LDQ5NS4yMiA0MzEuNjUsNDk1LjIyIDE0My44OCwwIDI3NC4zOCwtNjMuNTcgMzYxLjM4LC0xODcuMzhsMTAuMDQgMCAyMy40MiAxNjAuNjIgMzkxLjUgMGMtMTYuNzMsLTExMC40MiAtMjMuNDIsLTI0NC4yNyAtMjMuNDIsLTM3NC43N2wwIC02MDUuNjR6bS00MzEuNjUgNDY4LjQ1YzAsMzAuMTEgLTMuMzQsNTMuNTQgLTEwLjA0LDc2Ljk2IC0zMC4xMSw5Ny4wNCAtMTA3LjA3LDE0MC41NCAtMTgwLjY5LDE0MC41NCAtNjYuOTMsMCAtMTU3LjI3LC02MC4yMyAtMTU3LjI3LC0yMjAuODUgMCwtMjI3LjUzIDIwNC4xMiwtMjc3LjczIDM0OCwtMjgxLjA3bDAgMjg0LjQyem0tNTYuODggLTE3OTMuNTJsLTIzMC44OCA0NjguNDUgMjc0LjM4IDAgMzM3Ljk2IC00NjguNDUgLTM4MS40NiAwem0xNDIyLjEyIDIzMDUuNDdsMCAtMTMyNS4wNiAzNzQuNzYgMCAwIDEzMjUuMDYgNDM4LjM0IDAgMCAtMTYzNi4yNSAtODEzLjEgMCAwIC01Ni44OGMwLC0xNTMuOTIgNjYuOTIsLTI5MS4xMiAzMDQuNDksLTI5MS4xMiAxMzMuODUsMCAyMzAuODgsMjYuNzcgMzA3Ljg0LDUzLjU0bDYwLjIzIC0zNDQuNjZjLTg3LC00MC4xNSAtMjI3LjUzLC02Ni45MiAtMzg0LjgsLTY2LjkyIC01OTIuMjYsMCAtNzI2LjExLDQwOC4yMiAtNzI2LjExLDYxOS4wM2wwIDg3IC0yMjAuODUgMCAwIDMxMS4xOSAyMjAuODUgMCAwIDEzMjUuMDYgNDM4LjM0IDB6bTIxMDEuMzggLTM3MS40MmMtNDYuODUsMjMuNDIgLTEwMC4zOSwzMy40NyAtMTYzLjk3LDMzLjQ3IC0yMDQuMTEsMCAtMzI3LjkyLC0xODAuNjkgLTMyNy45MiwtNDc1LjE1IDAsLTI4NC40MiAxMjMuODEsLTQ4NS4xOSAzMzQuNjEsLTQ4NS4xOSA3My42MiwwIDEyNy4xNSwxNi43NCAxNjMuOTYsMzAuMTFsNTYuODggLTM0NC42NGMtNDMuNSwtMjAuMDggLTEzNy4xOSwtNDMuNSAtMjQwLjkyLC00My41IC00NTEuNzIsMCAtNzQ5LjUzLDM1MS4zNCAtNzQ5LjUzLDg1Ni42MSAwLDUzMi4wMyAyNzEuMDQsODE5LjggNjg1Ljk1LDgxOS44IDEyMy44MSwwIDIzNC4yMywtMjYuNzcgMjc3LjczLC00Ni44NWwtMzYuOCAtMzQ0LjY1em0xNDc1LjY1IC02MDguOTljMCwtMzM0LjYxIC04MC4zLC02ODIuNjEgLTU3OC44OCwtNjgyLjYxIC0yMzAuODgsMCAtNDE4LjI2LDczLjYxIC01MTEuOTUsMTIzLjgxbDgwLjMgMjk3LjhjMTAwLjM5LC02MC4yMyAyMDQuMTIsLTk3LjA0IDMzNC42MSwtOTcuMDQgMTU3LjI3LDAgMjMwLjg4LDkzLjcgMjMwLjg4LDIyNC4xOWwwIDM2LjgxYy0zNzEuNDIsMy4zNSAtNzQ5LjUzLDE3Ny4zNCAtNzQ5LjUzLDYwOC45OSAwLDI4Ny43NiAxODQuMDQsNDk1LjIyIDQzMS42NSw0OTUuMjIgMTQzLjg4LDAgMjc0LjM4LC02My41NyAzNjEuMzgsLTE4Ny4zOGwxMC4wNCAwIDIzLjQyIDE2MC42MiAzOTEuNDkgMGMtMTYuNzMsLTExMC40MiAtMjMuNDIsLTI0NC4yNyAtMjMuNDIsLTM3NC43N2wwIC02MDUuNjR6bS00MzEuNjUgNDY4LjQ1YzAsMzAuMTEgLTMuMzUsNTMuNTQgLTEwLjA0LDc2Ljk2IC0zMC4xMSw5Ny4wNCAtMTA3LjA3LDE0MC41NCAtMTgwLjY5LDE0MC41NCAtNjYuOTMsMCAtMTU3LjI3LC02MC4yMyAtMTU3LjI3LC0yMjAuODUgMCwtMjI3LjUzIDIwNC4xMiwtMjc3LjczIDM0OCwtMjgxLjA3bDAgMjg0LjQyem0yOTg4LjA5IDUxMS45NmMtMTMwLjUsLTE2My45NiAtMjQwLjkyLC0zMTEuMTkgLTMxNC41NCwtNDA0Ljg4IDE1MC41NywtMTgwLjY5IDI1NC4zLC00ODguNTMgMjgxLjA3LC03OTYuMzdsLTM3MS40MiAwYy02LjY5LDE3MC42NSAtMjMuNDIsMzgxLjQ2IC0xMDAuMzgsNTI4LjY5IC04NywtMTEwLjQyIC0yMzQuMjMsLTMzMS4yNyAtMzMxLjI3LC00NzguNWwwIC0xMy4zOGMzMjQuNTgsLTIyNC4xOSAzODguMTUsLTQwOC4yMiAzODguMTUsLTYxMi4zNCAwLC0zMDQuNSAtMjA3LjQ2LC01MDUuMjcgLTQ5NS4yMywtNTA1LjI3IC0zNTEuMzQsMCAtNTY1LjQ5LDI1NC4zMSAtNTY1LjQ5LDU2Mi4xNSAwLDE1Ny4yNiA0Ni44NSwzMjcuOTIgMTY3LjMsNDg4LjUzbDAgMTAuMDRjLTIyNC4xOSwxNDAuNTQgLTM1NC42OSwzNDQuNjYgLTM1NC42OSw2MTUuNjggMCwzNTEuMzUgMjMwLjg4LDYzMi40MiA2MjIuMzcsNjMyLjQyIDE5MC43MywwIDM2OC4wNywtNjYuOTIgNDg4LjUzLC0xNzQgNDMuNSw2My41NyA3My42MiwxMDAuMzggMTA3LjA3LDE0Ny4yM2w0NzguNSAwem0tOTkzLjc5IC0yOTcuODFjLTE4NC4wNCwwIC0zMDEuMTUsLTE2Ny4zMSAtMzAxLjE1LC0zNjEuMzggMCwtMTQwLjU0IDYzLjU3LC0yNDQuMjYgMTI3LjE1LC0zMTEuMTkgMTI3LjE1LDE4Ny4zOCAyOTEuMTEsNDE4LjI2IDQwOC4yMiw1NjUuNDkgLTU2Ljg4LDY2LjkzIC0xMzAuNDksMTA3LjA3IC0yMzQuMjMsMTA3LjA3em0zMC4xMSAtMTY5My4xM2MxMjAuNDYsMCAxNDcuMjMsMTMwLjUgMTQ3LjIzLDIzNC4yMyAwLDEzMC40OSAtNTMuNTQsMjQ0LjI2IC0xOTQuMDcsMzU0LjY4IC03Ni45NiwtMTEwLjQyIC0xMTAuNDMsLTIwNy40NSAtMTEwLjQzLC0zMzQuNjEgMCwtMTQwLjU0IDU2Ljg5LC0yNTQuMyAxNTcuMjcsLTI1NC4zem0zMjMyLjM2IDE5OTAuOTRsMzkxLjQ5IDAgLTEzNy4xOSAtMjI1NS4yOCAtNDYxLjc2IDAgLTE4MC42OSA4MTYuNDVjLTU2Ljg4LDI4NC40MiAtMTA3LjA3LDUzOC43MiAtMTQwLjU0LDc4OS42OGwtMTAuMDQgMGMtNDAuMTYsLTI1NC4zIC05Ny4wNCwtNTA1LjI2IC0xNTcuMjcsLTc4OS42OGwtMTgwLjY5IC04MTYuNDUgLTQ2NS4xMSAwIC0xNjAuNjEgMjI1NS4yOCAzNzQuNzYgMCA0MC4xNiAtNzgyLjk5YzEwLjA0LC0yMjQuMTkgMjYuNzcsLTUwOC42MSAzMy40NiwtNzUyLjg4bDYuNjkgMGMzNi44MSwyNDQuMjcgOTcuMDQsNTI1LjM0IDE0MC41NCw3MDYuMDNsMTg3LjM4IDc5My4wMyAzMDcuODQgMCAxOTcuNDIgLTgwNi40MmM0My41LC0xNzQgMTAzLjczLC00NTEuNzIgMTQzLjg4LC02OTIuNjVsNi42OSAwYy0zLjM1LDI0MC45MyAxMC4wNCw1MzIuMDMgMjMuNDIsNzQ2LjE4bDQwLjE2IDc4OS42OHptMTkwMC42MSAtOTgwLjQxYzAsLTMzNC42MSAtODAuMywtNjgyLjYxIC01NzguODgsLTY4Mi42MSAtMjMwLjg4LDAgLTQxOC4yNiw3My42MSAtNTExLjk1LDEyMy44MWw4MC4zIDI5Ny44YzEwMC4zOSwtNjAuMjMgMjA0LjEyLC05Ny4wNCAzMzQuNjEsLTk3LjA0IDE1Ny4yNywwIDIzMC44OCw5My43IDIzMC44OCwyMjQuMTlsMCAzNi44MWMtMzcxLjQyLDMuMzUgLTc0OS41MywxNzcuMzQgLTc0OS41Myw2MDguOTkgMCwyODcuNzYgMTg0LjA0LDQ5NS4yMiA0MzEuNjUsNDk1LjIyIDE0My44OCwwIDI3NC4zOCwtNjMuNTcgMzYxLjM4LC0xODcuMzhsMTAuMDQgMCAyMy40MiAxNjAuNjIgMzkxLjUgMGMtMTYuNzMsLTExMC40MiAtMjMuNDIsLTI0NC4yNyAtMjMuNDIsLTM3NC43N2wwIC02MDUuNjR6bS00MzEuNjUgNDY4LjQ1YzAsMzAuMTEgLTMuMzQsNTMuNTQgLTEwLjA0LDc2Ljk2IC0zMC4xMSw5Ny4wNCAtMTA3LjA3LDE0MC41NCAtMTgwLjY5LDE0MC41NCAtNjYuOTMsMCAtMTU3LjI3LC02MC4yMyAtMTU3LjI3LC0yMjAuODUgMCwtMjI3LjUzIDIwNC4xMiwtMjc3LjczIDM0OCwtMjgxLjA3bDAgMjg0LjQyem04NDkuOTMgNTExLjk2bDQzOC4zNCAwIDAgLTIzMTUuNTEgLTQzOC4zNCAwIDAgMjMxNS41MXptODYzLjMyIDBsNDM4LjM0IDAgMCAtMTAxNy4yMmMwLC0zNi44IDEwLjA0LC05Ny4wNCAxNi43MywtMTIzLjggMzMuNDYsLTExMC40MiA5Ny4wNCwtMTUzLjkyIDE3MC42NiwtMTUzLjkyIDEzMC40OSwwIDE2MC42MSwxNDAuNTQgMTYwLjYxLDMwMS4xNWwwIDk5My43OSA0MzguMzMgMCAwIC05OTMuNzljMCwtNDE0LjkyIC0xMTcuMTEsLTY2OS4yMiAtNDE4LjI2LC02NjkuMjIgLTgwLjMsMCAtMTU3LjI2LDIzLjQyIC0yMjAuODQsNjAuMjMgLTUzLjU0LDM2LjggLTEwMC4zOSw4MC4zIC0xNDAuNTQsMTM3LjE4bC02LjY5IDAgMCAtODQ5LjkxIC00MzguMzQgMCAwIDIzMTUuNTF6bTI3NDcuMTcgLTk4MC40MWMwLC0zMzQuNjEgLTgwLjMsLTY4Mi42MSAtNTc4Ljg4LC02ODIuNjEgLTIzMC44OCwwIC00MTguMjYsNzMuNjEgLTUxMS45NSwxMjMuODFsODAuMyAyOTcuOGMxMDAuMzksLTYwLjIzIDIwNC4xMiwtOTcuMDQgMzM0LjYxLC05Ny4wNCAxNTcuMjcsMCAyMzAuODgsOTMuNyAyMzAuODgsMjI0LjE5bDAgMzYuODFjLTM3MS40MiwzLjM1IC03NDkuNTMsMTc3LjM0IC03NDkuNTMsNjA4Ljk5IDAsMjg3Ljc2IDE4NC4wMyw0OTUuMjIgNDMxLjY1LDQ5NS4yMiAxNDMuODgsMCAyNzQuMzgsLTYzLjU3IDM2MS4zOCwtMTg3LjM4bDEwLjA0IDAgMjMuNDIgMTYwLjYyIDM5MS41IDBjLTE2LjczLC0xMTAuNDIgLTIzLjQyLC0yNDQuMjcgLTIzLjQyLC0zNzQuNzdsMCAtNjA1LjY0em0tNDMxLjY1IDQ2OC40NWMwLDMwLjExIC0zLjM0LDUzLjU0IC0xMC4wNCw3Ni45NiAtMzAuMTEsOTcuMDQgLTEwNy4wNywxNDAuNTQgLTE4MC42OSwxNDAuNTQgLTY2LjkzLDAgLTE1Ny4yNywtNjAuMjMgLTE1Ny4yNywtMjIwLjg1IDAsLTIyNy41MyAyMDQuMTIsLTI3Ny43MyAzNDgsLTI4MS4wN2wwIDI4NC40MnptODQ5LjkzIDUxMS45Nmw0MzguMzQgMCAwIC04MzMuMThjMCwtNjYuOTMgNi42OSwtMTI3LjE1IDIwLjA4LC0xNjMuOTcgNDYuODQsLTE2Ny4zIDE3MC42NSwtMjMwLjg4IDI2NC4zMywtMjMwLjg4IDM2LjgxLDAgNjYuOTMsMCA5My43LDMuMzVsMCAtNDMxLjY1Yy0yMy40MiwtNi42OSAtNDYuODUsLTEwLjA0IC05My43LC0xMC4wNCAtMTE3LjExLDAgLTI1MC45NSw5My43IC0zMjEuMjIsMjY3LjY5bC0xMy4zOCAwIC0yMy40MyAtMjM3LjU3IC0zNzguMTEgMGM2LjY5LDE1My45MiAxMy4zOSwzMzEuMjYgMTMuMzksNDkxLjg4bDAgMTE0NC4zN3ptMTUzMi41NCAwbDAgLTE2MzYuMjUgLTQzOC4zNCAwIDAgMTYzNi4yNSA0MzguMzQgMHptLTIyNC4xOSAtMjMwOC44MmMtMTIwLjQ3LDAgLTIyNy41NCw5My42OSAtMjI0LjE5LDI0MC45MiAtMy4zNSwxNDAuNTQgOTcuMDMsMjM3LjU3IDIxNy41LDIzNy41NyAxMzMuODQsMCAyMzQuMjIsLTk3LjA0IDIzMC44OCwtMjM3LjU3IDAsLTE0Ny4yMyAtOTcuMDQsLTI0MC45MiAtMjI0LjE5LC0yNDAuOTJ6bTE3NDYuNjkgMTMyOC40MWMwLC0zMzQuNjEgLTgwLjMsLTY4Mi42MSAtNTc4Ljg4LC02ODIuNjEgLTIzMC44OCwwIC00MTguMjYsNzMuNjEgLTUxMS45NiwxMjMuODFsODAuMyAyOTcuOGMxMDAuMzksLTYwLjIzIDIwNC4xMiwtOTcuMDQgMzM0LjYxLC05Ny4wNCAxNTcuMjcsMCAyMzAuODgsOTMuNyAyMzAuODgsMjI0LjE5bDAgMzYuODFjLTM3MS40MiwzLjM1IC03NDkuNTMsMTc3LjM0IC03NDkuNTMsNjA4Ljk5IDAsMjg3Ljc2IDE4NC4wMyw0OTUuMjIgNDMxLjY1LDQ5NS4yMiAxNDMuODgsMCAyNzQuMzgsLTYzLjU3IDM2MS4zOCwtMTg3LjM4bDEwLjA0IDAgMjMuNDIgMTYwLjYyIDM5MS40OSAwYy0xNi43MywtMTEwLjQyIC0yMy40MiwtMjQ0LjI3IC0yMy40MiwtMzc0Ljc3bDAgLTYwNS42NHptLTQzMS42NSA0NjguNDVjMCwzMC4xMSAtMy4zNSw1My41NCAtMTAuMDQsNzYuOTYgLTMwLjExLDk3LjA0IC0xMDcuMDcsMTQwLjU0IC0xODAuNjksMTQwLjU0IC02Ni45MywwIC0xNTcuMjcsLTYwLjIzIC0xNTcuMjcsLTIyMC44NSAwLC0yMjcuNTMgMjA0LjEyLC0yNzcuNzMgMzQ4LC0yODEuMDdsMCAyODQuNDJ6Ii8+CiAgPC9nPgogPC9nPgo8L3N2Zz4K" alt="Gráfica &amp; Malharia D.R. Silva" class="h-12 w-auto"></div>
+                    <p class="text-sm text-blue-200/90 leading-relaxed max-w-xs">
+                        A identidade visual começa aqui! Uniformes, gráfica rápida, comunicação visual e brindes personalizados com excelência.
+                    </p>
+                </div>
+
+                <!-- Coluna 2: Links Rápidos -->
+                <div>
+                    <h4 class="font-display font-bold text-sm uppercase tracking-wider text-cyan-300 mb-4">Links Rápidos</h4>
+                    <ul class="space-y-2.5 text-sm text-blue-100/90">
+                        <li><a href="#inicio" class="hover:text-white transition-colors">Início</a></li>
+                        <li><a href="#servicos" class="hover:text-white transition-colors">Nossos Serviços</a></li>
+                        <li><a href="#catalogo" class="hover:text-white transition-colors">Catálogo de Produtos</a></li>
+                        <li><a href="#quem-somos" class="hover:text-white transition-colors">Quem Somos?</a></li>
+                    </ul>
+                </div>
+
+                <!-- Coluna 3: Atendimento -->
+                <div>
+                    <h4 class="font-display font-bold text-sm uppercase tracking-wider text-cyan-300 mb-4">Atendimento</h4>
+                    <p class="text-sm text-blue-100/90 mb-4">
+                        Solicite seu orçamento rápido e sem compromisso diretamente pelo nosso WhatsApp.
+                    </p>
+                    <button onclick="openQuoteModal('Orçamento Geral')" class="inline-flex items-center gap-2 bg-brand-whatsapp hover:bg-brand-whatsappDark text-white font-semibold text-sm px-5 py-2.5 rounded-full transition-all">
+                        <i class="wa w-4 h-4" aria-hidden="true"></i>
+                        Falar no WhatsApp
+                    </button>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-blue-200/75">
+                <p>&copy; <span id="current-year">2026</span> <strong>Gráfica & Malharia D.R. SILVA</strong>. Todos os direitos reservados.</p>
+                <div class="h-1 w-28 cmyk-bar rounded-full"></div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BOTÃO FLUTUANTE DO WHATSAPP -->
+    <button onclick="openQuoteModal('Atendimento WhatsApp')" aria-label="Falar no WhatsApp" class="fixed bottom-6 right-6 z-40 w-14 h-14 bg-brand-whatsapp hover:bg-brand-whatsappDark text-white rounded-full shadow-2xl shadow-green-600/40 flex items-center justify-center transition-all hover:scale-110 active:scale-95">
+        <i class="wa w-7 h-7" aria-hidden="true"></i>
+        <span class="absolute -top-1 -right-1 w-4 h-4 bg-red-500 border-2 border-white rounded-full"></span>
+    </button>
+
+    <!-- MODAL DE ORÇAMENTO RÁPIDO -->
+    <div id="quote-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-brand-navy/70 backdrop-blur-sm">
+        <div class="bg-white rounded-3xl max-w-md w-full overflow-hidden shadow-2xl transform transition-all">
+            <div class="bg-gradient-to-r from-brand-navy to-brand-royal p-5 text-white flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                    <div class="w-9 h-9 rounded-xl bg-white/15 flex items-center justify-center">
+                        <i class="wa w-5 h-5 text-brand-whatsapp" aria-hidden="true"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-display font-bold text-base">Orçamento Rápido</h3>
+                        <p class="text-[11px] text-blue-200">Gráfica & Malharia D.R. SILVA</p>
+                    </div>
+                </div>
+                <button onclick="closeQuoteModal()" class="p-1.5 rounded-lg hover:bg-white/10 transition-colors">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+            <form id="modal-form" class="p-6 space-y-4">
+                <div>
+                    <label class="block text-xs font-bold text-slate-600 uppercase mb-1">Produto Selecionado</label>
+                    <input type="text" id="modal-product" readonly class="w-full px-4 py-2.5 rounded-xl bg-indigo-50 border border-indigo-100 text-brand-navy font-semibold text-sm">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-slate-600 uppercase mb-1">Seu Nome *</label>
+                    <input type="text" id="modal-name" required placeholder="Digite seu nome" class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-200 focus:border-brand-royal outline-none text-sm">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-slate-600 uppercase mb-1">Quantidade (Opcional)</label>
+                    <input type="text" id="modal-qty" placeholder="Ex: 20 unidades, 1 fachada..." class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-200 focus:border-brand-royal outline-none text-sm">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-slate-600 uppercase mb-1">Observações</label>
+                    <textarea id="modal-notes" rows="2" placeholder="Algum detalhe adicional?" class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-200 focus:border-brand-royal outline-none text-sm resize-none"></textarea>
+                </div>
+                <button type="submit" class="w-full bg-brand-whatsapp hover:bg-brand-whatsappDark text-white font-display font-bold py-3.5 rounded-xl shadow-lg shadow-green-500/25 flex items-center justify-center gap-2 transition-all">
+                    <i class="wa w-5 h-5" aria-hidden="true"></i>
+                    Enviar no WhatsApp
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        // Número do WhatsApp da Gráfica (substitua pelo número real com DDI e DDD)
+        const PRECOS = { Adesivos: 80, Lonas: 70, 'Placas em lonas': 170, Banners: 90, Faixas: 90, Papel: 30, 'Impressões': 'tabela', 'Wind banner': 'opcoes', Quadros: 'tamanhos', 'Imã': 350, 'Uniformes esportivos': 'faixas', 'Camisas — Estampa total': 'faixas', 'Camisas — Estampa total gola polo': 'faixas', 'Camisas sociais': 'faixas', 'Cartões de visita': 'modelos', 'Carimbos': 'modelos', 'Cavaletes': 'modelos', 'Canecas': 'modelos', 'Crachás': 'modelos', 'Blocos': 'modelos' };
+        const WHATSAPP_NUMBER = '5591991559855';
+
+        // Catálogo completo com todas as 6 categorias e todos os 32 itens solicitados
+        const productsData = [
+            // 1. Uniformes e vestuário
+            { name: 'Uniformes esportivos', category: 'uniformes', categoryLabel: 'Uniformes e vestuário', icon: 'shirt', badgeColor: 'bg-purple-100 text-purple-700', desc: 'Conjuntos personalizados com sublimação total de alta durabilidade.' },
+            { name: 'Uniformes escolares', category: 'uniformes', categoryLabel: 'Uniformes e vestuário', icon: 'graduation-cap', badgeColor: 'bg-purple-100 text-purple-700', desc: 'Fardamento confortável e resistente para escolas e instituições.' },
+            { name: 'Camisas — Estampa total gola polo', category: 'uniformes', categoryLabel: 'Uniformes e vestuário', icon: 'shirt', badgeColor: 'bg-purple-100 text-purple-700', desc: 'Elegância e padrão profissional com bordado ou estampa.' },
+            { name: 'Camisas — Estampa total', category: 'uniformes', categoryLabel: 'Uniformes e vestuário', icon: 'shirt', badgeColor: 'bg-purple-100 text-purple-700', desc: 'Camisas com estampa em toda a peça, em vários tecidos.' },
+            { name: 'Camisas sociais', category: 'uniformes', categoryLabel: 'Uniformes e vestuário', icon: 'briefcase', badgeColor: 'bg-purple-100 text-purple-700', desc: 'Acabamento impecável para equipes corporativas e atendimento.' },
+            { name: 'Abadás', category: 'uniformes', categoryLabel: 'Uniformes e vestuário', icon: 'sparkles', badgeColor: 'bg-purple-100 text-purple-700', desc: 'Cores vibrantes e tecido leve para festas, eventos e blocos.' },
+
+            // 2. Personalização e brindes
+            { name: 'Quadros', category: 'brindes', categoryLabel: 'Personalização e brindes', icon: 'frame', badgeColor: 'bg-pink-100 text-pink-700', desc: 'Lona esticada no metalon, em tamanhos prontos ou sob medida.' },
+            { name: 'Bordados', category: 'brindes', categoryLabel: 'Personalização e brindes', icon: 'scissors', badgeColor: 'bg-pink-100 text-pink-700', desc: 'Bordados computadorizados de alta definição em peças e acessórios.' },
+            { name: 'Acrílicos', category: 'brindes', categoryLabel: 'Personalização e brindes', icon: 'box', badgeColor: 'bg-pink-100 text-pink-700', desc: 'Peças, chaveiros, displays e homenagens em acrílico sob medida.' },
+            { name: 'Troféus', category: 'brindes', categoryLabel: 'Personalização e brindes', icon: 'trophy', badgeColor: 'bg-pink-100 text-pink-700', desc: 'Troféus personalizados para campeonatos, eventos e premiações.' },
+            { name: 'Medalhas', category: 'brindes', categoryLabel: 'Personalização e brindes', icon: 'medal', badgeColor: 'bg-pink-100 text-pink-700', desc: 'Medalhas com fita personalizada e acabamento premium.' },
+            { name: 'Carimbos', category: 'brindes', categoryLabel: 'Personalização e brindes', icon: 'stamp', badgeColor: 'bg-pink-100 text-pink-700', desc: 'Carimbos automáticos e de madeira personalizados na hora.' },
+            { name: 'Canecas', category: 'brindes', categoryLabel: 'Personalização e brindes', icon: 'coffee', badgeColor: 'bg-pink-100 text-pink-700', desc: 'Canecas personalizadas em vários modelos.' },
+
+            // 3. Gráfica e impressões
+            { name: 'Xerox', category: 'grafica', categoryLabel: 'Gráfica e impressões', icon: 'copy', badgeColor: 'bg-blue-100 text-blue-700', desc: 'Cópias rápidas em preto e branco ou coloridas com nitidez.' },
+            { name: 'Impressões', category: 'grafica', categoryLabel: 'Gráfica e impressões', icon: 'printer', badgeColor: 'bg-blue-100 text-blue-700', desc: 'Impressões digitais em diversos papéis e formatos.' },
+            { name: 'Adesivos', category: 'grafica', categoryLabel: 'Gráfica e impressões', icon: 'sticker', badgeColor: 'bg-blue-100 text-blue-700', desc: 'Adesivos em vinil com corte eletrônico para rótulos e brindes.' },
+            { name: 'Imã', category: 'grafica', categoryLabel: 'Gráfica e impressões', icon: 'magnet', badgeColor: 'bg-blue-100 text-blue-700', desc: 'Adesivo no imã, no tamanho que você precisar.' },
+            { name: 'Panfletos', category: 'grafica', categoryLabel: 'Gráfica e impressões', icon: 'file-text', badgeColor: 'bg-blue-100 text-blue-700', desc: 'Material promocional com cores vivas para divulgar seu negócio.' },
+            { name: 'Cartões de visita', category: 'grafica', categoryLabel: 'Gráfica e impressões', icon: 'credit-card', badgeColor: 'bg-blue-100 text-blue-700', desc: 'Apresentação profissional em papel couchê e verniz localizado.' },
+            { name: 'Blocos', category: 'grafica', categoryLabel: 'Gráfica e impressões', icon: 'notebook-pen', badgeColor: 'bg-blue-100 text-blue-700', desc: 'Blocos de pedidos, recibos, orçamentos e receituários.' },
+            { name: 'Cupons', category: 'grafica', categoryLabel: 'Gráfica e impressões', icon: 'ticket', badgeColor: 'bg-blue-100 text-blue-700', desc: 'Cupons numerados, rifas e vales para sorteios e promoções.' },
+            { name: 'Banners', category: 'grafica', categoryLabel: 'Gráfica e impressões', icon: 'flag', badgeColor: 'bg-blue-100 text-blue-700', desc: 'Banners com bastão e cordinha em lona de alta resolução.' },
+            { name: 'Faixas', category: 'grafica', categoryLabel: 'Gráfica e impressões', icon: 'ruler', badgeColor: 'bg-blue-100 text-blue-700', desc: 'Faixas sob medida para promoções, eventos e sinalização.' },
+            { name: 'Papel', category: 'grafica', categoryLabel: 'Gráfica e impressões', icon: 'file', badgeColor: 'bg-blue-100 text-blue-700', desc: 'Impressão em papel no tamanho que você precisar.' },
+
+            // 4. Comunicação visual
+            { name: 'Fachadas', category: 'comunicacao', categoryLabel: 'Comunicação visual', icon: 'store', badgeColor: 'bg-cyan-100 text-cyan-800', desc: 'Projetos completos para destacar a frente da sua empresa.' },
+            { name: 'Cavaletes', category: 'comunicacao', categoryLabel: 'Comunicação visual', icon: 'presentation', badgeColor: 'bg-cyan-100 text-cyan-800', desc: 'Cavaletes dupla face resistentes para calçadas e promoções.' },
+            { name: 'Lonas', category: 'comunicacao', categoryLabel: 'Comunicação visual', icon: 'image', badgeColor: 'bg-cyan-100 text-cyan-800', desc: 'Impressão em lona frontlight ou backlight sob medida.' },
+            { name: 'Placas em lonas', category: 'comunicacao', categoryLabel: 'Comunicação visual', icon: 'square', badgeColor: 'bg-cyan-100 text-cyan-800', desc: 'Placas com estrutura metálica e lona tensionada de alto impacto.' },
+            { name: 'Placas em ACM', category: 'comunicacao', categoryLabel: 'Comunicação visual', icon: 'layout-template', badgeColor: 'bg-cyan-100 text-cyan-800', desc: 'Sofisticação, resistência climática e acabamento moderno em ACM.' },
+            { name: 'Placas em letra caixa', category: 'comunicacao', categoryLabel: 'Comunicação visual', icon: 'type', badgeColor: 'bg-cyan-100 text-cyan-800', desc: 'Letras em alto-relevo que trazem elegância e destaque à marca.' },
+
+            // 5. Materiais publicitários
+            { name: 'Panfletos', category: 'publicitarios', categoryLabel: 'Materiais publicitários', icon: 'file-text', badgeColor: 'bg-amber-100 text-amber-800', desc: 'Distribuição promocional de alto alcance para campanhas e ofertas.' },
+            { name: 'Wind banner', category: 'publicitarios', categoryLabel: 'Materiais publicitários', icon: 'flag', badgeColor: 'bg-amber-100 text-amber-800', desc: 'Comunicação direta e chamativa para eventos e pontos de venda.' },
+            { name: 'Adesivos', category: 'publicitarios', categoryLabel: 'Materiais publicitários', icon: 'sticker', badgeColor: 'bg-amber-100 text-amber-800', desc: 'Sinalização, vitrines e divulgação criativa em diversas superfícies.' },
+            { name: 'Cartões de visita', category: 'publicitarios', categoryLabel: 'Materiais publicitários', icon: 'credit-card', badgeColor: 'bg-amber-100 text-amber-800', desc: 'A primeira impressão da sua marca sempre na mão do cliente.' },
+
+            // 6. Outros serviços
+            { name: 'Crachás', category: 'outros', categoryLabel: 'Outros serviços', icon: 'badge-check', badgeColor: 'bg-emerald-100 text-emerald-800', desc: 'Crachás de identificação em PVC com cordão personalizado.' },
+        ];
+
+        let activeCategory = 'todos';
+        let searchQuery = '';
+
+        // Renderiza os cards de produtos
+        function renderProducts() {
+            const grid = document.getElementById('products-grid');
+            const emptyState = document.getElementById('empty-state');
+
+            const filtered = productsData.filter(item => {
+                const matchCategory = activeCategory === 'todos' || item.category === activeCategory;
+                const matchSearch = item.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
+                                    item.categoryLabel.toLowerCase().includes(searchQuery.toLowerCase()) ||
+                                    item.desc.toLowerCase().includes(searchQuery.toLowerCase());
+                return matchCategory && matchSearch;
+            });
+
+            if (filtered.length === 0) {
+                grid.innerHTML = '';
+                emptyState.classList.remove('hidden');
+                return;
+            }
+
+            emptyState.classList.add('hidden');
+            grid.innerHTML = filtered.map(item => `
+                <div class="card-hover bg-slate-50/70 hover:bg-white rounded-2xl p-5 border border-slate-200/80 hover:border-brand-royal/30 hover:shadow-xl hover:shadow-slate-200/60 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-start justify-between gap-3 mb-4">
+                            <div class="w-11 h-11 rounded-xl bg-white shadow-sm border border-slate-100 flex items-center justify-center text-brand-royal">
+                                <i data-lucide="${item.icon}" class="w-5 h-5"></i>
+                            </div>
+                            <span class="text-[10px] font-bold px-2.5 py-1 rounded-full ${item.badgeColor}">
+                                ${item.categoryLabel}
+                            </span>
+                        </div>
+                        <h3 class="font-display font-bold text-base text-brand-navy">${item.name}</h3>
+                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">${item.desc}</p>
+                    </div>
+                    <button onclick="${PRECOS[item.name] ? 'openCalc' : 'openQuoteModal'}('${item.name}')" class="mt-5 w-full py-2.5 px-4 rounded-xl bg-white hover:bg-brand-whatsapp text-brand-navy hover:text-white border border-slate-200 hover:border-brand-whatsapp font-semibold text-xs flex items-center justify-center gap-2 transition-all">
+                        ${PRECOS[item.name] ? '<i data-lucide="calculator" class="w-4 h-4"></i>' : '<i class="wa w-4 h-4"></i>'}
+                        ${PRECOS[item.name] ? 'Calcular' : 'Pedir Orçamento'}
+                    </button>
+                </div>
+            `).join('');
+
+            // Reinicializa os ícones Lucide nos cards recém-criados
+            lucide.createIcons();
+        }
+
+        // Seleciona categoria via botão externo (ex: cards "Nossos Serviços")
+        function filterCategory(category) {
+            activeCategory = category;
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                if (btn.dataset.category === category) {
+                    btn.classList.add('tab-active');
+                    btn.classList.remove('bg-slate-100', 'text-slate-700');
+                } else {
+                    btn.classList.remove('tab-active');
+                    btn.classList.add('bg-slate-100', 'text-slate-700');
+                }
+            });
+            renderProducts();
+        }
+
+        // Event Listeners das Abas
+        document.querySelectorAll('.tab-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterCategory(btn.dataset.category);
+            });
+        });
+
+        // Busca em tempo real
+        document.getElementById('search-input').addEventListener('input', (e) => {
+            searchQuery = e.target.value.trim();
+            renderProducts();
+        });
+
+        // Controle do Menu Mobile
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // Modal de Orçamento
+        const quoteModal = document.getElementById('quote-modal');
+        function openQuoteModal(productName) {
+            document.getElementById('modal-product').value = productName;
+            quoteModal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+        function closeQuoteModal() {
+            quoteModal.classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+        quoteModal.addEventListener('click', (e) => {
+            if (e.target === quoteModal) closeQuoteModal();
+        });
+
+        // Envio do Modal para WhatsApp
+        document.getElementById('modal-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const product = document.getElementById('modal-product').value;
+            const name = document.getElementById('modal-name').value.trim();
+            const qty = document.getElementById('modal-qty').value.trim();
+            const notes = document.getElementById('modal-notes').value.trim();
+
+            let message = `Olá, Gráfica & Malharia D.R. SILVA! Me chamo *${name}* e gostaria de solicitar um orçamento para:\n\n`;
+            message += `📌 *Produto:* ${product}\n`;
+            if (qty) message += `🔢 *Quantidade:* ${qty}\n`;
+            if (notes) message += `📝 *Observações:* ${notes}\n`;
+
+            const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+            window.open(url, '_blank');
+            closeQuoteModal();
+            e.target.reset();
+        });
+
+        // Envio do Formulário da Seção de Contato para WhatsApp
+        document.getElementById('contact-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const name = document.getElementById('contact-name').value.trim();
+            const phone = document.getElementById('contact-phone').value.trim();
+            const product = document.getElementById('contact-product').value.trim();
+            const qty = document.getElementById('contact-qty').value.trim();
+            const msg = document.getElementById('contact-message').value.trim();
+
+            let text = `Olá, Gráfica & Malharia D.R. SILVA! Solicito um orçamento:\n\n`;
+            text += `👤 *Nome:* ${name}\n`;
+            text += `📱 *Telefone:* ${phone}\n`;
+            text += `📌 *Produto/Serviço:* ${product}\n`;
+            if (qty) text += `🔢 *Quantidade:* ${qty}\n`;
+            if (msg) text += `📝 *Detalhes:* ${msg}\n`;
+
+            const feedback = document.getElementById('form-feedback');
+            feedback.classList.remove('hidden');
+
+            setTimeout(() => {
+                const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
+                window.open(url, '_blank');
+                e.target.reset();
+                setTimeout(() => feedback.classList.add('hidden'), 4000);
+            }, 600);
+        });
+
+        // Inicialização
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+        renderProducts();
+        lucide.createIcons();
+    </script>
+<script>
+    (function(){
+        const t=document.getElementById('category-tabs');
+        t.addEventListener('wheel',e=>{
+            if(e.ctrlKey||Math.abs(e.deltaX)>Math.abs(e.deltaY))return;
+            const max=t.scrollWidth-t.clientWidth;
+            const d=e.deltaY*(e.deltaMode===1?32:1);
+            // nas pontas, a página volta a rolar normalmente
+            if(max<=0||(d<0&&t.scrollLeft<=0)||(d>0&&t.scrollLeft>=max-1))return;
+            e.preventDefault();
+            t.scrollLeft+=d;
+        },{passive:false});
+    })();
+</script>
+<template id="k-imgs">
+    <!-- Imagens do catálogo. Troque o arquivo em src e ajuste o style de cada imagem (ex.: transform: translateX(12px);). Não mude data-p e data-i. -->
+    <!-- CARIMBOS -->
+    <img class="prod-img" data-p="Carimbos" data-i="0" src="imagens/carimbo/carimbo-4910.png" alt="Carimbo 4910" style="transform: translateX(0px);">
+    <img class="prod-img" data-p="Carimbos" data-i="1" src="imagens/carimbo/carimbo-4911.png" alt="Carimbo 4911" style="transform: translateX(0px);">
+    <img class="prod-img" data-p="Carimbos" data-i="2" src="imagens/carimbo/carimbo-4912.png" alt="Carimbo 4912" style="transform: translateX(0px);">
+    <img class="prod-img" data-p="Carimbos" data-i="3" src="imagens/carimbo/carimbo-4913.png" alt="Carimbo 4913" style="transform: translateX(0px);">
+    <img class="prod-img" data-p="Carimbos" data-i="4" src="imagens/carimbo/carimbo-4915.png" alt="Carimbo 4915" style="transform: translateX(0px);">
+    <img class="prod-img" data-p="Carimbos" data-i="5" src="imagens/carimbo/carimbo-3911.png" alt="Carimbo 3911" style="transform: translateX(0px);">
+    <img class="prod-img" data-p="Carimbos" data-i="6" src="imagens/carimbo/carimbo-4810.png" alt="Carimbo 4810" style="transform: translateX(0px);">
+    <img class="prod-img" data-p="Carimbos" data-i="7" src="imagens/carimbo/carimbo-9515-bolso.png" alt="Carimbo 9515 bolso" style="transform: translateX(0px);">
+    <img class="prod-img" data-p="Carimbos" data-i="8" src="imagens/carimbo/carimbo-3927.png" alt="Carimbo 3927" style="transform: translateX(0px);">
+    <img class="prod-img" data-p="Carimbos" data-i="9" src="imagens/carimbo/carimbo-4923.png" alt="Carimbo 4923" style="transform: translateX(0px);">
+    <img class="prod-img" data-p="Carimbos" data-i="10" src="imagens/carimbo/carimbo-4927.png" alt="Carimbo 4927" style="transform: translateX(0px);">
+    <img class="prod-img" data-p="Carimbos" data-i="11" src="imagens/carimbo/carimbo-4750.png" alt="Carimbo 4750" style="transform: translateX(0px);">
+    <img class="prod-img" data-p="Carimbos" data-i="12" src="imagens/carimbo/carimbo-4724.png" alt="Carimbo 4724" style="transform: translateX(0px);">
+    <img class="prod-img" data-p="Carimbos" data-i="13" src="imagens/carimbo/carimbo-manual.png" alt="Carimbo manual" style="transform: translateX(0px);">
+    <!-- CANECAS -->
+    <img class="prod-img" data-p="Canecas" data-i="0" src="imagens/caneca/caneca-simples.png" alt="Caneca simples" style="transform: translateX(0px);">
+    <img class="prod-img" data-p="Canecas" data-i="1" src="imagens/caneca/caneca-colorida.png" alt="Caneca colorida" style="transform: translateX(0px);">
+    <img class="prod-img" data-p="Canecas" data-i="2" src="imagens/caneca/caneca-alca-coracao.png" alt="Caneca alca coracao" style="transform: translateX(0px);">
+    <img class="prod-img" data-p="Canecas" data-i="3" src="imagens/caneca/caneca-espelhada.png" alt="Caneca espelhada" style="transform: translateX(0px);">
+    <img class="prod-img" data-p="Canecas" data-i="4" src="imagens/caneca/caneca-glitter.png" alt="Caneca glitter" style="transform: translateX(0px);">
+    <img class="prod-img" data-p="Canecas" data-i="5" src="imagens/caneca/caneca-magica.png" alt="Caneca magica" style="transform: translateX(0px);">
+    <img class="prod-img" data-p="Canecas" data-i="6" src="imagens/caneca/caneca-com-colher.png" alt="Caneca com colher" style="transform: translateX(0px);">
+    <!-- CARTÕES DE VISITA -->
+    <img class="prod-img" data-p="Cartões de visita" data-i="0" src="imagens/cartao-de-visita/cartao-de-visita-simples-100-un.png" alt="Cartão de visita simples 100 un" style="transform: translateX(0px);">
+    <img class="prod-img" data-p="Cartões de visita" data-i="1" src="imagens/cartao-de-visita/cartao-de-visita-envernizado-1-000-un.png" alt="Cartão de visita envernizado 1 000 un" style="transform: translateX(0px);">
+    <img class="prod-img" data-p="Cartões de visita" data-i="2" src="imagens/cartao-de-visita/cartao-de-visita-verniz-localizado-1-000-un.png" alt="Cartão de visita verniz localizado 1 000 un" style="transform: translateX(0px);">
+    <img class="prod-img" data-p="Cartões de visita" data-i="3" src="imagens/cartao-de-visita/cartao-de-visita-verniz-localizado-2-cantos-arredondados-1-000-un.png" alt="Cartão de visita verniz localizado 2 cantos arredondados 1 000 un" style="transform: translateX(0px);">
+    <img class="prod-img" data-p="Cartões de visita" data-i="4" src="imagens/cartao-de-visita/cartao-de-visita-verniz-localizado-4-cantos-arredondados-1-000-un.png" alt="Cartão de visita verniz localizado 4 cantos arredondados 1 000 un" style="transform: translateX(0px);">
+</template>
+<dialog id="cat" aria-labelledby="k-name">
+    <button type="button" class="c-x" aria-label="Fechar" onclick="this.closest('dialog').close()">×</button>
+    <h3 id="k-name"></h3>
+    <p>Escolha os itens e toque em Adicionar. Depois, finalize para ver o total.</p>
+    <div id="k-grid"></div>
+    <div class="k-bar"><span id="k-n"></span><button type="button" id="k-fin">Finalizar</button></div>
+</dialog>
+<style>
+#cat{margin:auto;width:min(94vw,920px);max-height:92vh;border:0;border-radius:16px;padding:24px 24px 0;color:#0A145A}
+#cat::backdrop{background:rgba(5,10,50,.65)}
+#cat h3{font:800 1.5rem Montserrat,sans-serif}
+#cat>p{font-size:.85rem;color:#64748b;margin-top:4px}
+#k-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px;margin-top:16px;padding-bottom:12px}
+.cc{position:relative;display:flex;flex-direction:column;align-items:center;gap:8px;padding:16px 14px;border:1px solid #c7cbe8;border-radius:24px;background:#fff;box-shadow:0 8px 20px -10px rgba(20,20,140,.25);text-align:center}
+.cc h4{font-weight:600;font-size:1rem;line-height:1.2}
+.cc small{color:#64748b;min-height:1em;margin-top:-6px}
+.cimg{width:100%;aspect-ratio:1;overflow:hidden;border-radius:12px}
+.cc .prod-img{display:block;width:100%;height:100%;object-fit:contain}
+.kp{font-weight:700;color:#1D4ED8}
+.cc select{width:100%;padding:8px;border:1px solid #cbd5e1;border-radius:10px;font-size:.85rem}
+.ka{width:100%;padding:10px;border:1px solid #dfe3f0;border-radius:999px;font-weight:800;font-size:1rem;background:#fff}
+.ka:hover{background:#1D4ED8;color:#fff;border-color:#1D4ED8}
+.cq{position:absolute;top:10px;right:12px;font-size:.7rem;font-weight:700;color:#fff;background:#16A34A;border-radius:99px;padding:2px 8px}
+.cq:empty{display:none}
+.k-bar{position:sticky;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 -24px;padding:14px 24px;background:#fff;border-top:1px solid #e2e8f0}
+#k-n{font-size:.9rem;font-weight:600}
+#k-fin{padding:12px 28px;border-radius:12px;background:#1D4ED8;color:#fff;font-weight:800}
+#k-fin:disabled{opacity:.45}
+</style>
+<dialog id="calc" aria-labelledby="c-name">
+    <button type="button" class="c-x" aria-label="Fechar" onclick="this.closest('dialog').close()">×</button>
+    <h3 id="c-name">Calcular orçamento</h3>
+    <p>Preencha os dados de cada item. Medidas em centímetros.</p>
+    <div id="c-items"></div>
+    <button type="button" id="c-add">+ Adicionar outro item</button>
+    <div class="c-res" aria-live="polite">Total estimado<strong id="c-total"></strong><span id="c-vista"></span></div>
+    <button type="button" id="c-send"><i class="wa" aria-hidden="true" style="width:18px;height:18px;margin-right:8px;vertical-align:-3px"></i>Enviar pelo WhatsApp</button>
+    <button type="button" id="c-pdf">Baixar orçamento em PDF</button>
+    <p>Valor estimado. Confirme material, acabamento e prazo com a gráfica.</p>
+</dialog>
+<style>
+#calc{margin:auto;width:min(92vw,420px);max-height:92vh;border:0;border-radius:16px;padding:24px;color:#0A145A}
+#calc::backdrop{background:rgba(5,10,50,.65)}
+#calc h3{font:800 1.4rem Montserrat,sans-serif}
+#calc p{font-size:.8rem;color:#64748b;margin-top:6px}
+#calc label{display:block;font-size:.8rem;font-weight:600;margin-top:12px}
+#calc input,#calc select{display:block;width:100%;margin-top:4px;padding:10px;border:1px solid #cbd5e1;border-radius:8px;font-size:1rem}
+#calc input[type=checkbox]{display:inline;width:18px;height:18px;margin:0 8px 0 0;vertical-align:middle}
+#calc [hidden]{display:none}
+.c-x{position:absolute;top:10px;right:16px;font-size:1.6rem}
+.c-res{margin-top:16px;padding:14px;border-radius:12px;background:#eff6ff;display:grid;font-size:.8rem}
+.c-res strong{font-size:1.9rem}
+#c-send{width:100%;margin-top:14px;padding:13px;border-radius:10px;background:#16A34A;color:#fff;font-weight:700}
+#c-send:disabled,#c-pdf:disabled{opacity:.5}
+#c-pdf{width:100%;margin-top:8px;padding:13px;border-radius:10px;background:#0A145A;color:#fff;font-weight:700}
+.c-item{border:1px solid #cbd5e1;border-radius:12px;padding:12px;margin-top:12px}
+.c-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.c-foot{display:flex;justify-content:space-between;margin-top:10px;font-size:.85rem}
+.c-del{color:#b91c1c}
+.tz{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.tz:has(.ts-box[hidden]){grid-template-columns:1fr}
+.th{min-height:1em}
+#c-add{width:100%;margin-top:12px;padding:11px;border:2px dashed #1226A8;border-radius:10px;font-weight:700}
+.c-item{border:1px solid #e2e8f0;border-radius:12px;padding:12px;margin-top:12px}
+.c-head{display:flex;justify-content:space-between;gap:8px;font-weight:700;font-size:.9rem}
+.c-del{color:#dc2626;font-size:.8rem}
+.c-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;align-items:end}
+.c-sub{display:block;margin-top:10px;font-size:.85rem;font-weight:600;text-align:right}
+.imp{width:100%;margin-top:10px;border-collapse:collapse;font-size:.85rem}
+.imp th,.imp td{padding:6px 4px;border-bottom:1px solid #e2e8f0;text-align:left;vertical-align:middle}
+.imp small{display:block;color:#64748b}
+#calc .imp label{margin:0}
+#calc .imp input.n{width:76px;margin:0}
+#calc input[readonly]{background:#f1f5f9;color:#64748b}
+#c-add{width:100%;margin-top:12px;padding:11px;border:2px dashed #1D4ED8;border-radius:10px;color:#1D4ED8;font-weight:700}
+</style>
+<script>
+(function(){
+    const $=id=>document.getElementById('c-'+id), box=document.getElementById('calc'), list=$('items');
+    const COM_ILHOS=['Lonas','Banners','Faixas'];
+    const brl=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+    const logoImg=new Image();
+    logoImg.src='data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPCFET0NUWVBFIHN2ZyBQVUJMSUMgIi0vL1czQy8vRFREIFNWRyAxLjEvL0VOIiAiaHR0cDovL3d3dy53My5vcmcvR3JhcGhpY3MvU1ZHLzEuMS9EVEQvc3ZnMTEuZHRkIj4KPCEtLSBDcmVhdG9yOiBDb3JlbERSQVcgMjAyNiAtLT4KPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbDpzcGFjZT0icHJlc2VydmUiIHdpZHRoPSIxMDA5LjkxbW0iIGhlaWdodD0iMjYxLjU0Nm1tIiB2ZXJzaW9uPSIxLjEiIHN0eWxlPSJzaGFwZS1yZW5kZXJpbmc6Z2VvbWV0cmljUHJlY2lzaW9uOyB0ZXh0LXJlbmRlcmluZzpnZW9tZXRyaWNQcmVjaXNpb247IGltYWdlLXJlbmRlcmluZzpvcHRpbWl6ZVF1YWxpdHk7IGZpbGwtcnVsZTpldmVub2RkOyBjbGlwLXJ1bGU6ZXZlbm9kZCIKdmlld0JveD0iMCAwIDM3NTM1LjM2IDk3MjAuODYiCiB4bWxuczp4bGluaz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluayIKIHhtbG5zOnhvZG09Imh0dHA6Ly93d3cuY29yZWwuY29tL2NvcmVsZHJhdy9vZG0vMjAwMyI+CiA8ZGVmcz4KICA8c3R5bGUgdHlwZT0idGV4dC9jc3MiPgogICA8IVtDREFUQVsKICAgIC5maWw5IHtmaWxsOm5vbmU7ZmlsbC1ydWxlOm5vbnplcm99CiAgICAuZmlsOCB7ZmlsbDojMzczNDM1fQogICAgLmZpbDIge2ZpbGw6I0ZGRjIxMn0KICAgIC5maWwzIHtmaWxsOiNFQzI2OEZ9CiAgICAuZmlsMCB7ZmlsbDojMDAwMDY2fQogICAgLmZpbDQge2ZpbGw6IzAwMDA2Nn0KICAgIC5maWw3IHtmaWxsOiMwMDAwNjY7ZmlsbC1ydWxlOm5vbnplcm99CiAgICAuZmlsNiB7ZmlsbDojMDBBODU5O2ZpbGwtb3BhY2l0eTowLjk2MDc4NH0KICAgIC5maWw1IHtmaWxsOiMwMEFGRUZ9CiAgICAuZmlsMSB7ZmlsbDp1cmwoI2lkNSl9CiAgIF1dPgogIDwvc3R5bGU+CiAgICA8bWFzayBpZD0iaWQwIj4KICA8bGluZWFyR3JhZGllbnQgaWQ9ImlkMSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiIHgxPSIyMzQ2Mi43MyIgeTE9Ijg4OTYuMjkiIHgyPSI5MjYzLjYyIiB5Mj0iODg5Ni4yOSI+CiAgIDxzdG9wIG9mZnNldD0iMCIgc3R5bGU9InN0b3Atb3BhY2l0eToxOyBzdG9wLWNvbG9yOndoaXRlIi8+CiAgIDxzdG9wIG9mZnNldD0iMSIgc3R5bGU9InN0b3Atb3BhY2l0eTowOyBzdG9wLWNvbG9yOndoaXRlIi8+CiAgPC9saW5lYXJHcmFkaWVudD4KICAgICA8cmVjdCBzdHlsZT0iZmlsbDp1cmwoI2lkMSkiIHg9Ijg4NzkuNDIiIHk9Ijg1NjYuMjciIHdpZHRoPSIyODY1OS42NiIgaGVpZ2h0PSIxMTU4LjMiLz4KICAgIDwvbWFzaz4KICAgIDxjbGlwUGF0aCBpZD0iaWQyIiBzdHlsZT0iY2xpcC1ydWxlOm5vbnplcm8iPgogICAgIDxwYXRoIGQ9Ik0yMzgzNC40NyA2NDEyYy0xMDU0LjMyLDAgLTE1MDguMzUsLTQ3OC41NSAtMTM2MS45MywtMTQzNi43MyAxNDMuNzgsLTk0MC44OSA3NDIuOTIsLTE0MTEuODggMTc5Ny4yNCwtMTQxMS44OGwyMDU3Ljg3IDAgLTE5My40NyAxMjY2LjA0IC0yMDU3Ljg3IDBjLTIxMC42NSwwIC0zMjMuOTQsNDguNjEgLTMzOC43OSwxNDUuODMgLTE3LjUxLDExNC41MSA3OS43OCwxNzAuNjggMjkwLjQzLDE3MC42OGw5NDkuNTMgMGMxMDU1LjQsMCAxNTEwLjYsNDcwLjk5IDEzNjYuODIsMTQxMS44OCAtMTQ2LjQzLDk1OC4xOCAtNzQ2LjcyLDE0MzYuNzMgLTE4MDIuMTIsMTQzNi43M2wtMjA1Ni43OCAwIDE5My40NiAtMTI2Ni4wNCAyMDU2Ljc4IDBjMjExLjczLDAgMzI1LjI2LC01Ny4yNSAzNDIuNiwtMTcwLjY4IDE0Ljg1LC05Ny4yMiAtODIuNSwtMTQ1LjgzIC0yOTQuMjMsLTE0NS44M2wtOTQ5LjUzIDB6bS0xNDc5Mi41MyAxNTgyLjU2bDY3Ny4xMyAtNDQzMS4xNyAyMjE0LjUxIDBjMTI2Ni4wNCwwIDE3ODYuMTcsNzM4Ljg5IDE1NjAuNTEsMjIxNS41OSAtMjI1LjY2LDE0NzYuNjkgLTk3MS42LDIyMTUuNTggLTIyMzcuNjQsMjIxNS41OGwtMjIxNC41MSAwem0xNzQ4LjY0IC0zMTY1LjEybC0yOTAuMiAxODk5LjA4IDk0OS41MyAwYzQyMi4zOCwwIDY4MS40LC0zMTYuNTEgNzc4LjEzLC05NDkuNTQgOTYuNzMsLTYzMy4wMyAtNjUuNTQsLTk0OS41NCAtNDg3LjkyLC05NDkuNTRsLTk0OS41NCAwem01OTMwLjcgMGwtOTYuNzMgNjMzLjAyIDk0OS41NCAwYzIxMS43MywwIDMzMi41MiwtMTA0Ljc4IDM2NC44NywtMzE2LjUxIDMyLjE5LC0yMTAuNjUgLTU2LjQxLC0zMTYuNTEgLTI2OC4xNCwtMzE2LjUxbC05NDkuNTQgMHptMjI2LjE1IDE4OTkuMDhsLTUxNi4zNiAwIC0xOTMuNDYgMTI2Ni4wNCAtMTI2NC45NyAwIDY3Ny4xMyAtNDQzMS4xNyAyMjE0LjUxIDBjMTA1NS40LDAgMTUwMS44NSw1MjguMjQgMTM0MC43MywxNTgyLjU2IC0xMDguNDYsNzA5LjcyIC00MTcuOTIsMTE3OS42MyAtOTI3LjY0LDE0MTEuODhsODA4Ljg1IDE0MzYuNzMgLTE0MjMuNzYgMCAtNzE1LjAzIC0xMjY2LjA0em0xMTQzNyAtMzE2NS4xMmwtNjc3LjE0IDQ0MzEuMTcgLTEyNjQuOTcgMCA2NzcuMTQgLTQ0MzEuMTcgMTI2NC45NyAwem0xMDk4Ljg4IDMxNjUuMTJsMTI2Ni4wNSAwIC0xOTMuNDYgMTI2Ni4wNCAtMjUzMS4wMiAwIDY3Ny4xNCAtNDQzMS4xNyAxMjY0Ljk3IDAgLTQ4My42OCAzMTY1LjEyem0xODM1LjI0IDEyNjYuMDRsLTkwNC4zNCAtNDQzMS4xNyAxMjY0Ljk3IDAgNTYyLjU5IDI1MzIuMSAxMzM2LjQ4IC0yNTMyLjEgMTI2Ni4wNSAwIC0yMjU5LjcgNDQzMS4xNyAtMTI2Ni4wNCAwem0zMDQ2LjA0IC0zMTYuNTFsLTE1My4xNSAzMTYuNTEgLTEyNjQuOTcgMCAyMjU4LjYyIC00NDMxLjE3IDEyNjYuMDQgMCA5MDUuNDMgNDQzMS4xNyAtMTI2Ni4wNSAwIC01Ni40MiAtMzE2LjUxIC0xNjg5LjUxIDB6bTE0NTkuNTIgLTEyNjYuMDRsLTIyNy44MyAtMTI2Ni4wNSAtNjEzLjY3IDEyNjYuMDUgODQxLjUgMHoiLz4KICAgIDwvY2xpcFBhdGg+CiAgICAgIDxtYXNrIGlkPSJpZDMiPgogIDxsaW5lYXJHcmFkaWVudCBpZD0iaWQ0IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgeDE9IjI4NjM1LjU0IiB5MT0iOTU2My40NSIgeDI9IjI4NjM1LjU4IiB5Mj0iNDMyNC44Ij4KICAgPHN0b3Agb2Zmc2V0PSIwIiBzdHlsZT0ic3RvcC1vcGFjaXR5OjE7IHN0b3AtY29sb3I6d2hpdGUiLz4KICAgPHN0b3Agb2Zmc2V0PSIwLjUwOTgwNCIgc3R5bGU9InN0b3Atb3BhY2l0eTowLjUwMTk2MTsgc3RvcC1jb2xvcjp3aGl0ZSIvPgogICA8c3RvcCBvZmZzZXQ9IjEiIHN0eWxlPSJzdG9wLW9wYWNpdHk6MDsgc3RvcC1jb2xvcjp3aGl0ZSIvPgogIDwvbGluZWFyR3JhZGllbnQ+CiAgICAgICA8cmVjdCBzdHlsZT0iZmlsbDp1cmwoI2lkNCkiIHg9IjgyNDYuMjIiIHk9IjI3MDQuMiIgd2lkdGg9IjMwMjI2Ljc1IiBoZWlnaHQ9IjM0MzUuMiIvPgogICAgICA8L21hc2s+CiAgPGxpbmVhckdyYWRpZW50IGlkPSJpZDUiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIiB4MT0iODg4My4xNCIgeTE9IjkxNDUuNDIiIHgyPSIzNzUzNS4zNiIgeTI9IjkxNDUuNDIiPgogICA8c3RvcCBvZmZzZXQ9IjAiIHN0eWxlPSJzdG9wLW9wYWNpdHk6MTsgc3RvcC1jb2xvcjojRUQzMjM3Ii8+CiAgIDxzdG9wIG9mZnNldD0iMC40MTE3NjUiIHN0eWxlPSJzdG9wLW9wYWNpdHk6MTsgc3RvcC1jb2xvcjojRUQzMjM3Ii8+CiAgIDxzdG9wIG9mZnNldD0iMC41ODAzOTIiIHN0eWxlPSJzdG9wLW9wYWNpdHk6MTsgc3RvcC1jb2xvcjojRkZGMjEyIi8+CiAgIDxzdG9wIG9mZnNldD0iMC43MjE1NjkiIHN0eWxlPSJzdG9wLW9wYWNpdHk6MTsgc3RvcC1jb2xvcjojNkJCRTUwIi8+CiAgIDxzdG9wIG9mZnNldD0iMC44NTg4MjQiIHN0eWxlPSJzdG9wLW9wYWNpdHk6MTsgc3RvcC1jb2xvcjojMDBBNEU1Ii8+CiAgIDxzdG9wIG9mZnNldD0iMSIgc3R5bGU9InN0b3Atb3BhY2l0eToxOyBzdG9wLWNvbG9yOiMzMDM0NjkiLz4KICA8L2xpbmVhckdyYWRpZW50PgogPC9kZWZzPgogPGcgaWQ9IkNhbWFkYV94MDAyMF8xIj4KICA8bWV0YWRhdGEgaWQ9IkNvcmVsQ29ycElEXzBDb3JlbC1MYXllciIvPgogIDxnIGlkPSJfMTU0Nzk5ODkyNzM5MiI+CiAgIDxwYXRoIGNsYXNzPSJmaWwwIiBkPSJNMTI5MzUuNTMgNzcxMS40NWM5OC4wMiwtMzEyLjcxIDQzMC45OCwtNTY2LjIyIDc0My43LC01NjYuMjIgMzEyLjcxLDAgNDg2Ljc2LDI1My41MSAzODguNzUsNTY2LjIyIC05OC4wMiwzMTIuNzEgLTQzMC45OCw1NjYuMjIgLTc0My43LDU2Ni4yMiAtMzEyLjcxLDAgLTQ4Ni43NiwtMjUzLjUxIC0zODguNzUsLTU2Ni4yMnptNjUxNi45NCAwYzk4LjAyLC0zMTIuNzEgNDMwLjk4LC01NjYuMjIgNzQzLjcsLTU2Ni4yMiAzMTIuNzEsMCA0ODYuNzYsMjUzLjUxIDM4OC43NSw1NjYuMjIgLTk4LjAyLDMxMi43MSAtNDMwLjk4LDU2Ni4yMiAtNzQzLjcsNTY2LjIyIC0zMTIuNzEsMCAtNDg2Ljc2LC0yNTMuNTEgLTM4OC43NSwtNTY2LjIyeiIvPgogICA8cG9seWdvbiBjbGFzcz0iZmlsMSIgc3R5bGU9Im1hc2s6dXJsKCNpZDApIiBwb2ludHM9Ijg4ODMuMTMsODU2OS45OSAzNzUzNS4zNiw4NTY5Ljk5IDM3NTM1LjM2LDk3MjAuODYgODg4My4xMyw5NzIwLjg2ICIvPgogICA8cmVjdCBjbGFzcz0iZmlsMiIgdHJhbnNmb3JtPSJtYXRyaXgoMi4xMTA5OSAtMCAxLjI5MDkgLTIuMTEwOTkgMC4wMDE4MTMxMyAzODc2LjE2KSIgd2lkdGg9IjE4NzguMjMiIGhlaWdodD0iMTgzNi4xOCIvPgogICA8cG9seWdvbiBjbGFzcz0iZmlsMyIgcG9pbnRzPSI0NjgzLjM1LDM4NzYuMTYgNDc1MS41LDM4NzYuMTYgNjcyOC4xNyw2NTguNDggNjMzNS4yNCwwIDIzNzAuMzIsMCAiLz4KICAgPHBvbHlnb24gY2xhc3M9ImZpbDQiIHBvaW50cz0iNzEzMi42OSwwIDExMDk3LjYxLDAgNjMzNS4yNCw3NzUyLjMxIDQzOTUuOTMsNDQ1NC45OCAiLz4KICAgPHBvbHlnb24gY2xhc3M9ImZpbDUiIHBvaW50cz0iNzEzMi42OSwwIDExMDk3LjYxLDAgMTMwOTcuMjgsMzE5Ni44MSA5MTMyLjM2LDMxOTYuODEgIi8+CiAgIDxwb2x5Z29uIGNsYXNzPSJmaWw2IiBwb2ludHM9IjkwLjU3LDM4NzYuMTYgNDA1NS40OSwzODc2LjE2IDYzMzUuMjUsNzc1Mi4zMSAyMzcwLjMyLDc3NTIuMzEgIi8+CiAgIDxwYXRoIGNsYXNzPSJmaWw3IiBkPSJNMjM4MzQuNDcgNjQxMmMtMTA1NC4zMiwwIC0xNTA4LjM1LC00NzguNTUgLTEzNjEuOTMsLTE0MzYuNzMgMTQzLjc4LC05NDAuODkgNzQyLjkyLC0xNDExLjg4IDE3OTcuMjQsLTE0MTEuODhsMjA1Ny44NyAwIC0xOTMuNDcgMTI2Ni4wNCAtMjA1Ny44NyAwYy0yMTAuNjUsMCAtMzIzLjk0LDQ4LjYxIC0zMzguNzksMTQ1LjgzIC0xNy41MSwxMTQuNTEgNzkuNzgsMTcwLjY4IDI5MC40MywxNzAuNjhsOTQ5LjUzIDBjMTA1NS40LDAgMTUxMC42LDQ3MC45OSAxMzY2LjgyLDE0MTEuODggLTE0Ni40Myw5NTguMTggLTc0Ni43MiwxNDM2LjczIC0xODAyLjEyLDE0MzYuNzNsLTIwNTYuNzggMCAxOTMuNDYgLTEyNjYuMDQgMjA1Ni43OCAwYzIxMS43MywwIDMyNS4yNiwtNTcuMjUgMzQyLjYsLTE3MC42OCAxNC44NSwtOTcuMjIgLTgyLjUsLTE0NS44MyAtMjk0LjIzLC0xNDUuODNsLTk0OS41MyAwem0tMTQ3OTIuNTMgMTU4Mi41Nmw2NzcuMTMgLTQ0MzEuMTcgMjIxNC41MSAwYzEyNjYuMDQsMCAxNzg2LjE3LDczOC44OSAxNTYwLjUxLDIyMTUuNTkgLTIyNS42NiwxNDc2LjY5IC05NzEuNiwyMjE1LjU4IC0yMjM3LjY0LDIyMTUuNThsLTIyMTQuNTEgMHptMTc0OC42NCAtMzE2NS4xMmwtMjkwLjIgMTg5OS4wOCA5NDkuNTMgMGM0MjIuMzgsMCA2ODEuNCwtMzE2LjUxIDc3OC4xMywtOTQ5LjU0IDk2LjczLC02MzMuMDMgLTY1LjU0LC05NDkuNTQgLTQ4Ny45MiwtOTQ5LjU0bC05NDkuNTQgMHptNTkzMC43IDBsLTk2LjczIDYzMy4wMiA5NDkuNTQgMGMyMTEuNzMsMCAzMzIuNTIsLTEwNC43OCAzNjQuODcsLTMxNi41MSAzMi4xOSwtMjEwLjY1IC01Ni40MSwtMzE2LjUxIC0yNjguMTQsLTMxNi41MWwtOTQ5LjU0IDB6bTIyNi4xNSAxODk5LjA4bC01MTYuMzYgMCAtMTkzLjQ2IDEyNjYuMDQgLTEyNjQuOTcgMCA2NzcuMTMgLTQ0MzEuMTcgMjIxNC41MSAwYzEwNTUuNCwwIDE1MDEuODUsNTI4LjI0IDEzNDAuNzMsMTU4Mi41NiAtMTA4LjQ2LDcwOS43MiAtNDE3LjkyLDExNzkuNjMgLTkyNy42NCwxNDExLjg4bDgwOC44NSAxNDM2LjczIC0xNDIzLjc2IDAgLTcxNS4wMyAtMTI2Ni4wNHptMTE0MzcgLTMxNjUuMTJsLTY3Ny4xNCA0NDMxLjE3IC0xMjY0Ljk3IDAgNjc3LjE0IC00NDMxLjE3IDEyNjQuOTcgMHptMTA5OC44OCAzMTY1LjEybDEyNjYuMDUgMCAtMTkzLjQ2IDEyNjYuMDQgLTI1MzEuMDIgMCA2NzcuMTQgLTQ0MzEuMTcgMTI2NC45NyAwIC00ODMuNjggMzE2NS4xMnptMTgzNS4yNCAxMjY2LjA0bC05MDQuMzQgLTQ0MzEuMTcgMTI2NC45NyAwIDU2Mi41OSAyNTMyLjEgMTMzNi40OCAtMjUzMi4xIDEyNjYuMDUgMCAtMjI1OS43IDQ0MzEuMTcgLTEyNjYuMDQgMHptMzA0Ni4wNCAtMzE2LjUxbC0xNTMuMTUgMzE2LjUxIC0xMjY0Ljk3IDAgMjI1OC42MiAtNDQzMS4xNyAxMjY2LjA0IDAgOTA1LjQzIDQ0MzEuMTcgLTEyNjYuMDUgMCAtNTYuNDIgLTMxNi41MSAtMTY4OS41MSAwem0xNDU5LjUyIC0xMjY2LjA0bC0yMjcuODMgLTEyNjYuMDUgLTYxMy42NyAxMjY2LjA1IDg0MS41IDB6Ii8+CiAgIDxnIHN0eWxlPSJjbGlwLXBhdGg6dXJsKCNpZDIpIj4KICAgIDxnPgogICAgIDxwYXRoIGlkPSJfMSIgY2xhc3M9ImZpbDgiIHN0eWxlPSJtYXNrOnVybCgjaWQzKSIgZD0iTTM4NDY5LjI1IDI3MDcuOTJsLTMwMjE5LjMyIDBjMCw5NzYuMDEgMCwxOTUyLjAxIDAsMjkyOC4wMiAxMDA3My4xMSwxNzY1LjQ3IDIwMjQxLjY0LC0xODYwLjkyIDMwMjE5LjMyLDBsMCAtMjkyOC4wMnoiLz4KICAgIDwvZz4KICAgPC9nPgogICA8cGF0aCBjbGFzcz0iZmlsOSIgZD0iTTIzODM0LjQ3IDY0MTJjLTEwNTQuMzIsMCAtMTUwOC4zNSwtNDc4LjU1IC0xMzYxLjkzLC0xNDM2LjczIDE0My43OCwtOTQwLjg5IDc0Mi45MiwtMTQxMS44OCAxNzk3LjI0LC0xNDExLjg4bDIwNTcuODcgMCAtMTkzLjQ3IDEyNjYuMDQgLTIwNTcuODcgMGMtMjEwLjY1LDAgLTMyMy45NCw0OC42MSAtMzM4Ljc5LDE0NS44MyAtMTcuNTEsMTE0LjUxIDc5Ljc4LDE3MC42OCAyOTAuNDMsMTcwLjY4bDk0OS41MyAwYzEwNTUuNCwwIDE1MTAuNiw0NzAuOTkgMTM2Ni44MiwxNDExLjg4IC0xNDYuNDMsOTU4LjE4IC03NDYuNzIsMTQzNi43MyAtMTgwMi4xMiwxNDM2LjczbC0yMDU2Ljc4IDAgMTkzLjQ2IC0xMjY2LjA0IDIwNTYuNzggMGMyMTEuNzMsMCAzMjUuMjYsLTU3LjI1IDM0Mi42LC0xNzAuNjggMTQuODUsLTk3LjIyIC04Mi41LC0xNDUuODMgLTI5NC4yMywtMTQ1LjgzbC05NDkuNTMgMHptLTE0NzkyLjUzIDE1ODIuNTZsNjc3LjEzIC00NDMxLjE3IDIyMTQuNTEgMGMxMjY2LjA0LDAgMTc4Ni4xNyw3MzguODkgMTU2MC41MSwyMjE1LjU5IC0yMjUuNjYsMTQ3Ni42OSAtOTcxLjYsMjIxNS41OCAtMjIzNy42NCwyMjE1LjU4bC0yMjE0LjUxIDB6bTE3NDguNjQgLTMxNjUuMTJsLTI5MC4yIDE4OTkuMDggOTQ5LjUzIDBjNDIyLjM4LDAgNjgxLjQsLTMxNi41MSA3NzguMTMsLTk0OS41NCA5Ni43MywtNjMzLjAzIC02NS41NCwtOTQ5LjU0IC00ODcuOTIsLTk0OS41NGwtOTQ5LjU0IDB6bTU5MzAuNyAwbC05Ni43MyA2MzMuMDIgOTQ5LjU0IDBjMjExLjczLDAgMzMyLjUyLC0xMDQuNzggMzY0Ljg3LC0zMTYuNTEgMzIuMTksLTIxMC42NSAtNTYuNDEsLTMxNi41MSAtMjY4LjE0LC0zMTYuNTFsLTk0OS41NCAwem0yMjYuMTUgMTg5OS4wOGwtNTE2LjM2IDAgLTE5My40NiAxMjY2LjA0IC0xMjY0Ljk3IDAgNjc3LjEzIC00NDMxLjE3IDIyMTQuNTEgMGMxMDU1LjQsMCAxNTAxLjg1LDUyOC4yNCAxMzQwLjczLDE1ODIuNTYgLTEwOC40Niw3MDkuNzIgLTQxNy45MiwxMTc5LjYzIC05MjcuNjQsMTQxMS44OGw4MDguODUgMTQzNi43MyAtMTQyMy43NiAwIC03MTUuMDMgLTEyNjYuMDR6bTExNDM3IC0zMTY1LjEybC02NzcuMTQgNDQzMS4xNyAtMTI2NC45NyAwIDY3Ny4xNCAtNDQzMS4xNyAxMjY0Ljk3IDB6bTEwOTguODggMzE2NS4xMmwxMjY2LjA1IDAgLTE5My40NiAxMjY2LjA0IC0yNTMxLjAyIDAgNjc3LjE0IC00NDMxLjE3IDEyNjQuOTcgMCAtNDgzLjY4IDMxNjUuMTJ6bTE4MzUuMjQgMTI2Ni4wNGwtOTA0LjM0IC00NDMxLjE3IDEyNjQuOTcgMCA1NjIuNTkgMjUzMi4xIDEzMzYuNDggLTI1MzIuMSAxMjY2LjA1IDAgLTIyNTkuNyA0NDMxLjE3IC0xMjY2LjA0IDB6bTMwNDYuMDQgLTMxNi41MWwtMTUzLjE1IDMxNi41MSAtMTI2NC45NyAwIDIyNTguNjIgLTQ0MzEuMTcgMTI2Ni4wNCAwIDkwNS40MyA0NDMxLjE3IC0xMjY2LjA1IDAgLTU2LjQyIC0zMTYuNTEgLTE2ODkuNTEgMHptMTQ1OS41MiAtMTI2Ni4wNGwtMjI3LjgzIC0xMjY2LjA1IC02MTMuNjcgMTI2Ni4wNSA4NDEuNSAweiIvPgogICA8cGF0aCBjbGFzcz0iZmlsNyIgZD0iTTE1MzQ0LjE5IDE1NzAuMjJsLTYwNS42NSAwIDAgMzU4LjAzIDIwNC4xMSAwIDAgNTQ1LjQxYy0xNi43Myw2LjY5IC00Ni44NCwxMC4wNCAtODcsMTAuMDQgLTIwNy40NiwwIC00MTguMjYsLTE5Ny40MyAtNDE4LjI2LC03MzkuNDkgMCwtNTg1LjU3IDIzNy41NywtNzg5LjY4IDUzOC43MiwtNzg5LjY4IDEwNy4wOCwwIDE5MC43MywxNi43MyAyNTcuNjUsNTAuMTlsNzMuNjIgLTM3OC4xMWMtNzAuMjcsLTMzLjQ3IC0xOTQuMDgsLTY2LjkzIC0zNjQuNzMsLTY2LjkzIC00ODUuMTgsMCAtOTUwLjMsMzQxLjMgLTk2MC4zMywxMTYxLjEgLTYuNjksMzg4LjE1IDk3LjA0LDcyMi43NiAyOTEuMTIsOTEwLjE1IDE0Ny4yMywxNTAuNTcgMzQ0LjY0LDIyNC4xOSA2MDUuNjQsMjI0LjE5IDE2My45NywwIDM2OC4wNywtNDAuMTYgNDY1LjExLC04MC4zMWwwIC0xMjA0LjZ6bTM5OC4yIDEyNjQuODNsNDM4LjM0IDAgMCAtODMzLjE4YzAsLTY2LjkzIDYuNjksLTEyNy4xNSAyMC4wOCwtMTYzLjk3IDQ2Ljg0LC0xNjcuMyAxNzAuNjUsLTIzMC44OCAyNjQuMzQsLTIzMC44OCAzNi44MSwwIDY2LjkzLDAgOTMuNjksMy4zNWwwIC00MzEuNjVjLTIzLjQyLC02LjY5IC00Ni44NSwtMTAuMDQgLTkzLjY5LC0xMC4wNCAtMTE3LjExLDAgLTI1MC45NSw5My43IC0zMjEuMjIsMjY3LjY5bC0xMy4zOSAwIC0yMy40MyAtMjM3LjU3IC0zNzguMTEgMGM2LjY5LDE1My45MiAxMy4zOCwzMzEuMjYgMTMuMzgsNDkxLjg4bDAgMTE0NC4zN3ptMjE5OC40MSAtOTgwLjQxYzAsLTMzNC42MSAtODAuMywtNjgyLjYxIC01NzguODgsLTY4Mi42MSAtMjMwLjg4LDAgLTQxOC4yNiw3My42MSAtNTExLjk1LDEyMy44MWw4MC4zIDI5Ny44YzEwMC4zOSwtNjAuMjMgMjA0LjEyLC05Ny4wNCAzMzQuNjEsLTk3LjA0IDE1Ny4yNywwIDIzMC44OCw5My43IDIzMC44OCwyMjQuMTlsMCAzNi44MWMtMzcxLjQyLDMuMzUgLTc0OS41MywxNzcuMzQgLTc0OS41Myw2MDguOTkgMCwyODcuNzYgMTg0LjA0LDQ5NS4yMiA0MzEuNjUsNDk1LjIyIDE0My44OCwwIDI3NC4zOCwtNjMuNTcgMzYxLjM4LC0xODcuMzhsMTAuMDQgMCAyMy40MiAxNjAuNjIgMzkxLjUgMGMtMTYuNzMsLTExMC40MiAtMjMuNDIsLTI0NC4yNyAtMjMuNDIsLTM3NC43N2wwIC02MDUuNjR6bS00MzEuNjUgNDY4LjQ1YzAsMzAuMTEgLTMuMzQsNTMuNTQgLTEwLjA0LDc2Ljk2IC0zMC4xMSw5Ny4wNCAtMTA3LjA3LDE0MC41NCAtMTgwLjY5LDE0MC41NCAtNjYuOTMsMCAtMTU3LjI3LC02MC4yMyAtMTU3LjI3LC0yMjAuODUgMCwtMjI3LjUzIDIwNC4xMiwtMjc3LjczIDM0OCwtMjgxLjA3bDAgMjg0LjQyem0tNTYuODggLTE3OTMuNTJsLTIzMC44OCA0NjguNDUgMjc0LjM4IDAgMzM3Ljk2IC00NjguNDUgLTM4MS40NiAwem0xNDIyLjEyIDIzMDUuNDdsMCAtMTMyNS4wNiAzNzQuNzYgMCAwIDEzMjUuMDYgNDM4LjM0IDAgMCAtMTYzNi4yNSAtODEzLjEgMCAwIC01Ni44OGMwLC0xNTMuOTIgNjYuOTIsLTI5MS4xMiAzMDQuNDksLTI5MS4xMiAxMzMuODUsMCAyMzAuODgsMjYuNzcgMzA3Ljg0LDUzLjU0bDYwLjIzIC0zNDQuNjZjLTg3LC00MC4xNSAtMjI3LjUzLC02Ni45MiAtMzg0LjgsLTY2LjkyIC01OTIuMjYsMCAtNzI2LjExLDQwOC4yMiAtNzI2LjExLDYxOS4wM2wwIDg3IC0yMjAuODUgMCAwIDMxMS4xOSAyMjAuODUgMCAwIDEzMjUuMDYgNDM4LjM0IDB6bTIxMDEuMzggLTM3MS40MmMtNDYuODUsMjMuNDIgLTEwMC4zOSwzMy40NyAtMTYzLjk3LDMzLjQ3IC0yMDQuMTEsMCAtMzI3LjkyLC0xODAuNjkgLTMyNy45MiwtNDc1LjE1IDAsLTI4NC40MiAxMjMuODEsLTQ4NS4xOSAzMzQuNjEsLTQ4NS4xOSA3My42MiwwIDEyNy4xNSwxNi43NCAxNjMuOTYsMzAuMTFsNTYuODggLTM0NC42NGMtNDMuNSwtMjAuMDggLTEzNy4xOSwtNDMuNSAtMjQwLjkyLC00My41IC00NTEuNzIsMCAtNzQ5LjUzLDM1MS4zNCAtNzQ5LjUzLDg1Ni42MSAwLDUzMi4wMyAyNzEuMDQsODE5LjggNjg1Ljk1LDgxOS44IDEyMy44MSwwIDIzNC4yMywtMjYuNzcgMjc3LjczLC00Ni44NWwtMzYuOCAtMzQ0LjY1em0xNDc1LjY1IC02MDguOTljMCwtMzM0LjYxIC04MC4zLC02ODIuNjEgLTU3OC44OCwtNjgyLjYxIC0yMzAuODgsMCAtNDE4LjI2LDczLjYxIC01MTEuOTUsMTIzLjgxbDgwLjMgMjk3LjhjMTAwLjM5LC02MC4yMyAyMDQuMTIsLTk3LjA0IDMzNC42MSwtOTcuMDQgMTU3LjI3LDAgMjMwLjg4LDkzLjcgMjMwLjg4LDIyNC4xOWwwIDM2LjgxYy0zNzEuNDIsMy4zNSAtNzQ5LjUzLDE3Ny4zNCAtNzQ5LjUzLDYwOC45OSAwLDI4Ny43NiAxODQuMDQsNDk1LjIyIDQzMS42NSw0OTUuMjIgMTQzLjg4LDAgMjc0LjM4LC02My41NyAzNjEuMzgsLTE4Ny4zOGwxMC4wNCAwIDIzLjQyIDE2MC42MiAzOTEuNDkgMGMtMTYuNzMsLTExMC40MiAtMjMuNDIsLTI0NC4yNyAtMjMuNDIsLTM3NC43N2wwIC02MDUuNjR6bS00MzEuNjUgNDY4LjQ1YzAsMzAuMTEgLTMuMzUsNTMuNTQgLTEwLjA0LDc2Ljk2IC0zMC4xMSw5Ny4wNCAtMTA3LjA3LDE0MC41NCAtMTgwLjY5LDE0MC41NCAtNjYuOTMsMCAtMTU3LjI3LC02MC4yMyAtMTU3LjI3LC0yMjAuODUgMCwtMjI3LjUzIDIwNC4xMiwtMjc3LjczIDM0OCwtMjgxLjA3bDAgMjg0LjQyem0yOTg4LjA5IDUxMS45NmMtMTMwLjUsLTE2My45NiAtMjQwLjkyLC0zMTEuMTkgLTMxNC41NCwtNDA0Ljg4IDE1MC41NywtMTgwLjY5IDI1NC4zLC00ODguNTMgMjgxLjA3LC03OTYuMzdsLTM3MS40MiAwYy02LjY5LDE3MC42NSAtMjMuNDIsMzgxLjQ2IC0xMDAuMzgsNTI4LjY5IC04NywtMTEwLjQyIC0yMzQuMjMsLTMzMS4yNyAtMzMxLjI3LC00NzguNWwwIC0xMy4zOGMzMjQuNTgsLTIyNC4xOSAzODguMTUsLTQwOC4yMiAzODguMTUsLTYxMi4zNCAwLC0zMDQuNSAtMjA3LjQ2LC01MDUuMjcgLTQ5NS4yMywtNTA1LjI3IC0zNTEuMzQsMCAtNTY1LjQ5LDI1NC4zMSAtNTY1LjQ5LDU2Mi4xNSAwLDE1Ny4yNiA0Ni44NSwzMjcuOTIgMTY3LjMsNDg4LjUzbDAgMTAuMDRjLTIyNC4xOSwxNDAuNTQgLTM1NC42OSwzNDQuNjYgLTM1NC42OSw2MTUuNjggMCwzNTEuMzUgMjMwLjg4LDYzMi40MiA2MjIuMzcsNjMyLjQyIDE5MC43MywwIDM2OC4wNywtNjYuOTIgNDg4LjUzLC0xNzQgNDMuNSw2My41NyA3My42MiwxMDAuMzggMTA3LjA3LDE0Ny4yM2w0NzguNSAwem0tOTkzLjc5IC0yOTcuODFjLTE4NC4wNCwwIC0zMDEuMTUsLTE2Ny4zMSAtMzAxLjE1LC0zNjEuMzggMCwtMTQwLjU0IDYzLjU3LC0yNDQuMjYgMTI3LjE1LC0zMTEuMTkgMTI3LjE1LDE4Ny4zOCAyOTEuMTEsNDE4LjI2IDQwOC4yMiw1NjUuNDkgLTU2Ljg4LDY2LjkzIC0xMzAuNDksMTA3LjA3IC0yMzQuMjMsMTA3LjA3em0zMC4xMSAtMTY5My4xM2MxMjAuNDYsMCAxNDcuMjMsMTMwLjUgMTQ3LjIzLDIzNC4yMyAwLDEzMC40OSAtNTMuNTQsMjQ0LjI2IC0xOTQuMDcsMzU0LjY4IC03Ni45NiwtMTEwLjQyIC0xMTAuNDMsLTIwNy40NSAtMTEwLjQzLC0zMzQuNjEgMCwtMTQwLjU0IDU2Ljg5LC0yNTQuMyAxNTcuMjcsLTI1NC4zem0zMjMyLjM2IDE5OTAuOTRsMzkxLjQ5IDAgLTEzNy4xOSAtMjI1NS4yOCAtNDYxLjc2IDAgLTE4MC42OSA4MTYuNDVjLTU2Ljg4LDI4NC40MiAtMTA3LjA3LDUzOC43MiAtMTQwLjU0LDc4OS42OGwtMTAuMDQgMGMtNDAuMTYsLTI1NC4zIC05Ny4wNCwtNTA1LjI2IC0xNTcuMjcsLTc4OS42OGwtMTgwLjY5IC04MTYuNDUgLTQ2NS4xMSAwIC0xNjAuNjEgMjI1NS4yOCAzNzQuNzYgMCA0MC4xNiAtNzgyLjk5YzEwLjA0LC0yMjQuMTkgMjYuNzcsLTUwOC42MSAzMy40NiwtNzUyLjg4bDYuNjkgMGMzNi44MSwyNDQuMjcgOTcuMDQsNTI1LjM0IDE0MC41NCw3MDYuMDNsMTg3LjM4IDc5My4wMyAzMDcuODQgMCAxOTcuNDIgLTgwNi40MmM0My41LC0xNzQgMTAzLjczLC00NTEuNzIgMTQzLjg4LC02OTIuNjVsNi42OSAwYy0zLjM1LDI0MC45MyAxMC4wNCw1MzIuMDMgMjMuNDIsNzQ2LjE4bDQwLjE2IDc4OS42OHptMTkwMC42MSAtOTgwLjQxYzAsLTMzNC42MSAtODAuMywtNjgyLjYxIC01NzguODgsLTY4Mi42MSAtMjMwLjg4LDAgLTQxOC4yNiw3My42MSAtNTExLjk1LDEyMy44MWw4MC4zIDI5Ny44YzEwMC4zOSwtNjAuMjMgMjA0LjEyLC05Ny4wNCAzMzQuNjEsLTk3LjA0IDE1Ny4yNywwIDIzMC44OCw5My43IDIzMC44OCwyMjQuMTlsMCAzNi44MWMtMzcxLjQyLDMuMzUgLTc0OS41MywxNzcuMzQgLTc0OS41Myw2MDguOTkgMCwyODcuNzYgMTg0LjA0LDQ5NS4yMiA0MzEuNjUsNDk1LjIyIDE0My44OCwwIDI3NC4zOCwtNjMuNTcgMzYxLjM4LC0xODcuMzhsMTAuMDQgMCAyMy40MiAxNjAuNjIgMzkxLjUgMGMtMTYuNzMsLTExMC40MiAtMjMuNDIsLTI0NC4yNyAtMjMuNDIsLTM3NC43N2wwIC02MDUuNjR6bS00MzEuNjUgNDY4LjQ1YzAsMzAuMTEgLTMuMzQsNTMuNTQgLTEwLjA0LDc2Ljk2IC0zMC4xMSw5Ny4wNCAtMTA3LjA3LDE0MC41NCAtMTgwLjY5LDE0MC41NCAtNjYuOTMsMCAtMTU3LjI3LC02MC4yMyAtMTU3LjI3LC0yMjAuODUgMCwtMjI3LjUzIDIwNC4xMiwtMjc3LjczIDM0OCwtMjgxLjA3bDAgMjg0LjQyem04NDkuOTMgNTExLjk2bDQzOC4zNCAwIDAgLTIzMTUuNTEgLTQzOC4zNCAwIDAgMjMxNS41MXptODYzLjMyIDBsNDM4LjM0IDAgMCAtMTAxNy4yMmMwLC0zNi44IDEwLjA0LC05Ny4wNCAxNi43MywtMTIzLjggMzMuNDYsLTExMC40MiA5Ny4wNCwtMTUzLjkyIDE3MC42NiwtMTUzLjkyIDEzMC40OSwwIDE2MC42MSwxNDAuNTQgMTYwLjYxLDMwMS4xNWwwIDk5My43OSA0MzguMzMgMCAwIC05OTMuNzljMCwtNDE0LjkyIC0xMTcuMTEsLTY2OS4yMiAtNDE4LjI2LC02NjkuMjIgLTgwLjMsMCAtMTU3LjI2LDIzLjQyIC0yMjAuODQsNjAuMjMgLTUzLjU0LDM2LjggLTEwMC4zOSw4MC4zIC0xNDAuNTQsMTM3LjE4bC02LjY5IDAgMCAtODQ5LjkxIC00MzguMzQgMCAwIDIzMTUuNTF6bTI3NDcuMTcgLTk4MC40MWMwLC0zMzQuNjEgLTgwLjMsLTY4Mi42MSAtNTc4Ljg4LC02ODIuNjEgLTIzMC44OCwwIC00MTguMjYsNzMuNjEgLTUxMS45NSwxMjMuODFsODAuMyAyOTcuOGMxMDAuMzksLTYwLjIzIDIwNC4xMiwtOTcuMDQgMzM0LjYxLC05Ny4wNCAxNTcuMjcsMCAyMzAuODgsOTMuNyAyMzAuODgsMjI0LjE5bDAgMzYuODFjLTM3MS40MiwzLjM1IC03NDkuNTMsMTc3LjM0IC03NDkuNTMsNjA4Ljk5IDAsMjg3Ljc2IDE4NC4wMyw0OTUuMjIgNDMxLjY1LDQ5NS4yMiAxNDMuODgsMCAyNzQuMzgsLTYzLjU3IDM2MS4zOCwtMTg3LjM4bDEwLjA0IDAgMjMuNDIgMTYwLjYyIDM5MS41IDBjLTE2LjczLC0xMTAuNDIgLTIzLjQyLC0yNDQuMjcgLTIzLjQyLC0zNzQuNzdsMCAtNjA1LjY0em0tNDMxLjY1IDQ2OC40NWMwLDMwLjExIC0zLjM0LDUzLjU0IC0xMC4wNCw3Ni45NiAtMzAuMTEsOTcuMDQgLTEwNy4wNywxNDAuNTQgLTE4MC42OSwxNDAuNTQgLTY2LjkzLDAgLTE1Ny4yNywtNjAuMjMgLTE1Ny4yNywtMjIwLjg1IDAsLTIyNy41MyAyMDQuMTIsLTI3Ny43MyAzNDgsLTI4MS4wN2wwIDI4NC40MnptODQ5LjkzIDUxMS45Nmw0MzguMzQgMCAwIC04MzMuMThjMCwtNjYuOTMgNi42OSwtMTI3LjE1IDIwLjA4LC0xNjMuOTcgNDYuODQsLTE2Ny4zIDE3MC42NSwtMjMwLjg4IDI2NC4zMywtMjMwLjg4IDM2LjgxLDAgNjYuOTMsMCA5My43LDMuMzVsMCAtNDMxLjY1Yy0yMy40MiwtNi42OSAtNDYuODUsLTEwLjA0IC05My43LC0xMC4wNCAtMTE3LjExLDAgLTI1MC45NSw5My43IC0zMjEuMjIsMjY3LjY5bC0xMy4zOCAwIC0yMy40MyAtMjM3LjU3IC0zNzguMTEgMGM2LjY5LDE1My45MiAxMy4zOSwzMzEuMjYgMTMuMzksNDkxLjg4bDAgMTE0NC4zN3ptMTUzMi41NCAwbDAgLTE2MzYuMjUgLTQzOC4zNCAwIDAgMTYzNi4yNSA0MzguMzQgMHptLTIyNC4xOSAtMjMwOC44MmMtMTIwLjQ3LDAgLTIyNy41NCw5My42OSAtMjI0LjE5LDI0MC45MiAtMy4zNSwxNDAuNTQgOTcuMDMsMjM3LjU3IDIxNy41LDIzNy41NyAxMzMuODQsMCAyMzQuMjIsLTk3LjA0IDIzMC44OCwtMjM3LjU3IDAsLTE0Ny4yMyAtOTcuMDQsLTI0MC45MiAtMjI0LjE5LC0yNDAuOTJ6bTE3NDYuNjkgMTMyOC40MWMwLC0zMzQuNjEgLTgwLjMsLTY4Mi42MSAtNTc4Ljg4LC02ODIuNjEgLTIzMC44OCwwIC00MTguMjYsNzMuNjEgLTUxMS45NiwxMjMuODFsODAuMyAyOTcuOGMxMDAuMzksLTYwLjIzIDIwNC4xMiwtOTcuMDQgMzM0LjYxLC05Ny4wNCAxNTcuMjcsMCAyMzAuODgsOTMuNyAyMzAuODgsMjI0LjE5bDAgMzYuODFjLTM3MS40MiwzLjM1IC03NDkuNTMsMTc3LjM0IC03NDkuNTMsNjA4Ljk5IDAsMjg3Ljc2IDE4NC4wMyw0OTUuMjIgNDMxLjY1LDQ5NS4yMiAxNDMuODgsMCAyNzQuMzgsLTYzLjU3IDM2MS4zOCwtMTg3LjM4bDEwLjA0IDAgMjMuNDIgMTYwLjYyIDM5MS40OSAwYy0xNi43MywtMTEwLjQyIC0yMy40MiwtMjQ0LjI3IC0yMy40MiwtMzc0Ljc3bDAgLTYwNS42NHptLTQzMS42NSA0NjguNDVjMCwzMC4xMSAtMy4zNSw1My41NCAtMTAuMDQsNzYuOTYgLTMwLjExLDk3LjA0IC0xMDcuMDcsMTQwLjU0IC0xODAuNjksMTQwLjU0IC02Ni45MywwIC0xNTcuMjcsLTYwLjIzIC0xNTcuMjcsLTIyMC44NSAwLC0yMjcuNTMgMjA0LjEyLC0yNzcuNzMgMzQ4LC0yODEuMDdsMCAyODQuNDJ6Ii8+CiAgPC9nPgogPC9nPgo8L3N2Zz4K';
+    const logoPng=()=>{const c=document.createElement('canvas');c.width=1200;c.height=311;c.getContext('2d').drawImage(logoImg,0,0,1200,311);return c.toDataURL('image/png');};
+    let msg='', numero='', itensPdf=[], totalPdf=0, vistaPdf='';
+    // [formato, preto e branco, colorido]; null = só colorido
+    const IMP=[['A4',1,2],['A3',4,14],['A2',null,15],['A1',null,19],['A0',null,20]];
+    const BANNERS={'40x60':22,'50x70':32,'60x80':44,'70x90':57,'80x100':72,'90x110':90,'90x120':97,'90x130':106,'90x140':114,'90x150':122,'90x160':130};
+    const TABELAS={Banners:BANNERS, Quadros:{'40x60':50,'50x70':80,'60x80':110.5,'70x90':126,'80x100':160,'90x110':198,'90x120':216}};
+    const tamanhos=()=>`<label class="t-box">Tamanho<select class="t"></select></label>`;
+    const WIND=[['Completo',290],['Básico (só o tecido em plástico)',180]];
+    const faixas=()=>`<div class="tier"><label>Tecido / modelo<select class="tt"></select></label><div class="tz"><label class="ts-box">Tamanho<select class="ts"><option value="0">Padrão</option><option value="1">GG em diante</option></select></label><label>Quantidade<input class="tq" type="number" inputmode="numeric" min="1" step="1" value="4"></label></div><p class="th"></p></div>`;
+    const modelo=()=>`<div class="md"><label>Modelo<select class="mo"></select></label><p class="mn"></p><label><span class="ml">Quantidade</span><input class="mq" type="number" inputmode="numeric" min="1" step="1" value="1"></label></div>`;
+    const MODELOS={"Carimbos": [["4910, 2,4x0,9 cm", 52.5], ["4911, 3,7x1,3 cm", 66.5], ["4912, 4,5x1,7 cm", 78.5], ["4913, 5,6x2,2 cm", 87.5], ["4915, 7x2,2 cm", 126], ["3911, 3,7x1,3 cm", 45], ["4810, datador automático", 73], ["9515 (bolso), 3,7x1,3 cm", 70.5], ["3927, 6x4 cm", 100], ["4923, 3x3 cm", 120], ["4927, 6x4 cm", 130], ["4750, datador automático", 150], ["4724, datador automático", 160], ["Manual, datador", 35]], "Cavaletes": [["40x60 cm, 2 estruturas", 151], ["50x70 cm, 2 estruturas", 202], ["60x80 cm, 2 estruturas", 259], ["70x90 cm, 2 estruturas", 324], ["80x100 cm, 2 estruturas", 396], ["90x110 cm, 2 estruturas", 475]], "Canecas": [["Simples", 35], ["Colorida", 40], ["Alça coração", 45], ["Espelhada", 40], ["Glitter", 40], ["Mágica", 55], ["Com colher", 48]], "Crachás": [["Completo Simples", 26, "só frente, capa transparente, fio sem personalização"], ["Completo Personalizado", 34, "só frente, capa transparente, fio personalizado, mínimo de 5", 5], ["Completo Simples F/V", 31, "frente e verso, capa transparente, fio sem personalização"], ["Completo Personalizado F/V", 38, "frente e verso, capa transparente, fio personalizado, mínimo de 5", 5], ["Porta-crachá + Crachá", 25, "só frente, com porta-crachá"], ["Crachá e fio", 22, "só frente, fio sem personalização"]], "Blocos": [["F32 10x15 cm, 05 un. (sem numeração)", 120], ["F32 10x15 cm, 10 un. (sem numeração)", 200], ["F32 10x15 cm, 20 un. (sem numeração)", 320], ["F32 10x15 cm, 30 un. (sem numeração)", 420], ["F32 10x15 cm, 50 un. (sem numeração)", 550], ["F32 10x15 cm, 100 un. (sem numeração)", 800], ["F16 15x21 cm, 05 un. (sem numeração)", 140], ["F16 15x21 cm, 10 un. (sem numeração)", 220], ["F16 15x21 cm, 20 un. (sem numeração)", 340], ["F16 15x21 cm, 30 un. (sem numeração)", 450], ["F16 15x21 cm, 50 un. (sem numeração)", 600], ["F16 15x21 cm, 100 un. (sem numeração)", 900], ["F08 29x21 cm, 05 un. (sem numeração)", 220], ["F08 29x21 cm, 10 un. (sem numeração)", 360], ["F08 29x21 cm, 20 un. (sem numeração)", 620], ["F08 29x21 cm, 30 un. (sem numeração)", 780], ["F08 29x21 cm, 50 un. (sem numeração)", 1100]]};
+    MODELOS['Wind banner']=WIND;
+    MODELOS['Cartões de visita']=[["Simples, 100 un., frente e verso", 50], ["Simples, 100 un., só frente", 40], ["Envernizado, 1.000 un., frente e verso", 225], ["Envernizado, 1.000 un., só frente", 205], ["Verniz localizado, 1.000 un., frente e verso", 250], ["Verniz localizado, 1.000 un., só frente", 215], ["Verniz localizado, 2 cantos arredondados, 1.000 un., frente e verso", 290], ["Verniz localizado, 2 cantos arredondados, 1.000 un., só frente", 220], ["Verniz localizado, 4 cantos arredondados, 1.000 un., frente e verso", 295], ["Verniz localizado, 4 cantos arredondados, 1.000 un., só frente", 275]];
+    const TIERS={"Uniformes esportivos": [["Helanquinha", [77], [68]], ["Micro Dry", [84], [73]], ["Manchester", [85], [75]], ["Dry Fit", [83], [73]], ["Max 3D", [88], [77]]], "Camisas — Estampa total": [["Tecido PV", [33, 39], [31, 36]], ["PP c/ Elastano", [43, 46], [39, 44]], ["Helanquinha", [40, 42], [38, 40]], ["Micro Dry", [47, 51], [45, 49]], ["Suplex", [62, 67], [58, 61]], ["Manchester", [47, 51], [45, 49]], ["Dry Tec", [47, 51], [45, 49]]], "Camisas — Estampa total gola polo": [["Tecido PV", [39, 44], [37, 41]], ["PP c/ Elastano", [50, 57], [48, 55]], ["Lacoste", [64, 69], [62, 67]]], "Camisas sociais": [["Gola polo, 1 bordado no peito: Tecido PV", [47, 50], [45, 48]], ["Gola polo, 1 bordado no peito: Lacoste", [68, 75], [63, 74]], ["Camisa social, manga curta", [100], [100], 1], ["Camisa social, manga longa", [130], [130], 1]]};
+    const tabela=()=>`<table class="imp"><tr><th>Formato</th><th>Cor e valor unitário</th><th>Quantidade</th></tr>${IMP.map(([f,pb,cor])=>`<tr><td>${f}</td><td>${pb===null?'Colorido: '+brl(cor):`<label><input class="cor" type="checkbox"> Colorido</label><small>P&amp;B ${brl(pb)} | Cor ${brl(cor)}</small>`}</td><td><input class="n" type="number" inputmode="numeric" min="0" step="1" value="0" aria-label="Quantidade ${f}"></td></tr>`).join('')}</table>`;
+    const campo=(c,t,s,v)=>`<label>${t}<input class="${c}" type="number" inputmode="decimal" min="1" step="${s}" value="${v}"></label>`;
+    function addItem(produto,fixo){
+        const el=document.createElement('div');
+        el.className='c-item';
+        const escolha=fixo?`<span>${produto}</span>`
+            :`<select class="p" aria-label="Produto">${Object.keys(PRECOS).map(n=>`<option${n===produto?' selected':''}>${n}</option>`).join('')}</select><button type="button" class="c-del">Remover</button>`;
+        el.dataset.produto=produto;
+        el.innerHTML=`<div class="c-head">${escolha}</div>
+            <div class="m2"><label class="pl-box">Tipo de serviço<select class="pl"><option value="completa">Placa completa</option><option value="lona">Lona colocada</option><option value="somente">Somente a lona</option></select></label>${tamanhos()}<div class="c-grid">${campo('w','Largura (cm)','0.1',100)}${campo('h','Altura (cm)','0.1',100)}${campo('q','Quantidade','1',1)}</div>
+            <label class="i-box"><input class="i" type="checkbox"> Ilhós (+ R$ 15,00 por unidade)</label>
+            <label class="v-box"><input class="v" type="checkbox"> Verniz</label>
+            <label class="p-box"><input class="pf" type="checkbox"> Perfurado</label></div>
+            ${tabela()}${modelo()}${faixas()}
+            <span class="c-sub"></span>`;
+        list.append(el);
+        return el;
+    }
+    function calc(){
+        let total=0, valido=true, pendente=false, desconto=0;
+        const linhas=[...list.children].map((el,n)=>{
+            const q$=c=>el.querySelector('.'+c);
+            const p=q$('p')?q$('p').value:el.dataset.produto;
+            const imp=p==='Impressões';
+            const lm=MODELOS[p];
+            q$('m2').hidden=imp||!!lm||!!TIERS[p];
+            const tr=TIERS[p];
+            q$('tier').hidden=!tr;
+            q$('md').hidden=!lm;
+            q$('imp').toggleAttribute('hidden',!imp);
+            if(imp){
+                let soma=0, ok=true;
+                const itens=[];
+                el.querySelectorAll('.imp tr').forEach((tr,i)=>{
+                    if(!i)return;
+                    const [fmt,pb,cor]=IMP[i-1], q=+tr.querySelector('.n').value;
+                    if(!(q>=0&&Number.isInteger(q)))ok=false;
+                    if(!(q>0))return;
+                    const colorido=pb===null||tr.querySelector('.cor').checked, v=q*(colorido?cor:pb);
+                    soma+=v;
+                    itens.push(`${fmt} ${colorido?'colorido':'preto e branco'}, quantidade ${q} = ${brl(v)}`);
+                });
+                if(!ok||!itens.length){valido=false;q$('c-sub').textContent='Informe a quantidade';return '';}
+                total+=soma;
+                q$('c-sub').textContent='Subtotal: '+brl(soma);
+                return `${n+1}. *Impressões*: ${itens.join('; ')}`;
+            }
+            if(tr){
+                const tt=q$('tt');
+                if(tt.dataset.p!==p){
+                    tt.dataset.p=p;
+                    tt.innerHTML=tr.map((x,i)=>`<option value="${i}">${x[0]}</option>`).join('');
+                    q$('tq').value=4;
+                }
+                const [nome,a,b,min=4]=tr[tt.value];
+                const duplo=a.length>1;
+                q$('ts-box').hidden=!duplo;
+                const si=duplo?+q$('ts').value:0, q=+q$('tq').value;
+                if(!(q>=min&&Number.isInteger(q))){valido=false;q$('th').textContent='';q$('c-sub').textContent=`Pedido mínimo: ${min} unidades`;return '';}
+                const un=q>=10?b[si]:a[si];
+                q$('th').textContent=min>1?`Valor por unidade: ${brl(un)} (${q>=10?'a partir de 10':'de 4 a 9'} unidades)`:'';
+                total+=un*q;
+                q$('c-sub').textContent='Subtotal: '+brl(un*q);
+                return `${n+1}. *${p}*: ${nome}${duplo?', '+q$('ts').selectedOptions[0].text.toLowerCase():''}, quantidade ${q} (${brl(un)} cada) = ${brl(un*q)}`;
+            }
+            if(lm){
+                const mo=q$('mo');
+                if(mo.dataset.p!==p){
+                    mo.dataset.p=p;
+                    mo.innerHTML=lm.map(([t,v],i)=>`<option value="${i}">${t}: ${brl(v)}</option>`).join('');
+                    q$('mq').value=1;
+                }
+                const [nome,v,nota,min=1]=lm[mo.value];
+                q$('mn').textContent=nota||'';
+                q$('ml').textContent=['Blocos','Cartões de visita'].includes(p)?'Quantidade de pacotes':'Quantidade';
+                const q=+q$('mq').value;
+                if(!(q>=min&&Number.isInteger(q))){valido=false;q$('c-sub').textContent=min>1?`Pedido mínimo: ${min} unidades`:'Informe a quantidade';return '';}
+                total+=v*q;
+                q$('c-sub').textContent='Subtotal: '+brl(v*q);
+                return `${n+1}. *${p}*: ${nome}${nota?' ('+nota+')':''}, quantidade ${q} = ${brl(v*q)}`;
+            }
+            const tem=COM_ILHOS.includes(p);
+            q$('i-box').hidden=!tem;
+            if(!tem)q$('i').checked=false;
+            const ades=p==='Adesivos';
+            q$('p-box').hidden=!ades;
+            if(!ades)q$('pf').checked=false;
+            const placa=p==='Placas em lonas', comVerniz=placa||p==='Lonas';
+            q$('pl-box').hidden=!placa;
+            q$('v-box').hidden=!comVerniz;
+            if(!comVerniz)q$('v').checked=false;
+            const lista=TABELAS[p], sel=q$('t');
+            if(lista&&sel.dataset.p!==p){
+                sel.dataset.p=p;
+                sel.innerHTML=Object.entries(lista).map(([t,v])=>`<option value="${t}">${t} cm: ${brl(v)}</option>`).join('')+'<option value="">Tamanho personalizado</option>';
+            }
+            const tam=lista?sel.value:'';
+            q$('t-box').hidden=!lista;
+            if(tam){const [l,a]=tam.split('x');q$('w').value=l;q$('h').value=a;}
+            q$('w').readOnly=q$('h').readOnly=!!tam;
+            const w=+q$('w').value, h=+q$('h').value, q=+q$('q').value;
+            if(!(w>0&&h>0&&q>0&&Number.isInteger(q))){valido=false;q$('c-sub').textContent='Preencha os campos';return '';}
+            const ilhos=q$('i').checked, perf=q$('pf').checked, fixo=lista&&lista[w+'x'+h], consultar=p==='Quadros'&&!fixo, sub=consultar?0:((fixo||w*h/10000*(perf?95:PRECOS[p]))+(ilhos?15:0))*q;
+            // lona e placa: faixas de preço pela área total do item
+            const area=w*h*q/10000, verniz=q$('v').checked;
+            const tipo=placa?q$('pl').value:'';
+            const [m2,vista]=tipo==='lona'?[95,90]:tipo==='completa'?[area>=5?155:170]:(tipo==='somente'||p==='Lonas')?[70]:[0];
+            const final=m2?area*m2+(verniz?area*(area>=5?30:35):0)+(ilhos?15*q:0):sub;
+            const abate=vista?area*(m2-vista):0;
+            desconto+=abate;
+            total+=final;
+            if(consultar)pendente=true;
+            q$('c-sub').textContent=consultar?'Valor a consultar':'Subtotal: '+brl(final)+(abate?' (à vista '+brl(final-abate)+')':'');
+            return `${n+1}. *${p}*: ${w} x ${h} cm, quantidade ${q}${tem?', ilhós: '+(ilhos?'sim':'não'):''}${ades?', perfurado: '+(perf?'sim':'não'):''}${placa?', '+q$('pl').selectedOptions[0].text.toLowerCase():''}${comVerniz?', verniz: '+(verniz?'sim':'não'):''}${abate?' (à vista '+brl(final-abate)+')':''} = ${consultar?'a consultar':brl(final)}`;
+        });
+        $('send').disabled=$('pdf').disabled=!valido;
+        const totalTxt=!pendente?brl(total):total>0?brl(total)+' + a consultar':'A consultar';
+        itensPdf=linhas; totalPdf=totalTxt;
+        vistaPdf=desconto?'Total à vista: '+brl(total-desconto)+(pendente?' + a consultar':''):'';
+        $('total').textContent=valido?totalTxt:'—';
+        $('vista').textContent=valido?vistaPdf:'';
+        msg=`Olá! Quero o orçamento nº ${numero}:\n${linhas.join('\n')}\n*Total estimado:* ${totalTxt}${vistaPdf?'\n*'+vistaPdf+'*':''}`;
+    }
+    const gerar=()=>String(Math.floor(100000+Math.random()*900000));
+    const abrir=n=>{numero=gerar();list.innerHTML='';addItem(n,true);calc();box.showModal();};
+    // catálogo com fotos: Carimbos, Canecas e Cartões de visita
+    const TPL=document.getElementById('k-imgs');
+    const imgTag=(p,k)=>{const el=TPL.content.querySelector(`img[data-p="${p}"][data-i="${k}"]`);return el?el.outerHTML:'';};
+    const kbox=document.getElementById('cat'), kgrid=document.getElementById('k-grid');
+    let kp='', kcart=new Map();
+    const itensCat=p=>{
+        const lm=MODELOS[p];
+        if(p==='Cartões de visita')return Array.from({length:lm.length/2},(_,g)=>({titulo:'Cartão de visita: '+lm[2*g][0].replace(', frente e verso',''),sub:'',opts:[[2*g,'Frente e verso'],[2*g+1,'Só frente']],img:g}));
+        return lm.map(([t],i)=>{
+            if(p==='Carimbos'){const [m,...r]=t.split(', ');return {titulo:'Carimbo '+m,sub:r.join(', '),opts:[[i,'']],img:i};}
+            return {titulo:'Caneca '+t[0].toLowerCase()+t.slice(1),sub:'',opts:[[i,'']],img:i};
+        });
+    };
+    const atualizaCat=()=>{
+        let n=0;kcart.forEach(q=>n+=q);
+        document.getElementById('k-n').textContent=n?`${n} ${n>1?'itens':'item'} no pedido`:'Nenhum item no pedido';
+        document.getElementById('k-fin').disabled=!n;
+        kgrid.querySelectorAll('.cc').forEach(c=>{
+            let q=0;c.dataset.idx.split(',').forEach(i=>q+=kcart.get(+i)||0);
+            c.querySelector('.cq').textContent=q?`${q} no pedido`:'';
+        });
+    };
+    const abrirCat=p=>{
+        kp=p;kcart=new Map();
+        document.getElementById('k-name').textContent=p==='Cartões de visita'?'Cartões de visita':p;
+        kgrid.innerHTML=itensCat(p).map(it=>{
+            const lm=MODELOS[p],preco=brl(lm[it.opts[0][0]][1]);
+            const sel=it.opts.length>1?`<select class="ko" aria-label="Opção">${it.opts.map(([i,t])=>`<option value="${i}">${t}: ${brl(lm[i][1])}</option>`).join('')}</select>`:`<p class="kp">${preco}</p>`;
+            return `<article class="cc" data-idx="${it.opts.map(o=>o[0]).join(',')}"><h4>${it.titulo}</h4><small>${it.sub}</small><div class="cimg">${imgTag(p,it.img)}</div>${sel}<button type="button" class="ka">Adicionar</button><span class="cq"></span></article>`;
+        }).join('');
+        atualizaCat();kbox.showModal();
+    };
+    kgrid.addEventListener('click',e=>{
+        const b=e.target.closest('.ka');if(!b)return;
+        const c=b.closest('.cc'),s=c.querySelector('.ko'),i=s?+s.value:+c.dataset.idx;
+        kcart.set(i,(kcart.get(i)||0)+1);atualizaCat();
+    });
+    document.getElementById('k-fin').onclick=()=>{
+        const ents=[...kcart];if(!ents.length)return;
+        kbox.close();numero=gerar();list.innerHTML='';
+        ents.forEach((_,i)=>addItem(kp,i===0));
+        calc();
+        [...list.children].forEach((el,i)=>{el.querySelector('.mo').value=ents[i][0];el.querySelector('.mq').value=ents[i][1];});
+        calc();box.showModal();
+    };
+    window.openCalc=n=>['Carimbos','Canecas','Cartões de visita'].includes(n)?abrirCat(n):abrir(n);
+    $('pdf').onclick=()=>{
+        if(!window.jspdf){alert('Não foi possível gerar o PDF. Verifique a internet e recarregue a página.');return;}
+        const doc=new window.jspdf.jsPDF();
+        const navy=[16,24,72], cinza=[75,85,99];
+        const texto=(t,x,y,tam,neg,cor=navy,align='left')=>{
+            doc.setFont('helvetica',neg?'bold':'normal').setFontSize(tam).setTextColor(...cor);
+            doc.text(t,x,y,{align});
+        };
+        const linha=y=>{doc.setDrawColor(200,204,212).setLineWidth(0.4);doc.line(22,y,188,y);};
+        let y;
+        const caber=alt=>{if(y+alt>268){doc.addPage();y=22;}};
+        doc.addImage(logoPng(),'PNG',42.7,21.8,125,125*311/1200);
+        texto('WhatsApp: (91) 99155-9855 | Instagram: @graficadrsilva',105,60.5,10,false,cinza,'center');
+        texto('Orçamento nº '+numero,105,75.5,24,true,navy,'center');
+        texto('Data: '+new Date().toLocaleDateString('pt-BR'),105,87,12,false,cinza,'center');
+        linha(95); y=104;
+        itensPdf.forEach(item=>{
+            const [,n,nome,resto]=item.match(/^(\d+\. )\*(.+?)\*: (.*)$/);
+            const titulo=n+nome+':';
+            if(nome==='Impressões'){
+                caber(16);
+                texto(titulo,22,y,11,true); y+=8;
+                resto.split('; ').forEach(r=>{
+                    caber(8);
+                    const [desc,valor]=r.split(' = ');
+                    texto(desc,22,y,11); texto(valor,188,y,11,false,navy,'right'); y+=7.7;
+                });
+                y-=5;
+            }else{
+                caber(14);
+                const [desc,valor]=resto.split(' = ');
+                texto(titulo,22,y,11,true);
+                const x=22+doc.getTextWidth(titulo+' ');
+                doc.setFont('helvetica','normal');
+                const partes=doc.splitTextToSize(desc,160-x);
+                texto(partes,x,y,11); texto(valor,188,y,11,false,navy,'right');
+                y+=(partes.length-1)*5;
+            }
+            linha(y+5); y+=15;
+        });
+        caber(30);
+        doc.setFillColor(221,228,242).roundedRect(22,y,166,15.5,1,1,'F');
+        texto('Total estimado: '+totalPdf,105,y+10,16,true,navy,'center');
+        if(vistaPdf)texto(vistaPdf,105,y+22,12,true,navy,'center');
+        texto('Valor estimado. Confirme material, acabamento e prazo com a gráfica.',105,y+(vistaPdf?29:23),9,false,cinza,'center');
+        const paginas=doc.getNumberOfPages();
+        for(let p=1;p<=paginas;p++){
+            doc.setPage(p);
+            texto('D.R. Silva Gráfica & Malharia',22,280.5,8,false,[100,116,139]);
+            texto(`Página ${p} de ${paginas}`,188,280.5,8,false,[100,116,139],'right');
+        }
+        doc.save(`Gráfica DR Silva ${numero} - Orçamento.pdf`);
+    };
+    $('add').onclick=()=>{const el=addItem(list.firstElementChild.dataset.produto,false);calc();el.scrollIntoView({block:'nearest'});};
+    list.addEventListener('click',e=>{if(e.target.classList.contains('c-del')){e.target.closest('.c-item').remove();calc();}});
+    box.addEventListener('input',calc);
+    box.addEventListener('change',calc);
+    $('send').onclick=()=>window.open('https://wa.me/'+WHATSAPP_NUMBER+'?text='+encodeURIComponent(msg),'_blank');
+})();
+</script>
+</body>
+</html>
