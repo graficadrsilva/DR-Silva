@@ -1,0 +1,5 @@
+VÍDEOS DO BANNER
+Para trocar: apague o vídeo e coloque o novo com o MESMO nome (01.mp4, 02.mp4).
+Para adicionar: use o próximo número (03.mp4, 04.mp4...), sem pular. Vai até 20.
+Formato: MP4 (H.264), 1440 x 480 (proporção 3:1). Prefira arquivos de até 3 MB.
+Depois de trocar, atualize a página com Ctrl+F5.

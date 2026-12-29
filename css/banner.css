@@ -1,0 +1,16 @@
+/* Carrossel de vídeos do topo. Os vídeos ficam em imagens/videos/ */
+.banner{margin-top:80px;padding:20px 12px 14px;background:#fff}
+.banner + .hero-v2{margin-top:0}
+.banner-quadro{position:relative;max-width:1424px;margin:auto}
+.banner-janela{position:relative;aspect-ratio:3/1;overflow:hidden;border-radius:clamp(10px,2vw,28px);background:#e8ecf3;isolation:isolate;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
+.banner-janela.arrastando{cursor:grabbing}
+.banner-slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;visibility:hidden}
+.banner-seta{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.88);color:#0A145A;font:700 28px/1 sans-serif;box-shadow:0 2px 10px rgba(0,0,0,.2);cursor:pointer}
+.banner-seta.anterior{left:12px}
+.banner-seta.proximo{right:12px}
+.banner-pontos{display:flex;justify-content:center;gap:4px;margin-top:8px}
+.banner-pontos button{width:24px;height:24px;border:0;padding:0;background:radial-gradient(circle,#c3c9d6 6px,transparent 7px);cursor:pointer}
+.banner-pontos button[aria-current="true"]{background:radial-gradient(circle,#0A145A 6px,transparent 7px)}
+@media(max-width:639px){.banner-seta{display:none}}
+@media(min-width:1024px){.banner{padding-left:63px;padding-right:63px}}
+@media(prefers-reduced-motion:reduce){.banner-slide{transition:none!important}}
