@@ -1,0 +1,4 @@
+Troque as imagens provisorias mantendo os nomes:
+almofada-35x35.png
+almofada-40x40.png
+Proporcao recomendada: 4:3 (ex.: 800x600).
