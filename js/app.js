@@ -1,5 +1,5 @@
         // Número do WhatsApp da Gráfica (substitua pelo número real com DDI e DDD)
-        const PRECOS = { Adesivos: 80, Lonas: 70, 'Placas em lonas': 170, Banners: 90, Faixas: 90, Papel: 30, 'Impressões': 'tabela', 'Wind banner': 'opcoes', Quadros: 'tamanhos', 'Imã': 350, 'Uniformes esportivos': 'faixas', 'Camisas — Estampa total': 'faixas', 'Camisas — Estampa total gola polo': 'faixas', 'Camisas sociais': 'faixas', 'Cartões de visita': 'modelos', 'Carimbos': 'modelos', 'Cavaletes': 'modelos', 'Canecas': 'modelos', 'Crachás': 'modelos', 'Blocos': 'modelos', 'Plaquinhas Pix': 'modelos', 'Adesivo no PVC': 250 };
+        const PRECOS = { Adesivos: 80, Lonas: 70, 'Placas em lonas': 170, Banners: 90, Faixas: 90, Papel: 30, 'Impressões': 'tabela', 'Wind banner': 'opcoes', Quadros: 'tamanhos', 'Imã': 350, 'Uniformes esportivos': 'faixas', 'Camisas — Estampa total': 'faixas', 'Camisas — Estampa total gola polo': 'faixas', 'Camisas sociais': 'faixas', 'Cartões de visita': 'modelos', 'Carimbos': 'modelos', 'Cavaletes': 'modelos', 'Canecas': 'modelos', 'Crachás': 'modelos', 'Blocos': 'modelos', 'Plaquinhas Pix': 'modelos', 'Adesivo no PVC': 250, 'Almofadas personalizadas': 'modelos' };
         const WHATSAPP_NUMBER = '5591991559855';
 
         // Catálogo completo com todas as 6 categorias e todos os 32 itens solicitados
@@ -17,6 +17,7 @@
             { name: 'Bordados', category: 'brindes', categoryLabel: 'Personalização e brindes', icon: 'scissors', badgeColor: 'bg-pink-100 text-pink-700', desc: 'Bordados computadorizados de alta definição em peças e acessórios.' },
             { name: 'Acrílicos', category: 'brindes', categoryLabel: 'Personalização e brindes', icon: 'box', badgeColor: 'bg-pink-100 text-pink-700', desc: 'Peças, chaveiros, displays e homenagens em acrílico sob medida.' },
             { name: 'Plaquinhas Pix', category: 'brindes', categoryLabel: 'Personalização e brindes', icon: 'qr-code', badgeColor: 'bg-pink-100 text-pink-700', desc: 'Plaquinhas para receber por Pix, em acrílico ou PVC.' },
+            { name: 'Almofadas personalizadas', category: 'brindes', categoryLabel: 'Personalização e brindes', icon: 'sofa', badgeColor: 'bg-pink-100 text-pink-700', desc: 'Almofadas com a sua arte, nos tamanhos 35x35 e 40x40 cm.' },
             { name: 'Troféus', category: 'brindes', categoryLabel: 'Personalização e brindes', icon: 'trophy', badgeColor: 'bg-pink-100 text-pink-700', desc: 'Troféus personalizados para campeonatos, eventos e premiações.' },
             { name: 'Medalhas', category: 'brindes', categoryLabel: 'Personalização e brindes', icon: 'medal', badgeColor: 'bg-pink-100 text-pink-700', desc: 'Medalhas com fita personalizada e acabamento premium.' },
             { name: 'Carimbos', category: 'brindes', categoryLabel: 'Personalização e brindes', icon: 'stamp', badgeColor: 'bg-pink-100 text-pink-700', desc: 'Carimbos automáticos e de madeira personalizados na hora.' },
@@ -62,13 +63,12 @@
             const grid = document.getElementById('products-grid');
             const emptyState = document.getElementById('empty-state');
 
-            const filtered = productsData.filter(item => {
-                const matchCategory = activeCategory === 'todos' || item.category === activeCategory;
-                const matchSearch = item.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
-                                    item.categoryLabel.toLowerCase().includes(searchQuery.toLowerCase()) ||
-                                    item.desc.toLowerCase().includes(searchQuery.toLowerCase());
-                return matchCategory && matchSearch;
-            });
+            const filtered = productsData
+                .filter(item => activeCategory === 'todos' || item.category === activeCategory)
+                .map(item => ({ item, p: searchQuery ? Busca.pontos(searchQuery, item.name + ' ' + (window.MODELOS_BUSCA?.[item.name] || ''), item.categoryLabel + ' ' + item.desc) : 1 }))
+                .filter(r => r.p)
+                .sort((a, b) => b.p - a.p)
+                .map(r => r.item);
 
             if (filtered.length === 0) {
                 grid.innerHTML = '';
@@ -144,6 +144,10 @@
         const quoteModal = document.getElementById('quote-modal');
         function openQuoteModal(productName) {
             document.getElementById('modal-product').value = productName;
+            const foto = document.getElementById('modal-foto');
+            foto.hidden = true;
+            foto.removeAttribute('src');
+            mostrarFoto(foto, productName);
             quoteModal.classList.remove('hidden');
             document.body.style.overflow = 'hidden';
         }
@@ -202,6 +206,7 @@
         });
 
         // Inicialização
+        document.querySelector('[data-category="todos"]').textContent = `Todos (${productsData.length})`;
         document.getElementById('current-year').textContent = new Date().getFullYear();
         renderProducts();
         lucide.createIcons();

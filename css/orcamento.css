@@ -17,8 +17,6 @@
 .c-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 .c-foot{display:flex;justify-content:space-between;margin-top:10px;font-size:.85rem}
 .c-del{color:#b91c1c}
-.tz{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.tz:has(.ts-box[hidden]){grid-template-columns:1fr}
 .th{min-height:1em}
 #c-add{width:100%;margin-top:12px;padding:11px;border:2px dashed #1226A8;border-radius:10px;font-weight:700}
 .c-item{border:1px solid #e2e8f0;border-radius:12px;padding:12px;margin-top:12px}
@@ -33,3 +31,36 @@
 #calc .imp input.n{width:76px;margin:0}
 #calc input[readonly]{background:#f1f5f9;color:#64748b}
 #c-add{width:100%;margin-top:12px;padding:11px;border:2px dashed #1D4ED8;border-radius:10px;color:#1D4ED8;font-weight:700}
+/* Lupa e pesquisa de produtos */
+.c-prod{display:flex;align-items:center;gap:8px;min-width:0}
+.lupa{display:flex;flex:none;align-items:center;justify-content:center;width:40px;height:40px;border:1px solid #cbd5e1;border-radius:10px;background:#fff;color:#0A145A;cursor:pointer}
+.lupa svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round}
+.lupa[aria-expanded="true"]{background:#0A145A;border-color:#0A145A;color:#fff}
+.pesq{margin-top:8px}
+.pesq-lista{max-height:220px;overflow-y:auto;margin-top:6px;padding:6px;border:1px solid #dbe3f0;border-radius:12px;font-size:.85rem;color:#64748b}
+.pesq-lista button{display:block;width:100%;padding:9px 10px;border-radius:8px;text-align:left;color:#0A145A}
+.pesq-lista button:hover,.pesq-lista button:focus-visible{background:#eff6ff;outline:0}
+/* Cor da impressão dos blocos */
+.cores{margin-top:12px;padding:10px 12px;border:1px solid #cbd5e1;border-radius:10px;font-size:.8rem;font-weight:600}
+.cores>div{display:flex;gap:10px;margin-top:8px}
+#calc .cores label{position:relative;margin:0;cursor:pointer}
+#calc .cores input{position:absolute;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+.cores i{display:block;width:34px;height:34px;border-radius:8px}
+.cores input:checked+i{box-shadow:0 0 0 2px #fff,0 0 0 4px #0A145A}
+.cores input:focus-visible+i{outline:2px dashed #1D4ED8;outline-offset:5px}
+/* Grade de tamanhos PP a XG */
+#calc .tam-titulo{margin-top:12px;font-weight:600;color:#0A145A}
+.tam{margin-top:6px;padding:6px 8px;border:1px solid #e2e8f0;border-radius:10px}
+.tam.usado{border-color:#1D4ED8;background:#eff6ff}
+.tam-linha{display:flex;align-items:center;gap:8px}
+.tam-linha b{width:28px}
+.tam-linha small{flex:1;color:#64748b;font-size:.75rem}
+.tam-linha button{width:40px;height:40px;border:1px solid #cbd5e1;border-radius:10px;background:#fff;font-size:1.3rem;font-weight:700;touch-action:manipulation;user-select:none}
+#calc .tam input.tam-q{width:58px;margin:0;padding:8px 4px;text-align:center;-moz-appearance:textfield;appearance:textfield}
+.tam-q::-webkit-inner-spin-button,.tam-q::-webkit-outer-spin-button{-webkit-appearance:none}
+#calc .tam input.tam-obs{margin-top:6px;font-size:.9rem;background:#fff}
+#calc textarea{display:block;width:100%;margin-top:4px;padding:10px;border:1px solid #cbd5e1;border-radius:8px;font:400 .95rem Poppins,sans-serif;resize:vertical}
+.pix-foto[hidden],.modal-foto[hidden]{display:none}
+.modal-foto{display:block;width:100%;max-height:180px;object-fit:contain;border-radius:12px;background:#f1f5f9}
+
+#quote-modal>div{max-height:94vh;overflow-y:auto}

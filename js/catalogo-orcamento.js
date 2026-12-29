@@ -12,13 +12,19 @@
     const TABELAS={Banners:BANNERS, Quadros:{'40x60':50,'50x70':80,'60x80':110.5,'70x90':126,'80x100':160,'90x110':198,'90x120':216}};
     const tamanhos=()=>`<label class="t-box">Tamanho<select class="t"></select></label>`;
     const WIND=[['Completo',290],['Básico (só o tecido em plástico)',180]];
-    const faixas=()=>`<div class="tier"><label>Tecido / modelo<select class="tt"></select></label><div class="tz"><label class="ts-box">Tamanho<select class="ts"><option value="0">Padrão</option><option value="1">GG em diante</option></select></label><label>Quantidade<input class="tq" type="number" inputmode="numeric" min="1" step="1" value="4"></label></div><p class="th"></p></div>`;
-    const modelo=()=>`<div class="md"><label>Modelo<select class="mo"></select></label><p class="mn"></p><img class="pix-foto" alt="" hidden><div class="bl-box"><label class="chk"><input class="carb" type="checkbox"> Carbonado (+50%)</label><label class="chk"><input class="num" type="checkbox"> Numerado (+15%)</label></div><label><span class="ml">Quantidade</span><input class="mq" type="number" inputmode="numeric" min="1" step="1" value="1"></label></div>`;
+    // PP a G usam o preço padrão; GG e XG usam o preço "GG em diante"
+    const TAMANHOS=['PP','P','M','G','GG','XG'];
+    const faixas=()=>`<div class="tier"><label>Tecido / modelo<select class="tt"></select></label><img class="pix-foto tier-foto" alt="" hidden><p class="tam-titulo">Quantidade por tamanho</p>${TAMANHOS.map(t=>`<div class="tam" data-t="${t}"><div class="tam-linha"><b>${t}</b><small></small><button type="button" data-passo="-1" aria-label="Diminuir ${t}">−</button><input class="tam-q" type="number" inputmode="numeric" min="0" step="1" value="0" aria-label="Quantidade ${t}"><button type="button" data-passo="1" aria-label="Aumentar ${t}">+</button></div><input class="tam-obs" type="text" placeholder="Nomes ou observação (${t})" aria-label="Nomes ou observação ${t}" hidden></div>`).join('')}<label>Observação geral<textarea class="obs" rows="2" placeholder="Cores, arte, numeração, prazo..."></textarea></label><p class="th"></p></div>`;
+    const CORES=[['preto','#111111'],['vermelho','#dc2626'],['azul','#1d4ed8'],['verde','#16a34a'],['laranja','#f97316']];
+    let grupoCor=0;
+    const cores=()=>{const g='tinta'+(++grupoCor);return `<div class="cores" role="radiogroup" aria-label="Cor da impressão"><span>Cor da impressão: <b class="cor-nome">preto</b></span><div>${CORES.map(([n,h],i)=>`<label title="${n}"><input class="tinta" type="radio" name="${g}" value="${n}" aria-label="${n}"${i?'':' checked'}><i style="background:${h}"></i></label>`).join('')}</div></div>`;};
+    const modelo=()=>`<div class="md"><label>Modelo<select class="mo"></select></label><p class="mn"></p><img class="pix-foto md-foto" alt="" hidden><div class="bl-box"><label class="chk"><input class="carb" type="checkbox"> Carbonado</label><label class="chk"><input class="num" type="checkbox"> Numerado</label><label class="chk"><input class="colorido" type="checkbox"> Colorido</label>${cores()}</div><label><span class="ml">Quantidade</span><input class="mq" type="number" inputmode="numeric" min="1" step="1" value="1"></label></div>`;
     const MODELOS={"Carimbos": [["4910, 2,4x0,9 cm", 52.5], ["4911, 3,7x1,3 cm", 66.5], ["4912, 4,5x1,7 cm", 78.5], ["4913, 5,6x2,2 cm", 87.5], ["4915, 7x2,2 cm", 126], ["3911, 3,7x1,3 cm", 45], ["4810, datador automático", 73], ["9515 (bolso), 3,7x1,3 cm", 70.5], ["3927, 6x4 cm", 100], ["4923, 3x3 cm", 120], ["4927, 6x4 cm", 130], ["4750, datador automático", 150], ["4724, datador automático", 160], ["Manual, datador", 35]], "Cavaletes": [["40x60 cm, 2 estruturas", 151], ["50x70 cm, 2 estruturas", 202], ["60x80 cm, 2 estruturas", 259], ["70x90 cm, 2 estruturas", 324], ["80x100 cm, 2 estruturas", 396], ["90x110 cm, 2 estruturas", 475]], "Canecas": [["Simples", 35], ["Colorida", 40], ["Alça coração", 45], ["Espelhada", 40], ["Glitter", 40], ["Mágica", 55], ["Com colher", 48]], "Crachás": [["Completo Simples", 26, "só frente, capa transparente, fio sem personalização"], ["Completo Personalizado", 34, "só frente, capa transparente, fio personalizado, mínimo de 5", 5], ["Completo Simples F/V", 31, "frente e verso, capa transparente, fio sem personalização"], ["Completo Personalizado F/V", 38, "frente e verso, capa transparente, fio personalizado, mínimo de 5", 5], ["Porta-crachá + Crachá", 25, "só frente, com porta-crachá"], ["Crachá e fio", 22, "só frente, fio sem personalização"]], "Blocos": [["F32 10x15 cm, 05 un.", 120], ["F32 10x15 cm, 10 un.", 200], ["F32 10x15 cm, 20 un.", 320], ["F32 10x15 cm, 30 un.", 420], ["F32 10x15 cm, 50 un.", 550], ["F32 10x15 cm, 100 un.", 800], ["F16 15x21 cm, 05 un.", 140], ["F16 15x21 cm, 10 un.", 220], ["F16 15x21 cm, 20 un.", 340], ["F16 15x21 cm, 30 un.", 450], ["F16 15x21 cm, 50 un.", 600], ["F16 15x21 cm, 100 un.", 900], ["F08 29x21 cm, 05 un.", 220], ["F08 29x21 cm, 10 un.", 360], ["F08 29x21 cm, 20 un.", 620], ["F08 29x21 cm, 30 un.", 780], ["F08 29x21 cm, 50 un.", 1100]]};
     MODELOS['Wind banner']=WIND;
     MODELOS['Plaquinhas Pix']=[['Acrílico',80],['PVC',25]];
-    // Para trocar as fotos, substitua os arquivos em imagens/pix/
-    const FOTOS_PIX=['imagens/pix/acrilico.png','imagens/pix/pvc.png'];
+    MODELOS['Almofadas personalizadas']=[['35x35 cm',40],['40x40 cm',45]];
+    // Para trocar as fotos, substitua os arquivos em imagens/pix/ e imagens/almofada/
+    const FOTOS={'Plaquinhas Pix':['imagens/pix/acrilico.png','imagens/pix/pvc.png'],'Almofadas personalizadas':['imagens/almofada/almofada-35x35.png','imagens/almofada/almofada-40x40.png']};
     MODELOS['Cartões de visita']=[["Simples, 100 un., frente e verso", 50], ["Simples, 100 un., só frente", 40], ["Envernizado, 1.000 un., frente e verso", 225], ["Envernizado, 1.000 un., só frente", 205], ["Verniz localizado, 1.000 un., frente e verso", 250], ["Verniz localizado, 1.000 un., só frente", 215], ["Verniz localizado, 2 cantos arredondados, 1.000 un., frente e verso", 290], ["Verniz localizado, 2 cantos arredondados, 1.000 un., só frente", 220], ["Verniz localizado, 4 cantos arredondados, 1.000 un., frente e verso", 295], ["Verniz localizado, 4 cantos arredondados, 1.000 un., só frente", 275]];
     const TIERS={"Uniformes esportivos": [["Helanquinha", [77], [68]], ["Micro Dry", [84], [73]], ["Manchester", [85], [75]], ["Dry Fit", [83], [73]], ["Max 3D", [88], [77]]], "Camisas — Estampa total": [["Tecido PV", [33, 39], [31, 36]], ["PP c/ Elastano", [43, 46], [39, 44]], ["Helanquinha", [40, 42], [38, 40]], ["Micro Dry", [47, 51], [45, 49]], ["Suplex", [62, 67], [58, 61]], ["Manchester", [47, 51], [45, 49]], ["Dry Tec", [47, 51], [45, 49]]], "Camisas — Estampa total gola polo": [["Tecido PV", [39, 44], [37, 41]], ["PP c/ Elastano", [50, 57], [48, 55]], ["Lacoste", [64, 69], [62, 67]]], "Camisas sociais": [["Gola polo, 1 bordado no peito: Tecido PV", [47, 50], [45, 48]], ["Gola polo, 1 bordado no peito: Lacoste", [68, 75], [63, 74]], ["Camisa social, manga curta", [100], [100], 1], ["Camisa social, manga longa", [130], [130], 1]]};
     const tabela=()=>`<table class="imp"><tr><th>Formato</th><th>Cor e valor unitário</th><th>Quantidade</th></tr>${IMP.map(([f,pb,cor])=>`<tr><td>${f}</td><td>${pb===null?'Colorido: '+brl(cor):`<label><input class="cor" type="checkbox"> Colorido</label><small>P&amp;B ${brl(pb)} | Cor ${brl(cor)}</small>`}</td><td><input class="n" type="number" inputmode="numeric" min="0" step="1" value="0" aria-label="Quantidade ${f}"></td></tr>`).join('')}</table>`;
@@ -26,14 +32,17 @@
     function addItem(produto,fixo){
         const el=document.createElement('div');
         el.className='c-item';
-        const escolha=fixo?`<span>${produto}</span>`
-            :`<select class="p" aria-label="Produto">${Object.keys(PRECOS).map(n=>`<option${n===produto?' selected':''}>${n}</option>`).join('')}</select><button type="button" class="c-del">Remover</button>`;
+        const lupa='<button type="button" class="lupa" aria-label="Pesquisar produto" aria-expanded="false" title="Pesquisar produto"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>';
+        const escolha=fixo?`<div class="c-prod"><span class="c-titulo">${produto}</span>${lupa}</div>`
+            :`<div class="c-prod"><select class="p" aria-label="Produto">${Object.keys(PRECOS).map(n=>`<option${n===produto?' selected':''}>${n}</option>`).join('')}</select>${lupa}</div><button type="button" class="c-del">Remover</button>`;
         el.dataset.produto=produto;
         el.innerHTML=`<div class="c-head">${escolha}</div>
-            <div class="m2"><label class="pl-box">Tipo de serviço<select class="pl"><option value="completa">Placa completa</option><option value="lona">Lona colocada</option><option value="somente">Somente a lona</option></select></label>${tamanhos()}<div class="c-grid">${campo('w','Largura (cm)','0.1',100)}${campo('h','Altura (cm)','0.1',100)}${campo('q','Quantidade','1',1)}</div>
+            <div class="pesq" hidden><input class="pesq-txt" type="search" placeholder="Digite parte do nome..." aria-label="Pesquisar produto ou modelo" autocomplete="off"><div class="pesq-lista"></div></div>
+            <div class="m2"><label class="pl-box">Tipo de serviço<select class="pl"><option value="completa">Placa completa</option><option value="lona">Lona colocada</option><option value="somente">Somente a lona</option></select></label>${tamanhos()}<img class="pix-foto m2-foto" alt="" hidden><div class="c-grid">${campo('w','Largura (cm)','0.1',100)}${campo('h','Altura (cm)','0.1',100)}${campo('q','Quantidade','1',1)}</div>
             <label class="i-box"><input class="i" type="checkbox"> Ilhós (+ R$ 15,00 por unidade)</label>
             <label class="v-box"><input class="v" type="checkbox"> Verniz</label>
             <label class="p-box"><input class="pf" type="checkbox"> Perfurado</label></div>
+            <img class="pix-foto imp-foto" alt="" hidden>
             ${tabela()}${modelo()}${faixas()}
             <span class="c-sub"></span>`;
         list.append(el);
@@ -51,6 +60,7 @@
             q$('tier').hidden=!tr;
             q$('md').hidden=!lm;
             q$('imp').toggleAttribute('hidden',!imp);
+            if(imp)mostrarFoto(q$('imp-foto'),p);else q$('imp-foto').hidden=true;
             if(imp){
                 let soma=0, ok=true;
                 const itens=[];
@@ -73,18 +83,32 @@
                 if(tt.dataset.p!==p){
                     tt.dataset.p=p;
                     tt.innerHTML=tr.map((x,i)=>`<option value="${i}">${x[0]}</option>`).join('');
-                    q$('tq').value=4;
                 }
-                const [nome,a,b,min=4]=tr[tt.value];
-                const duplo=a.length>1;
-                q$('ts-box').hidden=!duplo;
-                const si=duplo?+q$('ts').value:0, q=+q$('tq').value;
-                if(!(q>=min&&Number.isInteger(q))){valido=false;q$('th').textContent='';q$('c-sub').textContent=`Pedido mínimo: ${min} unidades`;return '';}
-                const un=q>=10?b[si]:a[si];
-                q$('th').textContent=min>1?`Valor por unidade: ${brl(un)} (${q>=10?'a partir de 10':'de 4 a 9'} unidades)`:'';
-                total+=un*q;
-                q$('c-sub').textContent='Subtotal: '+brl(un*q);
-                return `${n+1}. *${p}*: ${nome}${duplo?', '+q$('ts').selectedOptions[0].text.toLowerCase():''}, quantidade ${q} (${brl(un)} cada) = ${brl(un*q)}`;
+                const [nome,a,b]=tr[tt.value];
+                mostrarFoto(q$('tier-foto'),p,nome);
+                const preco=(lista,t)=>lista.length>1&&(t==='GG'||t==='XG')?lista[1]:lista[0];
+                // texto do cliente numa linha só, sem os sinais usados para montar a mensagem e o PDF
+                const limpo=t=>t.replace(/[*=]/g,'-').replace(/\s+/g,' ').trim();
+                const linhasTam=[...el.querySelectorAll('.tam')].map(d=>{
+                    const q=+d.querySelector('.tam-q').value, obs=d.querySelector('.tam-obs');
+                    obs.hidden=!(q>0);
+                    d.classList.toggle('usado',q>0);
+                    return {t:d.dataset.t,q,obs:limpo(obs.value),d};
+                });
+                const certo=linhasTam.every(x=>x.q>=0&&Number.isInteger(x.q));
+                const total_q=certo?linhasTam.reduce((n,x)=>n+x.q,0):0;
+                // o desconto de 10 ou mais vale pela soma de todos os tamanhos
+                const faixa=total_q>=10?b:a;
+                linhasTam.forEach(x=>x.d.querySelector('small').textContent=brl(preco(faixa,x.t)));
+                q$('th').textContent=a.join()!==b.join()?(total_q>=10?'Preço de 10 ou mais unidades aplicado.':'Com 10 ou mais unidades (somando os tamanhos), o preço diminui.'):'';
+                if(!total_q){valido=false;q$('c-sub').textContent='Informe a quantidade';return '';}
+                const usados=linhasTam.filter(x=>x.q>0);
+                const soma=usados.reduce((v,x)=>v+x.q*preco(faixa,x.t),0);
+                total+=soma;
+                q$('c-sub').textContent=`${total_q} ${total_q>1?'peças':'peça'} | Subtotal: ${brl(soma)}`;
+                const detalhe=usados.map(x=>`\n• ${x.t}: ${x.q} x ${brl(preco(faixa,x.t))}${x.obs?' | '+x.obs:''}`).join('');
+                const geral=limpo(q$('obs').value);
+                return `${n+1}. *${p}*: ${nome}, quantidade ${total_q} = ${brl(soma)}${detalhe}${geral?'\nObservação: '+geral:''}`;
             }
             if(lm){
                 const mo=q$('mo');
@@ -97,14 +121,21 @@
                 const bloco=p==='Blocos', pix=p==='Plaquinhas Pix';
                 q$('bl-box').hidden=!bloco;
                 const carb=bloco&&q$('carb').checked, num=bloco&&q$('num').checked;
-                // os acréscimos são calculados sobre o preço base: os dois juntos somam 65%
-                const v=base*(100+(carb?50:0)+(num?15:0))/100;
-                const extra=bloco?`, carbonado: ${carb?'sim':'não'}, numerado: ${num?'sim':'não'}`:'';
-                const foto=q$('pix-foto');
-                foto.hidden=!pix;
-                if(pix&&foto.getAttribute('src')!==FOTOS_PIX[mo.value]){foto.src=FOTOS_PIX[mo.value];foto.alt='Plaquinha Pix em '+nome;}
+                // acréscimos sobre o preço base: carbonado 50%, numerado 15%, colorido 30% (somam entre si)
+                const colorido=bloco&&q$('colorido').checked, tinta=el.querySelector('.tinta:checked').value;
+                q$('cores').hidden=colorido;
+                q$('cor-nome').textContent=tinta;
+                const v=base*(100+(carb?50:0)+(num?15:0)+(colorido?30:0))/100;
+                const extra=bloco?`, carbonado: ${carb?'sim':'não'}, numerado: ${num?'sim':'não'}, ${colorido?'colorido':'cor: '+tinta}`:'';
+                const foto=q$('md-foto');
+                const fotos=FOTOS[p], almofada=p==='Almofadas personalizadas';
+                if(fotos){
+                    foto.hidden=false;
+                    if(foto.getAttribute('src')!==fotos[mo.value])foto.src=fotos[mo.value];
+                    foto.alt=(pix?'Plaquinha Pix em ':'Almofada personalizada ')+nome;
+                }else mostrarFoto(foto,p,bloco?nome.split(' ')[0]:nome);
                 q$('mn').textContent=nota||'';
-                q$('mo').parentElement.firstChild.textContent=pix?'Material':'Modelo';
+                q$('mo').parentElement.firstChild.textContent=pix?'Material':almofada?'Tamanho':'Modelo';
                 q$('ml').textContent=['Blocos','Cartões de visita'].includes(p)?'Quantidade de pacotes':'Quantidade';
                 const q=+q$('mq').value;
                 if(!(q>=min&&Number.isInteger(q))){valido=false;q$('c-sub').textContent=min>1?`Pedido mínimo: ${min} unidades`:'Informe a quantidade';return '';}
@@ -137,6 +168,11 @@
             // lona e placa: faixas de preço pela área total do item
             const area=w*h*q/10000, verniz=q$('v').checked;
             const tipo=placa?q$('pl').value:'';
+            const variacao=placa?q$('pl').selectedOptions[0].text
+                :p==='Lonas'?(ilhos&&verniz?'Com ilhós e verniz':ilhos?'Com ilhós':verniz?'Com verniz':'Normal')
+                :ades?(perf?'Perfurado':'Normal')
+                :tem?(ilhos?'Com ilhós':'Normal'):'';
+            mostrarFoto(q$('m2-foto'),p,variacao);
             const [m2,vista]=tipo==='lona'?[95,90]:tipo==='completa'?[area>=5?155:170]:(tipo==='somente'||p==='Lonas')?[70]:[0];
             const final=m2?area*m2+(verniz?area*(area>=5?30:35):0)+(ilhos?15*q:0):sub;
             const abate=vista?area*(m2-vista):0;
@@ -493,6 +529,44 @@
         [...list.children].forEach((el,i)=>{el.querySelector('.mo').value=ents[i][0];el.querySelector('.mq').value=ents[i][1];});
         calc();box.showModal();
     };
+    // ---------- pesquisa de produtos e modelos dentro do orçamento ----------
+    const nomesModelos=p=>[...(MODELOS[p]||[]),...(TIERS[p]||[])].map(m=>m[0]);
+    window.MODELOS_BUSCA=Object.fromEntries(Object.keys(PRECOS).map(p=>[p,nomesModelos(p).join(' ')]));
+    const INDICE=Object.keys(PRECOS).flatMap(p=>[{p,i:null,titulo:p},...nomesModelos(p).map((m,i)=>({p,i,titulo:p+': '+m}))]);
+    const procurar=q=>INDICE.map(r=>({...r,pontos:q?Busca.pontos(q,r.titulo,(productsData.find(x=>x.name===r.p)||{}).desc||''):(r.i===null?1:0)}))
+        .filter(r=>r.pontos).sort((a,b)=>b.pontos-a.pontos||(a.i!==null)-(b.i!==null)).slice(0,q?12:INDICE.length);
+    const mostrar=el=>{
+        const q=el.querySelector('.pesq-txt').value.trim(), alvo=el.querySelector('.pesq-lista'), achados=procurar(q);
+        alvo.replaceChildren(...achados.map(r=>{
+            const b=document.createElement('button');b.type='button';b.textContent=r.titulo;
+            b.onclick=()=>escolher(el,r);return b;
+        }));
+        if(!achados.length)alvo.textContent='Nada encontrado. Tente outra palavra.';
+    };
+    const pesquisa=(el,abre)=>{
+        el.querySelector('.pesq').hidden=!abre;
+        el.querySelector('.lupa').setAttribute('aria-expanded',abre);
+        if(abre){const t=el.querySelector('.pesq-txt');t.value='';mostrar(el);t.focus();}
+    };
+    function escolher(el,r){
+        const sel=el.querySelector('select.p');
+        el.dataset.produto=r.p;
+        if(sel)sel.value=r.p;else el.querySelector('.c-titulo').textContent=r.p;
+        pesquisa(el,false);calc();
+        if(r.i!==null){el.querySelector(TIERS[r.p]?'.tt':'.mo').value=r.i;calc();}
+        el.querySelector('.lupa').focus();
+    }
+    list.addEventListener('click',e=>{
+        const b=e.target.closest('.lupa');if(!b)return;
+        const el=b.closest('.c-item');pesquisa(el,el.querySelector('.pesq').hidden);
+    });
+    list.addEventListener('input',e=>{if(e.target.classList.contains('pesq-txt'))mostrar(e.target.closest('.c-item'));});
+    list.addEventListener('keydown',e=>{
+        const caixa=e.target.closest('.pesq');if(!caixa)return;
+        const el=caixa.closest('.c-item');
+        if(e.key==='Escape'){e.preventDefault();pesquisa(el,false);el.querySelector('.lupa').focus();}
+        if(e.key==='Enter'&&e.target.classList.contains('pesq-txt')){e.preventDefault();caixa.querySelector('.pesq-lista button')?.click();}
+    });
     window.openCalc=n=>['Carimbos','Canecas','Cartões de visita'].includes(n)?abrirCat(n):abrir(n);
     $('pdf').onclick=()=>{
         if(!window.jspdf){alert('Não foi possível gerar o PDF. Verifique a internet e recarregue a página.');return;}
@@ -511,7 +585,8 @@
         texto('Data: '+new Date().toLocaleDateString('pt-BR'),105,87,12,false,cinza,'center');
         linha(95); y=104;
         itensPdf.forEach(item=>{
-            const [,n,nome,resto]=item.match(/^(\d+\. )\*(.+?)\*: (.*)$/);
+            const [principal,...detalhes]=item.split('\n');
+            const [,n,nome,resto]=principal.match(/^(\d+\. )\*(.+?)\*: (.*)$/);
             const titulo=n+nome+':';
             if(nome==='Impressões'){
                 caber(16);
@@ -531,6 +606,13 @@
                 const partes=doc.splitTextToSize(desc,160-x);
                 texto(partes,x,y,11); texto(valor,188,y,11,false,navy,'right');
                 y+=(partes.length-1)*5;
+                doc.setFont('helvetica','normal').setFontSize(10);
+                detalhes.forEach(d=>doc.splitTextToSize(d,160).forEach(l=>{
+                    const antes=doc.getNumberOfPages();
+                    caber(6);
+                    y+=doc.getNumberOfPages()>antes?0:6;
+                    texto(l,26,y,10,false,cinza);
+                }));
             }
             linha(y+5); y+=15;
         });
@@ -548,6 +630,14 @@
         doc.save(`Gráfica DR Silva ${numero} - Orçamento.pdf`);
     };
     $('add').onclick=()=>{const el=addItem(list.firstElementChild.dataset.produto,false);calc();el.scrollIntoView({block:'nearest'});};
+    list.addEventListener('click',e=>{
+        const b=e.target.closest('[data-passo]');if(!b)return;
+        const i=b.parentElement.querySelector('.tam-q');
+        i.value=Math.max(0,(Math.floor(+i.value)||0)+ +b.dataset.passo);
+        calc();
+    });
+    // tocar no número seleciona tudo, para digitar por cima
+    list.addEventListener('focusin',e=>{if(e.target.classList.contains('tam-q'))e.target.select();});
     list.addEventListener('click',e=>{if(e.target.classList.contains('c-del')){e.target.closest('.c-item').remove();calc();}});
     box.addEventListener('input',calc);
     box.addEventListener('change',calc);
