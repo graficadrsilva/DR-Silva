@@ -1,0 +1,90 @@
+
+        /* Estilos customizados para a composição geométrica do Hero e detalhes CMYK */
+        .hero-bg {
+            background: linear-gradient(135deg, #070E3E 0%, #0F1B6B 45%, #1E3A8A 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        .cmyk-bar {
+            background: linear-gradient(90deg, #06B6D4 0%, #EC4899 35%, #FACC15 70%, #22C55E 100%);
+        }
+        .btn-glow-white {
+            box-shadow: 0 0 0 2px rgba(236, 72, 153, 0.7), 0 0 18px rgba(6, 182, 212, 0.5);
+        }
+        .hex-card {
+            clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
+        }
+        .pattern-grid {
+            background-image: radial-gradient(rgba(255, 255, 255, 0.12) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+        .tab-active {
+            background: linear-gradient(135deg, #0F1B6B 0%, #1E40AF 100%);
+            color: #ffffff;
+            box-shadow: 0 8px 20px -4px rgba(15, 27, 107, 0.35);
+        }
+        /* Animação suave para os cards */
+        .card-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .card-hover:hover {
+            transform: translateY(-6px);
+        }
+
+
+        /* Barra de rolagem minimalista, em forma de régua */
+        ::-webkit-scrollbar{width:14px;height:14px}
+        ::-webkit-scrollbar-corner{background:transparent}
+        ::-webkit-scrollbar-track{background:
+            repeating-linear-gradient(to bottom,transparent 0 29px,rgba(29,78,216,.5) 29px 30px) right/11px 100% no-repeat,
+            repeating-linear-gradient(to bottom,transparent 0 5px,rgba(29,78,216,.28) 5px 6px) right/6px 100% no-repeat,#f8fafc}
+        ::-webkit-scrollbar-track:horizontal{background:
+            repeating-linear-gradient(to right,transparent 0 29px,rgba(29,78,216,.5) 29px 30px) bottom/100% 11px no-repeat,
+            repeating-linear-gradient(to right,transparent 0 5px,rgba(29,78,216,.28) 5px 6px) bottom/100% 6px no-repeat,#f8fafc}
+        ::-webkit-scrollbar-thumb{background:linear-gradient(#06B6D4,#1D4ED8);border:4px solid transparent;border-radius:99px;background-clip:padding-box;min-height:48px}
+        ::-webkit-scrollbar-thumb:horizontal{background:linear-gradient(90deg,#06B6D4,#1D4ED8);background-clip:padding-box}
+        ::-webkit-scrollbar-thumb:hover{background-color:#14148C}
+        @supports (-moz-appearance:none){*{scrollbar-width:thin;scrollbar-color:#1D4ED8 #f1f5f9}}
+        /* Esconder scrollbar horizontal nas abas em mobile */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    
+        #navbar{top:0}
+        #navbar nav a[href="#inicio"]::after{width:100%;background:#111}
+        .side-nav{display:none}
+        .hero-v2{--w:min(100vw,568px);display:flow-root;position:relative;z-index:2;margin-top:80px;margin-bottom:calc(var(--w)*.2859);background:linear-gradient(90deg,#14148C 0%,#1538B5 50%,#1538B5 100%);color:#fff}
+        .wrap{max-width:1046px;margin:auto;padding:0 16px}
+        /* No celular, o espaço reservado para a parte de baixo da imagem (branca) fica branco, em vez do cinza do fundo da página. */
+        @media(max-width:1023px){.hero-v2{box-shadow:0 calc(var(--w)*.2859) 0 #fff}}
+        .hero-text{padding:64px 0 48px}
+        .hero-v2 h1{font:900 clamp(1.9rem,4.1vw,3.25rem)/1.12 Montserrat,sans-serif;text-shadow:0 4px 8px rgba(0,0,40,.55)}
+        .hero-v2 h1 span{display:block;font-size:1.3em}
+        .hero-v2 p{max-width:500px;margin-top:16px;font-size:1.1rem;line-height:1.5}
+        .b1,.b2{padding:10px 22px;border-radius:8px;font-weight:600}
+        .b1{color:#0A145A;border:3px solid transparent;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(90deg,#06B6D4,#FACC15,#EC4899) border-box}
+        .b2{border:1.5px solid #fff}
+        .hero-art{display:block;width:var(--w);margin:0 auto calc(var(--w)*-0.2859);
+          /* A imagem do topo traz o fundo azul e a parte branca de baixo. O clip-path tira a faixa branca de 7 px do alto; as máscaras suavizam as bordas esquerda e superior para combinar com o fundo. */
+          clip-path:inset(.95% 0 0 0);
+          -webkit-mask-image:linear-gradient(to right,transparent 0,#000 12%),linear-gradient(to bottom,transparent 0,#000 12%);-webkit-mask-composite:source-in;
+          mask-image:linear-gradient(to right,transparent 0,#000 12%),linear-gradient(to bottom,transparent 0,#000 12%);mask-composite:intersect}
+        .card-head{background:linear-gradient(100deg,#0A84D6,#14148C)}
+        .card-head>div{background:#fff;color:#1226A8;border-radius:999px}
+        #servicos{position:relative;background:#fff}
+        #servicos>div{position:relative;max-width:1046px;padding-left:16px;padding-right:16px}
+        @media(min-width:1024px){
+          body{padding-left:51px}
+          .side-nav{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:34px;position:fixed;left:0;top:80px;bottom:0;width:51px;z-index:30;color:#fff;background:linear-gradient(#0A6FD0,#19B5E8)}
+            .hero-v2{--w:min(46vw,560px);min-height:450px;margin-bottom:0}
+          .hero-text{width:56%}
+            .hero-art{position:absolute;right:0;bottom:calc(var(--w)*-0.2859);margin:0}
+          #servicos>div>div:first-child>p{display:none}
+        }
+    #category-tabs>:first-child{margin-left:auto}#category-tabs>:last-child{margin-right:auto}
+    .wa{display:inline-block;flex-shrink:0;background-color:currentColor;-webkit-mask:url("../imagens/icones/whatsapp.svg") center/contain no-repeat;mask:url("../imagens/icones/whatsapp.svg") center/contain no-repeat}
+    
