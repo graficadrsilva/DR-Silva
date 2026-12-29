@@ -1,0 +1,20 @@
+/* Listas de seleção do orçamento e do catálogo */
+#calc select.sel-original,#cat select.sel-original{display:none}
+.sel{margin-top:4px;color:#0A145A;text-align:left}
+.sel-botao,.sel-opcao{display:flex;width:100%;align-items:center;gap:10px;text-align:left;cursor:pointer}
+.sel-botao span,.sel-opcao span{flex:1;min-width:0}
+.sel-botao b,.sel-opcao b{white-space:nowrap}
+.sel-botao{padding:10px 12px;border:1px solid #cbd5e1;border-radius:10px;background:#fff;font-size:.95rem;font-weight:600}
+.sel-botao::after{content:"";width:7px;height:7px;border:solid #0A145A;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg);flex:none}
+.sel-botao[aria-expanded="true"]{border-color:#1D4ED8;box-shadow:0 0 0 3px rgba(29,78,216,.18)}
+.sel-botao[aria-expanded="true"]::after{transform:translateY(2px) rotate(225deg)}
+.sel-lista{position:relative;max-height:264px;overflow-y:auto;margin-top:6px;padding:6px;border:1px solid #dbe3f0;border-radius:12px;background:#fff;box-shadow:0 10px 26px rgba(10,20,90,.14);scrollbar-width:thin}
+.sel-lista[hidden]{display:none}
+.sel-opcao{padding:9px 10px;border:0;border-radius:8px;background:none;font-size:.88rem;font-weight:500}
+.sel-opcao b{color:#1D4ED8}
+.sel-opcao:hover,.sel-opcao:focus-visible{background:#eff6ff;outline:0}
+.sel-opcao[aria-pressed="true"]{background:#0A145A;color:#fff}
+.sel-opcao[aria-pressed="true"] b{color:#fff}
+.cc .sel-botao,.cc .sel-opcao{font-size:.8rem;gap:6px;flex-wrap:wrap}
+#calc label.chk{display:flex;align-items:center;font-size:.9rem}
+.pix-foto{display:block;width:100%;aspect-ratio:4/3;object-fit:contain;margin-top:10px;border-radius:12px;background:#f1f5f9}

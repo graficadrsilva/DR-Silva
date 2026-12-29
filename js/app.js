@@ -1,5 +1,5 @@
         // Número do WhatsApp da Gráfica (substitua pelo número real com DDI e DDD)
-        const PRECOS = { Adesivos: 80, Lonas: 70, 'Placas em lonas': 170, Banners: 90, Faixas: 90, Papel: 30, 'Impressões': 'tabela', 'Wind banner': 'opcoes', Quadros: 'tamanhos', 'Imã': 350, 'Uniformes esportivos': 'faixas', 'Camisas — Estampa total': 'faixas', 'Camisas — Estampa total gola polo': 'faixas', 'Camisas sociais': 'faixas', 'Cartões de visita': 'modelos', 'Carimbos': 'modelos', 'Cavaletes': 'modelos', 'Canecas': 'modelos', 'Crachás': 'modelos', 'Blocos': 'modelos' };
+        const PRECOS = { Adesivos: 80, Lonas: 70, 'Placas em lonas': 170, Banners: 90, Faixas: 90, Papel: 30, 'Impressões': 'tabela', 'Wind banner': 'opcoes', Quadros: 'tamanhos', 'Imã': 350, 'Uniformes esportivos': 'faixas', 'Camisas — Estampa total': 'faixas', 'Camisas — Estampa total gola polo': 'faixas', 'Camisas sociais': 'faixas', 'Cartões de visita': 'modelos', 'Carimbos': 'modelos', 'Cavaletes': 'modelos', 'Canecas': 'modelos', 'Crachás': 'modelos', 'Blocos': 'modelos', 'Plaquinhas Pix': 'modelos', 'Adesivo no PVC': 250 };
         const WHATSAPP_NUMBER = '5591991559855';
 
         // Catálogo completo com todas as 6 categorias e todos os 32 itens solicitados
@@ -16,6 +16,7 @@
             { name: 'Quadros', category: 'brindes', categoryLabel: 'Personalização e brindes', icon: 'frame', badgeColor: 'bg-pink-100 text-pink-700', desc: 'Lona esticada no metalon, em tamanhos prontos ou sob medida.' },
             { name: 'Bordados', category: 'brindes', categoryLabel: 'Personalização e brindes', icon: 'scissors', badgeColor: 'bg-pink-100 text-pink-700', desc: 'Bordados computadorizados de alta definição em peças e acessórios.' },
             { name: 'Acrílicos', category: 'brindes', categoryLabel: 'Personalização e brindes', icon: 'box', badgeColor: 'bg-pink-100 text-pink-700', desc: 'Peças, chaveiros, displays e homenagens em acrílico sob medida.' },
+            { name: 'Plaquinhas Pix', category: 'brindes', categoryLabel: 'Personalização e brindes', icon: 'qr-code', badgeColor: 'bg-pink-100 text-pink-700', desc: 'Plaquinhas para receber por Pix, em acrílico ou PVC.' },
             { name: 'Troféus', category: 'brindes', categoryLabel: 'Personalização e brindes', icon: 'trophy', badgeColor: 'bg-pink-100 text-pink-700', desc: 'Troféus personalizados para campeonatos, eventos e premiações.' },
             { name: 'Medalhas', category: 'brindes', categoryLabel: 'Personalização e brindes', icon: 'medal', badgeColor: 'bg-pink-100 text-pink-700', desc: 'Medalhas com fita personalizada e acabamento premium.' },
             { name: 'Carimbos', category: 'brindes', categoryLabel: 'Personalização e brindes', icon: 'stamp', badgeColor: 'bg-pink-100 text-pink-700', desc: 'Carimbos automáticos e de madeira personalizados na hora.' },
@@ -25,6 +26,7 @@
             { name: 'Xerox', category: 'grafica', categoryLabel: 'Gráfica e impressões', icon: 'copy', badgeColor: 'bg-blue-100 text-blue-700', desc: 'Cópias rápidas em preto e branco ou coloridas com nitidez.' },
             { name: 'Impressões', category: 'grafica', categoryLabel: 'Gráfica e impressões', icon: 'printer', badgeColor: 'bg-blue-100 text-blue-700', desc: 'Impressões digitais em diversos papéis e formatos.' },
             { name: 'Adesivos', category: 'grafica', categoryLabel: 'Gráfica e impressões', icon: 'sticker', badgeColor: 'bg-blue-100 text-blue-700', desc: 'Adesivos em vinil com corte eletrônico para rótulos e brindes.' },
+            { name: 'Adesivo no PVC', category: 'grafica', categoryLabel: 'Gráfica e impressões', icon: 'sticker', badgeColor: 'bg-blue-100 text-blue-700', desc: 'Adesivo aplicado em placa de PVC, sob medida.' },
             { name: 'Imã', category: 'grafica', categoryLabel: 'Gráfica e impressões', icon: 'magnet', badgeColor: 'bg-blue-100 text-blue-700', desc: 'Adesivo no imã, no tamanho que você precisar.' },
             { name: 'Panfletos', category: 'grafica', categoryLabel: 'Gráfica e impressões', icon: 'file-text', badgeColor: 'bg-blue-100 text-blue-700', desc: 'Material promocional com cores vivas para divulgar seu negócio.' },
             { name: 'Cartões de visita', category: 'grafica', categoryLabel: 'Gráfica e impressões', icon: 'credit-card', badgeColor: 'bg-blue-100 text-blue-700', desc: 'Apresentação profissional em papel couchê e verniz localizado.' },
